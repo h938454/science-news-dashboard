@@ -1,246 +1,180 @@
 {
-  "Telex": [
-    {
-      "title": "Kilépett az autó elé, aztán szarvasaganccsal rátámadt a lefékező sofőrre",
-      "link": "https://telex.hu/belfold/2026/11/28/szarvasaganccsal-tamadtak-egy-autosra-labatlanon",
-      "summary": "A támadó kábítószer hatása alatt volt, és több parkoló kocsit is megrongált."
-    },
-    {
-      "title": "Évekig írt zaklató emaileket egy tévés műsorvezetőnek egy férfi, mostanra eldurvult, és a rendőrség is elfogta",
-      "link": "https://telex.hu/belfold/2026/11/28/keretlen-emailek-zaklatas-fenyegetes",
-      "summary": "Az utóbbi hónapokban az üzenetek hangvétele megváltozott: a férfi egyre agresszívabb, sértő és fenyegető tartalmú leveleket írt. A nőnek és a családjának is szenvedést és halált kívánt."
-    },
-    {
-      "title": "Vigyázat, kínai csalók hamis adventi naptárakkal verik át a világot!",
-      "link": "https://telex.hu/gazdasag/2026/11/28/csalas-netes-e-kereskedelem-webshop-advent",
-      "summary": "Képzelje el, hogy egy reklámfotó alapján rendel játékautót, mesefigurát, építőkockát, majd egy szép csomagban megkapja a termék fotóját. Hiába ordas nagy csalás, az ajándék kis értéke miatt végül elevickélnek vele a csalók."
-    },
-    {
-      "title": "Felháborította a helyieket az új gyógyszergyár telepítése Gödöllőn, az utolsó pillanatban mégis lefújták a tüntetést",
-      "link": "https://telex.hu/gazdasag/2026/11/28/godollo-gyogyszergyar-civil-tiltakozas",
-      "summary": "A civilekkel folytatott egyeztetés után a Hongene Biotech vállalta, hogy a földmunkák befejezése után felfüggeszti az építkezést, és azt csak egy független szakértő véleménye után folytatja."
-    },
-    {
-      "title": "Meghalt Dániel Péter, Izraelben élő ügyvéd, politikai aktivista",
-      "link": "https://telex.hu/kulfold/2026/11/28/daniel-peter-meghalt-izrael",
-      "summary": "Az ügyvéd a 2010-es években összefestékezte a Kerekiben felállított Horthy-szobrot, előtt pedig egy alaptörvényt kent össze paradicsomszósszal."
-    },
-    {
-      "title": "A rekordalacsony vízállás miatt meg kell hosszabbítani a vízmércéket",
-      "link": "https://telex.hu/belfold/2026/11/28/az-extrem-alacsony-vizallas-miatt-meg-kell-hosszabbitani-a-vizmerceket",
-      "summary": "A tervezett beavatkozások költsége közel 119,4 millió forint."
-    },
-    {
-      "title": "Negatívra rontotta Franciaország kilátását az egyik nagy hitelminősítő",
-      "link": "https://telex.hu/gazdasag/2026/11/28/negativra-rontotta-franciaorszag-kilatasat-az-egyik-nagy-hitelminosito",
-      "summary": "A lépést a vártnál rosszabb költségvetési folyamatokkal indokolták."
-    },
-    {
-      "title": "Előző munkahelyén szappanos vizet itathatott egy kisfiúval az óvónő, de aztán egy budai óvodában mégis alkalmazták – végül onnan is elbocsátották",
-      "link": "https://telex.hu/belfold/2026/11/28/ovoda-videk-budapest-gyerekek-buntetesek-sni-erkolcsi-bizonyitvany",
-      "summary": "Az I. kerületi önkormányzat szerint nyáron a jelentkezőnek volt speciális erkölcsi bizonyítványa. Novemberben emeltek vádat ellene kiskorú veszélyeztetése miatt."
-    },
-    {
-      "title": "Minden várakozást alulmúlt az EU-csúcs, ami után senki sem elégedett",
-      "link": "https://telex.hu/kulfold/2026/11/28/eu-europai-tanacs-koltsegvetes-ukrajna-magyar-peter-antonio-costa",
-      "summary": "Eleve nem számítottak megállapodásra, de némi haladás mellett többen kivonultak egyeztetésekről. Akadtak, akik az ülés elnökét kritizálták, miközben fogy az idő, hogy dűlőre jussanak az EU hétéves költségvetéséről. Magyar Péter szerint az EU-csúcs végére távolabb voltak egymástól a tagállami vezetők, mint az elején."
-    },
-    {
-      "title": "Az energiaárak jövőre végre Magyarország oldalára állhatnak",
-      "link": "https://telex.hu/g7/penz/2026/11/28/energiaarak-olaj-gaz-2027-kilatasok-magyar-gazdasag",
-      "summary": "Ha a 2027-re várt kedvező olaj- és gázpiaci folyamatoknak akár csak egy része megvalósul, az energia az elmúlt évek ellenszele után végre némi hátszelet adhat a magyar gazdaságnak."
-    },
-    {
-      "title": "„Nincs újjáépítés, nincs helyreállítás, semmi, ami javítana a helyzeten” – Gázában az újabb télre készülnek",
-      "link": "https://telex.hu/kulfold/2026/11/28/deutsche-welle-gaza-tel-izrael-haboru",
-      "summary": "Családok romházakban, mások beázó sátrakban kénytelenek átélni a sokadik telet a szétlőtt városban. A Deutsche Welle riportja."
-    },
-    {
-      "title": "Pozitívan értékelte a Tisza-kormány gazdaságpolitikáját az egyik nagy hitelminősítő",
-      "link": "https://telex.hu/gazdasag/2026/11/27/s-p-global-ratings-negativrol-stabilra-magyar-allamados-osztalyzat-kilatasat",
-      "summary": "A S&amp;P érvényben hagyta Magyarország BBB mínusz adósbesorolását, de a negatív kilátást stabilra módosította."
-    },
-    {
-      "title": "Elon Musk két SpaceX részvényt ígér minden amerikai gyereknek",
-      "link": "https://telex.hu/gazdasag/2026/11/27/elon-musk-spacex-reszveny-gyerekek-mesterseges-intelligencia",
-      "summary": "Egyet a SpaceX-től, egyet közvetlenül a világ leggazdagabb emberétől kaphatnak."
-    },
-    {
-      "title": "A nagy túlélő akkor is bukhat, ha végül nyer, Franco diktatúrája óta először kerülhet kormányra a szélsőjobb",
-      "link": "https://telex.hu/kulfold/2026/11/27/spanyolorszag-valasztas-pedro-sanchez-alberto-nunez-feijoo-felmeresek-neppart-szocialistak-vox",
-      "summary": "Vasárnap előrehozott választáson mondanak ítéletet Európa legfontosabb szocialista vezetőjének elmúlt nyolc évéről Spanyolországban. Pedro Sánchez a közhangulatot próbálta meglovagolni, és pártja erősödött is a kampányhajrában. 10 éve elképzelhetetlennek tűnt, most nagy esélye van, hogy az Orbán-szövetséges Vox ott legyen egy jobboldali kormányban."
-    },
-    {
-      "title": "Jobb későn, mint soha: orosz evezősöket tiltottak el 12 évvel a doppingvétség elkövetése után",
-      "link": "https://telex.hu/sport/2026/11/27/orosz-evezosoket-tiltottak-el-12-evvel-a-doppingvetseg-elkovetese-utan",
-      "summary": "A versenyzéstől már évekkel ezelőtt visszavonult sportolóktól 2014-ben levett minták három tiltott anabolikus szteroidot is tartalmaztak."
-    }
-  ],
+  "Telex": [],
   "Portfolio": [],
   "444": [
     {
-      "title": "Azért szüntetik meg a Nemzeti Pedagógus Kart Lannert judit szerint, mert a tanárok alig kaptak tőlük segítséget",
-      "link": "https://444.hu/2026/11/28/azert-szuntetik-meg-a-nemzeti-pedagogus-kart-lannert-judit-szerint-mert-a-tanarok-alig-kaptak-toluk-segitseget?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Az Orbánék által létrehozott szervezetben kötelező volt a tagság, az új kormány most egy monstre felmérésre hivatkozik."
+      "title": "Hackerek törtek be az amerikai légierő felhőalapú rendszerébe",
+      "link": "https://444.hu/2026/11/28/hackerek-tortek-be-az-amerikai-legiero-felhojebe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "A támadás miatt érzékeny harcászati, személyzeti és logisztikai adatok nagy mennyisége került veszélybe."
     },
     {
-      "title": "HVG: Engedett a civil tiltakozásnak a kínai gyógyszergyártó, egyelőre nem épül tovább a gödöllői gyár",
-      "link": "https://444.hu/2026/11/28/hvg-engedett-a-civil-tiltakozasnak-a-kinai-gyogyszergyarto-egyelore-nem-epul-tovabb-a-godolloi-gyar?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A földmunkák után leállítják a beruházást, külső szakértő vizsgálja felül a környezeti hatástanulmányt."
+      "title": "Az NVVH nyomozati elnökhelyettese levetítette a Seszták-ügy előásott milliárdjairól szóló videó hosszabb változatát",
+      "link": "https://444.hu/2026/11/28/az-nvvh-nyomozati-elnokhelyettese-levetitette-a-sesztak-ugy-eloasott-milliardjairol-szolo-video-hosszabb-valtozatat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Tasnády Katalin egy konferencián arról beszélt, pontos információjuk volt arról, hol keressék a pénzt."
     },
     {
-      "title": "Az utolsó hétvégére nagyjából már tényleg száraz lesz a november",
-      "link": "https://444.hu/2026/11/28/az-utolso-hetvegere-nagyjabol-mar-tenyleg-szaraz-lesz-a-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Vége a csapadékos időnek, a fél országban a nap is kisüthet."
+      "title": "Rétvári Bence lett a KDNP elnöke",
+      "link": "https://444.hu/2026/11/28/retvari-bence-lett-a-kdnp-elnoke?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Semjén Zsolt 23 év után adta át a stafétát."
     },
     {
-      "title": "Újabb fapados ment csődbe, a Norse Atlantic Airways is beadta a kulcsot",
-      "link": "https://444.hu/2026/11/28/ujabb-fapados-ment-csodbe-a-norse-atlantic-airways-is-beadta-a-kulcsot?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Az iráni háború miatt megugró kerozinárak egyre több légitársaságot hoznak kritikus helyzetbe. Jövőre már a jegyárakon is érezni lehet majd a hatást."
+      "title": "Besokallt az egri fideszes önkormányzati képviselő",
+      "link": "https://444.hu/2026/11/28/besokallt-az-egri-fideszes-onkormanyzati-kepviselo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Lemond és visszavonul a politikától."
     },
     {
-      "title": "Annyira kevés volt a víz idén a folyókban, hogy meg kell hosszabbítani a vízmércéket",
-      "link": "https://444.hu/2026/11/28/annyira-keves-volt-a-viz-iden-a-folyokban-hogy-meg-kell-hosszabbitani-a-vizmerceket?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A súlyos aszály olyan szintet ért el 2026-ban, hogy a Dunán, a Tiszán és a Maroson át kell alakítani a mérőállomásokat is."
+      "title": "Egészségesebben étkezni valóban macerásabb, de egyáltalán nem drágább",
+      "link": "https://444.hu/2026/11/28/egeszsegesebben-etkezni-valoban-macerasabb-de-egyaltalan-nem-dragabb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "KSH-s és saját adatok alapján öszeállítottuk az átlagos magyar hétköznapi menüt, aztán orvosi ajánlások alapján készítettünk egy egészségesebbet is. Még spóroltunk is néhány százast."
     },
     {
-      "title": "Meghalt Dániel Péter ügyvéd, Izraelben élő politikai aktivista",
-      "link": "https://444.hu/2026/11/28/meghalt-daniel-peter-ugyved-az-izraelben-elo-politikai-aktivista?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Horthy-szobrot öntött le, összekente az Alaptörvényt, majd elhagyta Magyarországot: a 2010-es évek elejének hírhedt gyurcsányista ügyvédje 57 éves volt."
+      "title": "Szappan segítségével szökött meg egy rab véccézés közben Manchesterben",
+      "link": "https://444.hu/2026/11/28/szappan-segitsegevel-szokott-meg-egy-rab-veccezes-kozben-manchesterben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Régi vágású módszer, de működik."
     },
     {
-      "title": "Izraeli támadás ért egy gázai klinikát, az Orvosok Határok Nélkül két munkatársa meghalt",
-      "link": "https://444.hu/2026/11/28/izraeli-tamadas-ert-egy-gazai-klinikat-az-orvosok-hatarok-nelkul-ket-munkatarsa-meghalt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Izrael szerint a Hamász tagjai voltak, a segélyszervezet szerint a hadsereg pontosan tudta, hogy klinikát támad."
+      "title": "A MÁV vezérigazgatója szerint valószínűleg nem az ajtók visszatérő hibája okozta a mezőkövesdi vonatbalesetet",
+      "link": "https://444.hu/2026/11/28/a-mav-vezerigazgatoja-szerint-valoszinuleg-nem-az-ajtok-visszatero-hibaja-okozta-a-mezokovesdi-vonatbalesetet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "A vonat indulása előtt végeztek ajtónyitási és -zárási próbát."
     },
     {
-      "title": "Hétvégi olvasnivalók improvizatív politikáról, lemosott szégyenről, színházi ügyekről és az orosz imperializmusról",
-      "link": "https://444.hu/2026/11/28/hetvegi-olvasnivalok-improvizativ-politikarol-lemosott-szegyenrol-szinhazi-ugyekrol-es-az-orosz-imperializmusrol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Azaz itt a 444 napindító hírlevelének hétvégi kiadása."
+      "title": "Globális káosz jöhet, az AI alapjaiban fenyegeti a banki adatok és más titkos információk biztonságát",
+      "link": "https://444.hu/2026/11/28/globalis-kaosz-johet-az-ai-alapjaiban-fenyegeti-a-banki-adatok-es-mas-titkos-informaciok-biztonsagat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Ha igazak az értesülések, a bankoknak, kormányoknak és titkosszolgálatoknak sürgősen át kell alakítaniuk az informatikai rendszereiket. Csak még az nincs meg, hogyan."
     },
     {
-      "title": "Újabb 123 ember haláláért ítélték el a kenyai szektavezért, aki halálra éheztette a híveit",
-      "link": "https://444.hu/2026/11/28/ujabb-123-ember-halalaert-iteltek-el-a-kenyai-szektavezert-aki-halalra-eheztette-a-hiveit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Mackenzie azt hirdette, hogy a halálos böjtöléssel lehet találkozni Jézussal, 190 gyerek haláláért is ő felel."
+      "title": "A bolgár ultrák is Európát akarták megvédeni Nyugat-Európában, durván összeverték őket",
+      "link": "https://444.hu/2026/11/28/a-bolgar-ultrak-is-europat-akartak-megvedeni-nyugat-europaban-durvan-osszevertek-oket?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "A Levszki szurkolói náci karlendítésekkel provokálták, az OM baloldlai ultrái megtámadták a szektorukat. Diplomáciai afférba torkollot az Európa-Liga meccs."
     },
     {
-      "title": "Már három hónapja jelezték, hogy nem jó a Borsod InterCity egyik ajtaja",
-      "link": "https://444.hu/2026/11/28/mar-harom-honapja-jeleztek-hogy-nem-jo-a-borsod-intercity-egyik-ajtaja?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Már nyáron is gond volt az ajtónyitással azon a vonalon, amelyen halálos sérüléseket szenvedett egy fiatal lány."
+      "title": "Brutális gyorsasággal apadnak a világ folyói és tavai az elmúlt évek rekordmelegei miatt",
+      "link": "https://444.hu/2026/11/28/brutalis-gyorsasaggal-apadnak-a-vilag-folyoi-es-tavai-az-elmult-evek-rekordmelegei-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Hiába hull több csapadék globálisan, az édesvízkészlet így is jelentősen csökkent, már két év alatt is."
     },
     {
-      "title": "Egy katartikus könyv, amit mindenkinek el kell olvasnia, aki nem beszél ukránul",
-      "link": "https://444.hu/jo/2026/11/28/egy-katartikus-konyv-amit-mindenkinek-el-kell-olvasnia-aki-nem-beszel-ukranul?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Vonnák Diána Ellenség című könyve nemcsak az orosz-ukrán háborút mutatja meg fájdalmasan életközelien, de azt is, hogy közben Magyarország hogyan változott meg a felismerhetetlenségig, egyre-másra termelve ki maga körül az ellenségképeket – migránsok, ukránok, nemváltó költők vagy független szakértők képében."
+      "title": "A rabszállítóval lógott meg a terhes rab, miközben beugrottak hamburgerezni az őrei",
+      "link": "https://444.hu/2026/11/28/a-rabszallitoval-logott-meg-a-terhes-rab-mikozben-beugrottak-hamburgerezni-az-orei?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Az autólopásokért hat évre ítélt nőt szerda óta keresik Új-Mexikóban."
     },
     {
-      "title": "GFG még Orbánnál is nagyobb orbánista, de a saját propagandáját már ő sem vette be",
-      "link": "https://444.hu/2026/11/28/gfg-meg-orbannal-is-nagyobb-orbanista-de-a-sajat-propagandajat-mar-o-sem-vette-be?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "G. Fodor Gábor sem hitte el azt, amit a saját lapja írt arról, hogy Juhász Péter nőverő, Vona Gábor meg melegbulikba járt, de publikálta, mert a 888-ra nem propagandaként, hanem dárdaként tekintett. Puzsér Róbert három és fél órás kínvallatásra hívta a fideszes ideológust, aki bele is ment. Brutális volt."
+      "title": "Hét gyerek meghalt, közel százan megsérültek, amikor egy iskolanál felrobbant a robbanóanyag-raktár Afganisztánban",
+      "link": "https://444.hu/2026/11/28/het-gyerek-meghalt-kozel-szazan-megserultek-amikor-egy-iskolanal-felrobbant-a-robbanoanyag-raktar-afganisztanban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Egy bánya épp az iskolaépület mellett tárolta a robbanóanyagokat."
     },
     {
-      "title": "Egy lépéssel távolabb a bóvlitól a magyar államadósság: az S&amp;P javított a még Nagy Márton idején adott negatív kilátáson",
-      "link": "https://444.hu/2026/11/27/hitelminosito-sp-szuveren-allamadossag-orszagjelentes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Újabb hitelminősítő javította a leminősítést valószínűsítő negatívról stabilra az adósbesorolás kilátásait. Az S&amp;P szerint a kormány 2028-tól veheti fontolóra az ágazati különadók kivezetését."
+      "title": "Currywurstozó nyílt Hitler berlini bunkere fölött, ahol a Führer öngyilkos lett",
+      "link": "https://444.hu/2026/11/28/currywurstozo-nyilt-hitler-berlini-bunkere-folott-ahol-a-fuhrer-ongyilkos-lett?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Évtizedek óta próbálják minél jellegtelenebbé tenni a helyszínt, nehogy neonáci zarándokhellyé váljon."
     },
     {
-      "title": "Belgiumban leállították a Google egyik adatközpontjának építését",
-      "link": "https://444.hu/2026/11/27/belgiumban-leallitottak-a-google-egyik-adatkozpontjanak-epiteset?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A techvállalat eltért az építési engedélytől."
+      "title": "Borízű hang #296 [XL]: Itt az igazi rendszerváltás: a miniszterelnök kézzel ért labdába!",
+      "link": "https://444.hu/2026/11/28/borizu-hang-296-xl-itt-az-igazi-rendszervaltas-a-miniszterelnok-kezzel-ert-labdaba?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "A magánellátás ott kezdődik, hogy tölcsért dugnak a seggedbe. Anti-vezetőszár mozgalom. Lombfúvókat Matolcsy mellé! Hülyék zongoraversenye. Inkább egy norvég beállós, mint vécépapír az iskolában!"
     },
     {
-      "title": "A Földközi-tengeren is zajlik az orosz-ukrán háború, egy orosz katonai hajókonvoj inkább vissza is fordult, nehogy elsüllyesszék az ukrán drónok",
-      "link": "https://444.hu/2026/11/27/a-foldkozi-tengeren-is-zajlik-az-orosz-ukran-haboru-egy-orosz-katonai-hajokonvoj-inkabb-vissza-is-fordult-nehogy-elsullyesszek-az-ukran-dronok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Katonai járműveket szállítottak volna a Wagner-csoport utódjának, az Afrika-hadtestnek."
+      "title": "Államfő a hágai bíróság előtt: hétfőn kezdődik a véres drogháborút indító Fülöp-szigeteki elnök pere",
+      "link": "https://444.hu/2026/11/28/allamfo-a-hagai-birosag-elott-hetfon-kezdodik-a-veres-droghaborut-indito-fulop-szigeteki-elnok-pere?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Rodrigo Duterte lehet az első volt államfő, akit elítél a Nemzetközi Büntetőbíróság."
     }
   ],
   "HVG": [
     {
-      "title": "És milyen jó, hogy elsírta magát! – A tiszás képviselőnő emlékeztet: lehet más a politika",
-      "link": "https://hvg.hu/360/20261128_siro-tisza-kepviselo-goroghne-bocskai-eva-parlament-siras-fidesz",
-      "summary": "„Sosem lesz belőlem jó politikus”, mondta Göröghné Bocskai Éva tiszás képviselő, miután az őt ért megalázások miatt elsírta magát a parlamentben. És tényleg nem sokszor láttunk ilyet a tisztelt házban – sajnos. Vélemény."
+      "title": "Pochettino második bajnoki meccsén is 4:0-ra kapott ki a Manchester United",
+      "link": "https://hvg.hu/sport/20261128_pochettino-masodik-bajnoki-meccsen-is-4-0-ra-kapott-ki-a-manchester-united",
+      "summary": "Most otthon nem bírtak a Brentforddal."
     },
     {
-      "title": "Meghalt Dániel Péter ügyvéd, politikai aktivista",
-      "link": "https://hvg.hu/itthon/20261128_meghalt-daniel-peter-ugyved-politikai-aktivista",
-      "summary": "Ő kente össze  kaszinótojással a Nemzeti Együttműködés Nyilatkozatát. Politikai aktivizmusa összekapcsolódott a korai DK-val."
+      "title": "Konkrét ügyekben együttműködik az AfD-vel a szélsőbaloldali BSW, a Moszkvával való megegyezésben például egyetértenek",
+      "link": "https://hvg.hu/vilag/20261128_konkret-ugyek-egyuttmukodes-afd-szelsobal-bsw-moszkva-megegyezes",
+      "summary": "A pártvezetés kezdeményezésére megszavazott határozat szerint azt nem tolerálnák, hogy a szélsőjobboldali párt kormányra kerüljön, de konkrét ügyekben készek együttműködni a többi párt által karanténban tartott AfD-vel."
     },
     {
-      "title": "Infografikán a magyar fizetések: hol élnek, akiknek egymillió felett van az átlagbére és hol azok, akiké nem éri el a félmilliót sem?",
-      "link": "https://hvg.hu/gazdasag/20261128_atlagfizetes-kereset-statisztika-legmagasabb-es-legalacsonyabb",
-      "summary": "Minimálisan csökkentek, de továbbra is hatalmasak a területi bérkülönbségek Magyarországon: tavaly 2,75-szeres, az idén 2,71-szeres volt a legmagasabb és a legalacsonyabb átlagkereset közötti szorzó. Az idei első kilenc hónapban tizenegy járásban, illetve fővárosi kerületben haladta meg a havi bruttó egymillió forintot az átlagbér. Bár a legdinamikusabb béremelkedést az alacsonyabb keresetű járások egy részében mérték, a területi felzárkózás továbbra is lassú."
+      "title": "Évente ismétlődik valami különös a Mars légkörében, most kiderült: ez vezethet el a vízhez",
+      "link": "https://hvg.hu/tudomany/20261128_mars-legkor-vizsgalat-legkori-gazok-izotopok-valtozasa-viz",
+      "summary": "Átvizsgálták a Curiosity marsjáró 15 éve gyűjtött adatait, és olyat találtak, ami nemcsak rendkívüli, de rendkívül fontos is lehet."
     },
     {
-      "title": "Egy nap 42 üzenet – tévés műsorvezetőt zaklatott éveken át egy 46 éves férfi",
-      "link": "https://hvg.hu/itthon/20261128_zaklatott-egy-teves-musorvezetot-46-eves-ferfi",
-      "summary": "Volt, hogy hónapokon át érkezett napi 10-20 email."
+      "title": "A kecskeméti egyetem alapítványának 10 ügyletét is kifogásolja az Állami Számvevőszék",
+      "link": "https://hvg.hu/gazdasag/20261128_kecskemet-egyetem-alapitvany-10-ugylet-szamvevoszek",
+      "summary": "Közbeszerzés nélkül kapott megbízást az el nem készült egyetemi campuson Matolcsy Ádám barátjának cége is."
     },
     {
-      "title": "A Putyin okozta fenyegetéssel foglalkoznak ismét a nyugati lapok",
-      "link": "https://hvg.hu/360/20261128_a-putyin-okozta-fenyegetessel-foglalkoznak-ismet-a-nyugati-lapok",
-      "summary": "Nemzetközi lapszemle."
+      "title": "Rocky lenyomja Stallone-t – kritika az Én játszom Rockyt! című filmről",
+      "link": "https://hvg.hu/elet/20261128_en-jatszom-rockyt-kritika-stallone-farrelly",
+      "summary": "Sylvester Stallone áldását adta a saját mennybemeneteléről, a Rocky keletkezéséről szóló játékfilmre, de mit nyer a néző a közismert hollywoodi sztori felmelegítésén? Kritikánkból kiderül."
     },
     {
-      "title": "Új telefonmárka jelent meg, és rögtön azt kérdezi: lehet kicsit szélesebb?",
-      "link": "https://hvg.hu/tudomany/20261128_huawei-osta-o1-pro-uj-okostelefon",
-      "summary": "November közepén már több forrás is megerősítette, hogy a korábban elhagyott Honor után új márkával jelenik majd meg a Huawei. Már akkor is pletykáltak a kínai cég első ilyen telefonjáról, és a napokban a lepel is lehullt: a gyártó egy különleges formájú készülékkel próbálja berobbantani új telefonmárkáját, az OSTA-t."
+      "title": "Orbán, puska, pálinka: mutatunk néhány emlékezetes Semjén Zsolt-képet a HVG fotósaitól",
+      "link": "https://hvg.hu/itthon/20261128_semjen-zsolt-mini-galeria",
+      "summary": "A kereszténydemokrata politikus szombaton 23 év után köszönt le a KDNP éléről."
     },
     {
-      "title": "Szinetár Miklós a köztévé M5 csatornájáról: bár megrontották a politikával, de nagyon jó műsorok is voltak",
-      "link": "https://hvg.hu/kultura/20261128_szinetar-miklos-kozmedia",
-      "summary": "A 94 éves rendező egykor a Magyar Televízió elnökhelyettese volt."
+      "title": "Itt a Seszták-ügy milliárdjainak megtalálásáról közölt videó „rendezői változata”",
+      "link": "https://hvg.hu/itthon/20261128_sesztak-milliard-megtalalas-video-rendezoi-valtozat",
+      "summary": "Tasnády Katalin, az NVVH elnökhelyettese egy konferencián mutatta be az eredetileg közöltnél háromszor hosszabb videót a sikkasztási ügyhöz köthető raklapnyi készpénz megtalálásáról."
     },
     {
-      "title": "Kigyulladt egy lakás Budapest XIII. kerületében",
-      "link": "https://hvg.hu/itthon/20261128_kigyulladt-egy-lakas-budapest-xiii-keruleteben",
-      "summary": "Hamar sikerült eloltani a lángokat."
+      "title": "Rétvári Bencét választották a KDNP elnökévé",
+      "link": "https://hvg.hu/itthon/20261128_retvari-bencet-valasztottak-a-kdnp-elnokeve",
+      "summary": "Semjén Zsolt 23 év után a generációváltás jegyében adta át a párt irányítását."
     },
     {
-      "title": "Vasárnap végrehajthatja nagy térfoglalását a spanyol szélsőjobb – Orbánnal és Trumppal riogat szorult helyzetében Pedro Sánchez",
-      "link": "https://hvg.hu/360/20261128_hvg-spanyol-valasztas-kormanyvaltas-pedro-sanchez-psoe-pp-vox-inflacio-korrupcio",
-      "summary": "Gyökeres fordulat állhat be Spanyolországban a hétvégi választás után, a jobboldal nemcsak leválthatja a nyolc éve kormányzó szocialistákat, de először kerülhet be a kabinetbe a szélsőjobb."
+      "title": "Csaknem 900 ezerrel többen szerepelnek a szerbiai választói névjegyzékben, mint ahány nagykorú lakosa van az országnak",
+      "link": "https://hvg.hu/vilag/20261128_csaknem-900-ezerrel-tobben-szerepelnek-a-szerbiai-valasztoi-nevjegyzekben-mint-ahany-nagykoru-lakosa-van-az-orszagnak",
+      "summary": "Találtak 1466 több mint százéves embert is a választópolgárok között, a választópolgárok mintegy 40 százalékának pedig hiányosak lakcímadatai."
     },
     {
-      "title": "Videó: vaddisznó tört be egy boltba Japánban",
-      "link": "https://hvg.hu/elet/20261128_vaddiszno-tort-be-egy-boltba-japanban-heten-megserultek",
-      "summary": "Heten megsérültek. Az állatot kilőtték."
+      "title": "Jön a Honor új alakú telefonja, néhány dolgot már lehet is tudni róla",
+      "link": "https://hvg.hu/tudomany/20261128_honor-magic-v7-hajlithato-kijelzos-telefon",
+      "summary": "A Galaxy Z Fold8 és az iPhone Duo méretarányaival bírhat a Honor Magic V7. A kínai gyártó újdonsága 2027 márciusában debütálhat."
     },
     {
-      "title": "NER-es alapítványok 50 milliárd, kormányzati kommunikáció 92 milliárd – Kármán András felsorolta, mennyit tudnak spórolni az orbáni államhoz képest",
-      "link": "https://hvg.hu/gazdasag/20261128_ner-es-alapitvanyok-50-milliard-kormanyzati-kommunikacio-92-milliard-karman-andras-felsorolta-mennyit-tudnak-sporolni-az-orbani-allamhoz-kepest",
-      "summary": "Jövőre 1000 milliárdos megtakarítással számolnak."
+      "title": "Elárverezik Jankovics Marcell gyűjteményének egy részét",
+      "link": "https://hvg.hu/elet/20261128_elarverezik-jankovics-marcell-gyujtemenyenek-mutargyait",
+      "summary": "A jövő grafikusait támogatják a befolyt összegből."
     },
     {
-      "title": "Szappanos vizet itathatott egy kisfiúval az óvónő, mégis felvette egy budai óvoda",
-      "link": "https://hvg.hu/itthon/20261128_szappanos-vizet-itathatott-egy-kisfiuval-az-ovono",
-      "summary": "Végül onnan is elküldték. A vád: kétrendbeli kiskorú veszélyeztetésének bűntette."
+      "title": "Autója és kerítése is jól járhat, ha végre megfejtik a rozsdásodás titkát",
+      "link": "https://hvg.hu/360/20261128_hvg-rozsda-eso-korrozio",
+      "summary": "Hogy a víz, mondjuk esőként, hosszú távon korróziót okozhat, az jól ismert jelenség. Van azonban egy másféle módja is annak, hogy az eső támadjon."
     },
     {
-      "title": "Cserhalmi György a Nagy Ervin-féle pénzosztásról: Ez hatalmas baki volt",
-      "link": "https://hvg.hu/kultura/20261128_cserhalmi-gyorgy-nagy-ervin-penzosztas",
-      "summary": "A Nemzet Színésze nem először fogalmaz meg éles kritikát a színészből lett államtitkár tevékenységéről."
+      "title": "Hogyan őröl fel egy szépen induló kapcsolatot a házimunka és a gyereknevelés igazságtalan elosztása? – a Nobel-díjas Annie Ernaux dilemmája",
+      "link": "https://hvg.hu/360/20261128_hvg-annie-ernaux-nove-dermedve-konyv-csaladi-munkamegosztas-lazado-szellem-noi-szerepek",
+      "summary": "Amelyik nő nem akar egyedül élni, aki szexre, párkapcsolatra vágyik, annak vállalnia kell a teljes csomagot? Annie Ernaux Nővé dermedve című önéletrajzi regénye, amely évtizedes késéssel került a magyar olvasók elé egy szomorú, sokak számára ismerős folyamatot mutat be."
     },
     {
-      "title": "Fareed Zakaria: Trump nagy pofont kapott az urnáknál, de van kiút a számára",
-      "link": "https://hvg.hu/360/20261128_fareed-zakaria-trump-nagy-pofont-kapott-az-urnaknal-de-van-kiut-a-szamara",
-      "summary": "Az amerikaiaknál népszerűtlennek bizonyult az amerikai politikus által hangoztatott színtiszta populizmus jelentős része."
+      "title": "„Védjük Európát, de az mit sem törődik velünk” – évszázadok óta él az önsajnáló magyar önkép, amely megágyazott Orbán brüsszelezésének",
+      "link": "https://hvg.hu/360/20261128_hvg-mohacs-isten-buntetese-nemzethalal-trianon-kolcsey-petofi-ady-szechenyi-istvan",
+      "summary": "Mélyen bevésődött a magyar tudatba, a nemzethalál, minden katasztrófa eredője lett Mohács. Krónikások, prédikátorok, költők a vesztes csatával állítottak párhuzamba minden sorscsapást, és még a „magyar futball Mohácsát” is átéltük. Kevés gondolkodó lépett túl a búslakodáson – kik voltak ők?"
     },
     {
-      "title": "Visszatér egy telefongyártó a magyar piacra",
-      "link": "https://hvg.hu/tudomany/20261128_doro-telefon-idos-embereknek",
-      "summary": "Visszatér magyar piacra a mobiltelefonjaival és kommunikációs megoldásaival kifejezetten az idősebb korosztályt célzó Doro."
+      "title": "John Carpenter szaralaknak nevezte William Shatnert, de Kirk kapitány nem hagyta annyiban",
+      "link": "https://hvg.hu/kultura/20261128_john-carpenter-szaralaknak-nevezte-william-shatnert",
+      "summary": "A horror és a sci-fi óriásai egymásnak estek."
     }
   ],
   "BBC": [
     {
-      "title": "Pensions and benefits services still down after 'cyber incident'",
-      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that."
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
     },
     {
-      "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words."
+      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+      "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?"
+    },
+    {
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
+    },
+    {
+      "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+      "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian."
     },
     {
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
@@ -248,39 +182,14 @@
       "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
     },
     {
-      "title": "Pharmacies get new powers to swap prescriptions during shortages",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
-      "summary": "If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill."
-    },
-    {
-      "title": "Set time aside for children to read for pleasure, schools to be told",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss",
-      "summary": "The government says its new cirriculum hopes to reverse declining literacy rates and combat \"mindless scrolling\"."
-    },
-    {
-      "title": "Charity founded in Captain Tom's name bids to be struck off",
-      "link": "https://www.bbc.co.uk/news/articles/c6jeqyqzy1y7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The charity is now known as the 1189808 Foundation, having dropped the late fundraiser's name."
-    },
-    {
-      "title": "How a football team rebuilt after 19 players died in plane crash",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
-      "summary": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives."
-    },
-    {
-      "title": "‘Everything under one roof you didn't even know you needed’: Is this the end for Poundland?",
+      "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
       "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
       "summary": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops."
     },
     {
-      "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
       "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
       "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
-    },
-    {
-      "title": "The AI-powered race to get GTA 6 onto PC before Rockstar",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "summary": "With an official PC version potentially still months away, fans are getting impatient."
     },
     {
       "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
@@ -288,27 +197,57 @@
       "summary": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost."
     },
     {
-      "title": "Who should get the flu vaccine this winter and why?",
+      "title": "The AI-powered race to get GTA 6 onto PC before Rockstar",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "summary": "With an official PC version potentially still months away, fans are getting impatient."
+    },
+    {
+      "title": "Flu cases are rising - should you get a vaccine now?",
       "link": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
       "summary": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?"
     },
     {
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter."
+      "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
+      "link": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Two forces are being investigated after Friday's late night crash on Rugeley Road in Hednesford."
     },
     {
-      "title": "UK set for break from harsh cold as temperatures climb into next week",
-      "link": "https://www.bbc.co.uk/weather/articles/ckq5v8pgxx1qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Met Office data shows that November so far has been colder than normal, but temperatures are set to rise as December approaches."
+      "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words."
     },
     {
-      "title": "New satellite data shows how fast some African cities are sinking",
-      "link": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-      "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows."
+      "title": "Man arrested on suspicion of murdering girl, 16",
+      "link": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The girl was found at a property in east London on Friday afternoon after fears about her welfare."
+    },
+    {
+      "title": "Channel 4 executive defends Huw Edwards documentary",
+      "link": "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
+      "summary": "The broadcaster defends its decision to interview the disgraced ex-BBC newsreader in an upcoming documentary."
+    },
+    {
+      "title": "Girl honoured for shielding sister in Southport attack",
+      "link": "https://www.bbc.co.uk/news/articles/cjkgkl76167qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Police say her actions almost certainly saved her sister's life."
     }
   ],
   "TechCrunch": [
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
+    {
+      "title": "This new sports app is designed specifically for women’s sports",
+      "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling."
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+    },
     {
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -368,21 +307,6 @@
       "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
       "link": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
       "summary": "The password manager maker said an attacker gained access to an employee's corporate account and took some information about customers."
-    },
-    {
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development."
-    },
-    {
-      "title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers",
-      "link": "https://techcrunch.com/2026/11/25/doj-accuses-former-cyber-executive-of-defrauding-ransomware-victims-by-secretly-paying-hackers/",
-      "summary": "U.S. prosecutors accused the former executive of defrauding victims of ransomware by paying the hackers, charging victims more, and pocketing the difference."
-    },
-    {
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said."
     }
   ],
   "Nature": [

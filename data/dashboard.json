@@ -1,102 +1,97 @@
 {
   "hungary": [
     {
-      "title": "Habony és Tombor 11-11 milliárd lelépési díjat kaphatnak egy francia multitól",
-      "summary": "A francia Veolia cég kivásárlásában kulcsszerepet játszó Habony Árpád és Tombor András cégei 11-11 milliárd forintos lelépési díjat kaphatnak, miután kikerülnek a koncessziós szerződés alól. Ez az ügylet jelentős politikai és gazdasági visszhangot vált ki, felvetve kérdéseket a közpénzek felhasználásával kapcsolatban.",
+      "title": "Árulják a magyar Tescót",
+      "summary": "A Telex információi szerint eladó a magyar Tesco, és jelenleg a Wallis Csoport maradt az egyetlen komoly hazai érdeklődő.",
       "importance": 5
     },
     {
-      "title": "Megjelentek a nyugdíjemelés részletei",
-      "summary": "Közzétették a jövő évi nyugdíjemelés pontos részleteit, amely számos idős embert érint majd. Az emelés mértékéről és annak kifizetésének módjáról szóló információk kiemelten fontosak a nyugdíjasok számára.",
-      "importance": 5
-    },
-    {
-      "title": "Az Orbán-kormányok 16 éve alatt annyian mentek el a Külügyből, hogy többször is tokkal-vonóval lecserélődött a teljes állomány",
-      "summary": "Az elmúlt 16 évben több mint 5600 dolgozó távozott a Külügyminisztériumból, ami a teljes állomány többszöri lecserélődését jelenti. Ez a fluktuáció felveti a magyar diplomácia és külügyi szakértelem folytonosságának kérdését.",
+      "title": "December 8-án szűnik meg az árrésstop",
+      "summary": "Hamarosan véget ér az árrésstop időszaka, a intézkedés december 8-án szűnik meg.",
       "importance": 4
     },
     {
-      "title": "Térképre vittük a kórházi fertőzési adatokat – többszörös eltérések is akadnak a megyei kórházak között",
-      "summary": "Nyilvánosságra hozták a kórházi fertőzésekre vonatkozó adatokat, amelyek súlyos eltéréseket mutatnak a megyei kórházak között. A jelentés rávilágít a betegek biztonságát érintő kihívásokra és az egészségügyi rendszer problémáira.",
+      "title": "Uniós támogatás az aszálykárok helyreállítására",
+      "summary": "Az EU Szolidaritási Alapjából 2,2 milliárd forint előleget kap Magyarország az aszály és az erdőtüzek utáni helyreállításra.",
       "importance": 4
+    },
+    {
+      "title": "Elpusztult Pablo, a legidősebb szélesszájú orrszarvú",
+      "summary": "Elpusztult a veszprémi állatkertben Pablo, aki Európa legidősebb szélesszájú orrszarvúja volt.",
+      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Egyre jobban szenved az orosz olajipar az ukrán támadások és a szankciók miatt",
-      "summary": "Az ukrán dróntámadások és a nemzetközi szankciók együttesen súlyos károkat okoznak az orosz olajiparnak. Ez a helyzet gyengíti Oroszország gazdaságát és befolyásolja a háború finanszírozási képességét.",
+      "title": "Meghalt Michael Caine",
+      "summary": "Elhunyt a brit filmművészet ikonikus legendája, Michael Caine, aki számtalan emlékezetes szereppel ajándékozta meg a közönséget.",
       "importance": 5
     },
     {
-      "title": "Akár 38 ezer ukrán gyereket is elhurcolhattak az oroszok 2022 óta, sokan katonai kiképzést kaptak, másokat oroszbaráttá akartak nevelni",
-      "summary": "Becslések szerint 2022 óta akár 38 ezer ukrán gyereket is Oroszországba hurcolhattak, ahol sokukat katonai kiképzésre kényszerítettek, vagy oroszbarát ideológiára próbálták nevelni. Ez a lépés súlyos háborús bűncselekménynek minősül, és felveti a nemzetközi humanitárius jog megsértésének kérdését.",
+      "title": "Több mint százan haltak meg egy migránshajó balesetében",
+      "summary": "Felborult egy Szenegálból Európába tartó hajó Mauritánia partjainál, a tragédiában több mint száz ember életét vesztette.",
       "importance": 5
     },
     {
-      "title": "Lengyelország hadat üzenne Oroszországnak, ha az megtámadná bármely balti államot",
-      "summary": "Lengyelország határozottan kijelentette, hogy háborúba lépne Oroszországgal, ha az megtámadná bármely balti NATO-tagállamot. Ez a nyilatkozat súlyos feszültségeket jelez a térségben, és rávilágít a hidegháború óta nem látott európai biztonsági kockázatokra.",
-      "importance": 5
+      "title": "Trump bejelentése Törökországról és az F-35-ösökről",
+      "summary": "Donald Trump közlése szerint Törökország beleegyezett, hogy megszabadul az orosz légvédelmi rendszereitől, cserébe ötödik generációs F-35-ös vadászgépeket kap.",
+      "importance": 4
     },
     {
-      "title": "A nyugdíjas izraeli tábornokok palesztinokat védenek a ciszjordániai telepesek támadásaitól",
-      "summary": "Meglepő módon, nyugdíjas izraeli tábornokok álltak ki a palesztinok védelmében a ciszjordániai telepesek támadásaival szemben. Ez a kezdeményezés rávilágít az izraeli társadalmon belüli megosztottságra, és új perspektívát nyújt a konfliktus megértéséhez.",
-      "importance": 5
+      "title": "A Ford befejezi az autógyártást Németországban",
+      "summary": "A Ford bejelentette, hogy száz év után végleg bezárja németországi autógyártási üzemeit.",
+      "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "Így lett az Nvidia játékchip-gyártóból trillió dolláros AI-óriás",
-      "summary": "Az Nvidia, a kezdeti játékchip-gyártó mára trillió dolláros értékű mesterséges intelligencia (AI) óriássá nőtte ki magát. Ez a fejlődés rávilágít az AI technológia robbanásszerű növekedésére és ipari dominanciájára.",
-      "importance": 5
-    },
-    {
-      "title": "Burnham figyelmeztet: az AI fordulóponthoz érkezik, új biztonsági intézkedések kellenek",
-      "summary": "Andy Burnham, Manchester polgármestere figyelmeztetett, hogy a mesterséges intelligencia fordulópontjához érkezett, és sürgősen új biztonsági intézkedéseket kell bevezetni. A gyors fejlődés szabályozási kihívásokat és etikai kérdéseket vet fel.",
-      "importance": 5
-    },
-    {
-      "title": "Az OpenAI is csatlakozik az Anthropic felhívásához az AI fejlesztésének lassítására",
-      "summary": "Az OpenAI, az Anthropic nyomdokain haladva, felhívást tett közzé a mesterséges intelligencia fejlesztésének ütemezésére és szabályozására. Ez a konszenzus a vezető AI cégek között jelzi a technológia biztonságos és etikus fejlődésének fontosságát.",
+      "title": "Claude beszélgetés az Apple Watchon",
+      "summary": "Mostantól közvetlenül az Apple Watchon keresztül is lehet használni a Claude mesterséges intelligenciát hangalapon.",
       "importance": 4
     },
     {
-      "title": "Az Egyesült Királyság szerint a nyugdíjügyi minisztérium elleni kibertámadást AI segítette",
-      "summary": "Az Egyesült Királyság bejelentette, hogy a nyugdíjügyi minisztériumot ért kibertámadást mesterséges intelligencia (AI) eszközökkel segítették. Ez az eset rávilágít az AI növekvő szerepére a kiberbiztonsági fenyegetésekben és a kritikus infrastruktúrák sebezhetőségére.",
+      "title": "A Google javította az Authenticator hibáját",
+      "summary": "A Google kiadott egy frissítést, amely kijavította azt az Authenticator bugot, ami miatt az iPhone-felhasználók ki voltak zárva a fiókjaikból.",
       "importance": 4
+    },
+    {
+      "title": "Az Amazon kiadta első nyílt súlyú modelljét",
+      "summary": "Az Amazon bemutatta első nyílt súlyú modelljét, az Ergo-t, amely a vállalati adatok védelmét szolgálja.",
+      "importance": 3
+    },
+    {
+      "title": "SpaceX és a chipek",
+      "summary": "A SpaceX tervei szerint évente 19 milliárd dollár értékű chipet fog kilőni az űrbe.",
+      "importance": 3
     }
   ],
   "science": [
     {
-      "title": "A Holdnak saját hivatalos időre van szüksége: a tudósok nem értenek egyet abban, hogy mi legyen az",
-      "summary": "A Holdon végzett jövőbeli missziók és települések megkövetelik egy hivatalos Hold-idő bevezetését, de a tudósok még nem jutottak konszenzusra az optimális rendszerről. Ez a kihívás a fizika alapjaival és a nemzetközi együttműködéssel kapcsolatos kérdéseket vet fel az űrben.",
+      "title": "Emberi neuronokon futó számítógépek",
+      "summary": "A kutatók olyan biológiai számítógépeket fejlesztenek, amelyek emberi agysejtekkel, azaz neuronokkal működnek.",
       "importance": 5
     },
     {
-      "title": "Végre megfejtették az agy beszédért felelős területének rejtélyes szerepét",
-      "summary": "Hosszú kutatások után a tudósok végre megfejtették az agy beszédért felelős egyik területének eddig ismeretlen szerepét. Ez a felfedezés mélyebb betekintést nyújt az emberi kommunikáció és a nyelvi feldolgozás biológiai alapjaiba.",
-      "importance": 5
-    },
-    {
-      "title": "Életmentő rákgyógyszert pumpál ki egy növény",
-      "summary": "Kutatók felfedezték, hogy egy speciálisan módosított növény képes életmentő rákgyógyszert termelni, ígéretes alternatívát kínálva a hagyományos gyártási módszerekkel szemben. Ez az áttörés új utakat nyithat a gyógyszergyártásban és a terápiák fejlesztésében.",
-      "importance": 5
-    },
-    {
-      "title": "A biológusok egyre inkább megszeretik a kvantumszámítógépeket. Ezért.",
-      "summary": "A biológusok egyre gyakrabban fordulnak a kvantumszámítógépekhez, hogy komplex problémákat oldjanak meg a biológiai rendszerekben. A kvantumtechnológia új lehetőségeket nyit meg a gyógyszerkutatásban, a génszekvenálásban és a molekuláris modellezésben.",
+      "title": "Anthropic kvantumtörő algoritmus",
+      "summary": "Az Anthropic kiadott egy kvantumkód-feltörő algoritmust, de a kutatók szerint az internet jelenleg még biztonságban van.",
       "importance": 4
+    },
+    {
+      "title": "AI a Nobel-díjas kutatások keresésében",
+      "summary": "A mesterséges intelligencia alkalmazása jelentősen felgyorsíthatja és kiszélesítheti a jelentős tudományos áttörések keresését.",
+      "importance": 4
+    },
+    {
+      "title": "Változó ökoszisztémák védelme",
+      "summary": "A szakértők szerint a védett területek kijelölésekor a jövőbeli ökoszisztéma-változásokat is kötelezően figyelembe kell venni.",
+      "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Eladó Michael Schumacher V10-es kézi váltós utcai Porschéja",
-      "summary": "Michael Schumacher, a Forma-1 legenda egykori V10-es, kézi váltós utcai Porschéja eladósorba került, ami rendkívüli érdeklődést vált ki a gyűjtők és a motorsportrajongók körében. Az autó nemcsak ritkaság, de egy sportikonhoz is kötődik.",
+      "title": "Történelmi forduló a Serie A-ban",
+      "summary": "Olasz bajnoki labdarúgó-mérkőzésen először fordult elő olyan, hogy egyetlen hazai gólszerző sem akadt egy adott fordulóban.",
       "importance": 3
-    },
-    {
-      "title": "Akár 900 lóerővel támadhat a vadonatúj BMW X5 M",
-      "summary": "Megjelent a vadonatúj BMW X5 M modell, amely akár 900 lóerős teljesítménnyel is elérhető, és a sportos SUV szegmensben kíván dominálni. Az autó a nagy teljesítményű járművek kedvelőinek szól, és a sportos autózás élményét hozza el.",
-      "importance": 2
     }
   ]
 }

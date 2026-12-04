@@ -1,96 +1,106 @@
 {
   "hungary": [
     {
-      "title": "Árulják a magyar Tescót",
-      "summary": "A Telex információi szerint eladó a magyar Tesco, és jelenleg a Wallis Csoport maradt az egyetlen komoly hazai érdeklődő.",
+      "title": "Négy magyar meghalt egy olaszországi autópályán történt balesetben",
+      "summary": "Tragikus balesetet szenvedett négy magyar férfi egy olaszországi autópályán, a hírt a hazai hírportálok is megerősítették. Az eset körülményeit a helyi hatóságok még vizsgálják.",
       "importance": 5
     },
     {
-      "title": "December 8-án szűnik meg az árrésstop",
-      "summary": "Hamarosan véget ér az árrésstop időszaka, a intézkedés december 8-án szűnik meg.",
+      "title": "Rendkívüli teljes kúriai ülést hívott össze Varga Zs. András",
+      "summary": "Az Országos Bírói Tanács hat tagja az államfőnél kezdeményezte a Kúria elnökének eltávolítását. Ezt követően Varga Zs. András rendkívüli teljes kúriai ülést hívott össze az ügyben.",
       "importance": 4
     },
     {
-      "title": "Uniós támogatás az aszálykárok helyreállítására",
-      "summary": "Az EU Szolidaritási Alapjából 2,2 milliárd forint előleget kap Magyarország az aszály és az erdőtüzek utáni helyreállításra.",
+      "title": "Tiltott pártfinanszírozásra gyanaksznak a Fudan-alapítvány pénzeiből",
+      "summary": "Gyanús vásárlások és milliós munkaszerződések merültek fel a kampány idején, miután a minisztérium feljelentést tett tiltott pártfinanszírozás gyanúja miatt. A pénzeket a Fudan-alapítvány forrásaiból költhették el.",
       "importance": 4
     },
     {
-      "title": "Elpusztult Pablo, a legidősebb szélesszájú orrszarvú",
-      "summary": "Elpusztult a veszprémi állatkertben Pablo, aki Európa legidősebb szélesszájú orrszarvúja volt.",
+      "title": "Alkotmánybírósághoz fordul a reklámszövetség a közterületi reklámpiac miatt",
+      "summary": "A reklámcégek és a reklámszövetség az Alkotmánybírósághoz fordulnak a köztéri hirdetések drasztikus visszaszorítása miatt. Sérelmezik a piacot átalakító hirtelen intézkedéseket.",
       "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Meghalt Michael Caine",
-      "summary": "Elhunyt a brit filmművészet ikonikus legendája, Michael Caine, aki számtalan emlékezetes szereppel ajándékozta meg a közönséget.",
+      "title": "Száműzött ellenzéki vezető tért vissza Venezuelába",
+      "summary": "Hazatért Venezuelába az ország elűzött ellenzéki vezetője, Edmundo González. A lépés felkavarhatja a helyi politikai erőviszonyokat.",
       "importance": 5
     },
     {
-      "title": "Több mint százan haltak meg egy migránshajó balesetében",
-      "summary": "Felborult egy Szenegálból Európába tartó hajó Mauritánia partjainál, a tragédiában több mint száz ember életét vesztette.",
-      "importance": 5
-    },
-    {
-      "title": "Trump bejelentése Törökországról és az F-35-ösökről",
-      "summary": "Donald Trump közlése szerint Törökország beleegyezett, hogy megszabadul az orosz légvédelmi rendszereitől, cserébe ötödik generációs F-35-ös vadászgépeket kap.",
+      "title": "Letartóztatták és elítélték a meggyilkolt hongkongi influencer volt férjét",
+      "summary": "Bűnösnek találták Abby Choi meggyilkolásában a hongkongi influencer volt férjét és családtagjait. Az ügy hatalmas felháborodást keltett a térségben.",
       "importance": 4
     },
     {
-      "title": "A Ford befejezi az autógyártást Németországban",
-      "summary": "A Ford bejelentette, hogy száz év után végleg bezárja németországi autógyártási üzemeit.",
-      "importance": 4
+      "title": "Rekordot döntött a világ milliárdosainak száma",
+      "summary": "Egy jelentős banki elemzés szerint soha nem látott magasságba emelkedett a világ leggazdagabb embereinek száma. A globális vagyoni egyenlőtlenségek ezzel párhuzamosan tovább nőnek.",
+      "importance": 3
+    },
+    {
+      "title": "Befagyasztotta a lengyel parlament a gázárakat 2027-ig",
+      "summary": "A lakosság védelme érdekében a lengyel parlament úgy határozott, hogy befagyasztja a gázárakat 2027-ig. A döntés célja a kiszámíthatóság fenntartása az energiapiacon.",
+      "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Claude beszélgetés az Apple Watchon",
-      "summary": "Mostantól közvetlenül az Apple Watchon keresztül is lehet használni a Claude mesterséges intelligenciát hangalapon.",
+      "title": "Éles kritikákat kapott a szenátusban az Nvidia vezérigazgatója",
+      "summary": "Jensen Huang szenátusi meghallgatása feszült hangulatban telt, és több amerikai törvényhozó is kétségbe vonta a hitelességét. Sőt, egyes politikusok vizsgálatot és felelősségre vonást követelnek tőle.",
+      "importance": 5
+    },
+    {
+      "title": "Óriási, 3 milliárd dolláros tőkeemelést hajtott végre a Baseten",
+      "summary": "A mesterséges intelligencia területén mozgó Baseten startup 3 milliárd dolláros tőkét gyűjtött be, amivel a cég piaci értéke eléri a 30 milliárd dollárt. A befektetés tovább gyorsítja a modellinfrastruktúra fejlődését.",
       "importance": 4
     },
     {
-      "title": "A Google javította az Authenticator hibáját",
-      "summary": "A Google kiadott egy frissítést, amely kijavította azt az Authenticator bugot, ami miatt az iPhone-felhasználók ki voltak zárva a fiókjaikból.",
+      "title": "Amerikai bankok osztanak meg társadalombiztosítási számokat reklámóriásokkal",
+      "summary": "Aggasztó hírek láttak napvilágot arról, hogy egyes amerikai bankok érzékeny adatokat, így társadalombiztosítási számokat is megosztanak olyan reklámóriásokkal, mint a Reddit vagy az X. Az ügyben adatvédelmi aggályok merültek fel.",
       "importance": 4
     },
     {
-      "title": "Az Amazon kiadta első nyílt súlyú modelljét",
-      "summary": "Az Amazon bemutatta első nyílt súlyú modelljét, az Ergo-t, amely a vállalati adatok védelmét szolgálja.",
-      "importance": 3
-    },
-    {
-      "title": "SpaceX és a chipek",
-      "summary": "A SpaceX tervei szerint évente 19 milliárd dollár értékű chipet fog kilőni az űrbe.",
-      "importance": 3
+      "title": "Áremelést jelentett be a YouTube TV",
+      "summary": "Hét dollárral emeli alapcsomagjának árat a YouTube TV az Egyesült Államokban. A streaming-szolgáltatók körében folytatódik a drágulási hullám.",
+      "importance": 2
     }
   ],
   "science": [
     {
-      "title": "Emberi neuronokon futó számítógépek",
-      "summary": "A kutatók olyan biológiai számítógépeket fejlesztenek, amelyek emberi agysejtekkel, azaz neuronokkal működnek.",
+      "title": "Új gyógyszer segíthet kordában tartani a gyakori melldaganatokat",
+      "summary": "Ígéretes eredményeket hozott egy új gyógyszer, amely hatékonyan segíthet a leggyakoribb emlődaganatok visszaszorításában. A kutatók szerint ez jelentős áttörést hozhat az onkológiában.",
       "importance": 5
     },
     {
-      "title": "Anthropic kvantumtörő algoritmus",
-      "summary": "Az Anthropic kiadott egy kvantumkód-feltörő algoritmust, de a kutatók szerint az internet jelenleg még biztonságban van.",
+      "title": "Súlyos biztonsági frissítésre szorul az internet a kvantumszámítógépek miatt",
+      "summary": "Szakértők arra figyelmeztetnek, hogy az internetbiztonságnak sürgős 'poszt-kvantum' frissítésre van szüksége. A jelenlegi titkosítások a jövőbeli kvantumszámítógépek számára könnyen feltörhetővé válhatnak.",
+      "importance": 5
+    },
+    {
+      "title": "Megfejtették a kutatók a madártojások rendkívüli szilárdságának rejtélyét",
+      "summary": "Sikerült tudományos magyarázatot találni arra a paradoxonra, hogy miként képesek a vékony tojáshéjak ilyen nagy fizikai terhelést elviselni. A felfedezés az anyagtudományban is hasznosulhat.",
       "importance": 4
     },
     {
-      "title": "AI a Nobel-díjas kutatások keresésében",
-      "summary": "A mesterséges intelligencia alkalmazása jelentősen felgyorsíthatja és kiszélesítheti a jelentős tudományos áttörések keresését.",
-      "importance": 4
-    },
-    {
-      "title": "Változó ökoszisztémák védelme",
-      "summary": "A szakértők szerint a védett területek kijelölésekor a jövőbeli ökoszisztéma-változásokat is kötelezően figyelembe kell venni.",
+      "title": "Átvonuló ritka pulzárt azonosítottak a csillagászok",
+      "summary": "Egy rendkívül ritka, otthonától nagy sebességgel távolodó pulzárt figyeltek meg a kutatók. Az égitest mozgása újabb adalékokkal szolgál a csillagfejlődés megértéséhez.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Történelmi forduló a Serie A-ban",
-      "summary": "Olasz bajnoki labdarúgó-mérkőzésen először fordult elő olyan, hogy egyetlen hazai gólszerző sem akadt egy adott fordulóban.",
+      "title": "Ötgólos vereséggel kezdte a kézilabda Eb-t a női válogatott",
+      "summary": "Nem sikerült jól a rajt a magyar női kézilabda-válogatott számára az Európa-bajnokságon, ugyanis ötgólos vereséget szenvedtek az első mérkőzésükön. A csapatnak a folytatásban kell megpróbálnia korrigálni a hibákat.",
+      "importance": 5
+    },
+    {
+      "title": "Fekete szalaggal ragasztották le az MVM-logókat a Fradi játékosai",
+      "summary": "Szokatlan jelenségre figyelhettek szurkolók a Ferencváros mérkőzésén: a játékosok fekete szalaggal ragasztották le a mezükön szereplő MVM-logókat. Az eset hátteréről egyelőre hivatalos tájékoztatás nem érkezett.",
+      "importance": 4
+    },
+    {
+      "title": "Héder Barna a TV2-nél folytatja pályafutását",
+      "summary": "A jól ismert sportriporter és műsorvezető, Héder Barna a jövőben a TV2-nél dolgozik. Az átigazolás a hazai sportmédiumok egyik meghatározó híre.",
       "importance": 3
     }
   ]

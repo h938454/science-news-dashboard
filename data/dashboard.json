@@ -1,106 +1,111 @@
 {
   "hungary": [
     {
-      "title": "Négy magyar meghalt egy olaszországi autópályán történt balesetben",
-      "summary": "Tragikus balesetet szenvedett négy magyar férfi egy olaszországi autópályán, a hírt a hazai hírportálok is megerősítették. Az eset körülményeit a helyi hatóságok még vizsgálják.",
+      "title": "Megjelent a motoros rollerek új szabályozása",
+      "summary": "Végre hivatalos keretek közé terelték az elektromos és motoros rollerek közlekedését a Magyar Közlönyben megjelent rendelet szerint. A szabályozás pontosan meghatározza, hogy milyen feltételek mellett vezethetők ezek a járművek.",
       "importance": 5
     },
     {
-      "title": "Rendkívüli teljes kúriai ülést hívott össze Varga Zs. András",
-      "summary": "Az Országos Bírói Tanács hat tagja az államfőnél kezdeményezte a Kúria elnökének eltávolítását. Ezt követően Varga Zs. András rendkívüli teljes kúriai ülést hívott össze az ügyben.",
+      "title": "Javított a magyar adósságkilátásokon a Fitch",
+      "summary": "A hitelminősítő stabilra javította Magyarország adósságkilátásait, miután egy éve még a bóvli kategória szélén állt az ország. Ezzel a lépéssel a három nagy hitelminősítő közül a Fitch is pozitívabb jelet küldött a gazdaságnak.",
       "importance": 4
     },
     {
-      "title": "Tiltott pártfinanszírozásra gyanaksznak a Fudan-alapítvány pénzeiből",
-      "summary": "Gyanús vásárlások és milliós munkaszerződések merültek fel a kampány idején, miután a minisztérium feljelentést tett tiltott pártfinanszírozás gyanúja miatt. A pénzeket a Fudan-alapítvány forrásaiból költhették el.",
+      "title": "Távozik a győri női kézilabda vezetősége és Görbicz Anita",
+      "summary": "Teljes megújulás jön a győri kézilabdában, miután lemondott a klub teljes vezetősége és Görbicz Anita sportigazgató is. A változások célja a csapat jövőbeli sikereinek biztosítása.",
       "importance": 4
     },
     {
-      "title": "Alkotmánybírósághoz fordul a reklámszövetség a közterületi reklámpiac miatt",
-      "summary": "A reklámcégek és a reklámszövetség az Alkotmánybírósághoz fordulnak a köztéri hirdetések drasztikus visszaszorítása miatt. Sérelmezik a piacot átalakító hirtelen intézkedéseket.",
-      "importance": 3
+      "title": "Kilépési stop Orbán Viktor hírei szerint",
+      "summary": "Vita alakult ki a Fideszen belüli állítólagos kilépési stop körül, amelyről Magyar Péter és a kormánypárt üzenget egymásnak. Az ügy hátterében belpolitikai feszültségek állnak.",
+      "importance": 4
     }
   ],
   "world": [
     {
-      "title": "Száműzött ellenzéki vezető tért vissza Venezuelába",
-      "summary": "Hazatért Venezuelába az ország elűzött ellenzéki vezetője, Edmundo González. A lépés felkavarhatja a helyi politikai erőviszonyokat.",
+      "title": "Börtönbüntetést kapott John Bolton, Trump volt tanácsadója",
+      "summary": "Hatavi börtönre ítélték Donald Trump volt nemzetbiztonsági főtanácsadóját minősített adatok kezelése miatt. Bolton korábban élesen bírálta az elnököt.",
       "importance": 5
     },
     {
-      "title": "Letartóztatták és elítélték a meggyilkolt hongkongi influencer volt férjét",
-      "summary": "Bűnösnek találták Abby Choi meggyilkolásában a hongkongi influencer volt férjét és családtagjait. Az ügy hatalmas felháborodást keltett a térségben.",
+      "title": "Öten haltak meg egy orosz nukleáris központ robbanásában",
+      "summary": "Tragikus robbanás történt Oroszország legtitkosabb nukleáris központjában, Sarovban, amely öt ember életét követelte. A hatóságok szerint hagyományos lőportöltet robbanása okozta a balesetet.",
+      "importance": 5
+    },
+    {
+      "title": "Életfogytiglant kapott a Dexter-sorozat által inspirált gyilkos",
+      "summary": "Huszonöt év börtönre ítéltek egy brit egyetemi hallgatót, aki egy népszerű bűnügyi sorozat mintájára ölt meg egy nőt. A brutális bűncég miatt az elkövető hosszú időre rács mögé került.",
       "importance": 4
     },
     {
-      "title": "Rekordot döntött a világ milliárdosainak száma",
-      "summary": "Egy jelentős banki elemzés szerint soha nem látott magasságba emelkedett a világ leggazdagabb embereinek száma. A globális vagyoni egyenlőtlenségek ezzel párhuzamosan tovább nőnek.",
-      "importance": 3
-    },
-    {
-      "title": "Befagyasztotta a lengyel parlament a gázárakat 2027-ig",
-      "summary": "A lakosság védelme érdekében a lengyel parlament úgy határozott, hogy befagyasztja a gázárakat 2027-ig. A döntés célja a kiszámíthatóság fenntartása az energiapiacon.",
+      "title": "Halálos hajóbaleset a La Manche csatornában",
+      "summary": "Életét vesztette egy kislány egy újabb migránsokat szállító kishajó süllyedése közben a La Manche csatornánál. A brit hatóságok vizsgálják a tragédia körülményeit.",
       "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Éles kritikákat kapott a szenátusban az Nvidia vezérigazgatója",
-      "summary": "Jensen Huang szenátusi meghallgatása feszült hangulatban telt, és több amerikai törvényhozó is kétségbe vonta a hitelességét. Sőt, egyes politikusok vizsgálatot és felelősségre vonást követelnek tőle.",
+      "title": "Több milliárd dollárt fektet be a TSMC az arizonai gyárba",
+      "summary": "A chiphiány miatt a TSMC további 100 milliárd dollárral növeli az arizonai gyáregységének fejlesztését. A beruházás célja a globális félvezető-ellátás stabilizálása.",
       "importance": 5
     },
     {
-      "title": "Óriási, 3 milliárd dolláros tőkeemelést hajtott végre a Baseten",
-      "summary": "A mesterséges intelligencia területén mozgó Baseten startup 3 milliárd dolláros tőkét gyűjtött be, amivel a cég piaci értéke eléri a 30 milliárd dollárt. A befektetés tovább gyorsítja a modellinfrastruktúra fejlődését.",
+      "title": "Hatalmas tőkét gyűjtött be a Baseten mesterséges intelligencia startup",
+      "summary": "A Baseten nevű inferencia startup 3 milliárd dolláros tőkebevonást zárt le, így cégértéke eléri a 30 milliárd dollárt. Ez is jelzi a generatív MI technológiák iránti töretlen befektetői keresletet.",
       "importance": 4
     },
     {
-      "title": "Amerikai bankok osztanak meg társadalombiztosítási számokat reklámóriásokkal",
-      "summary": "Aggasztó hírek láttak napvilágot arról, hogy egyes amerikai bankok érzékeny adatokat, így társadalombiztosítási számokat is megosztanak olyan reklámóriásokkal, mint a Reddit vagy az X. Az ügyben adatvédelmi aggályok merültek fel.",
+      "title": "Növekvő nyomás alatt az Nvidia vezérigazgatója",
+      "summary": "Jensen Huang kongreszkiállása és az OpenAI körüli viták nehéz helyzetbe hozták az Nvidia vezetését. Amerikai törvényhozók vizsgálatot kezdeményeztek az üggyel kapcsolatban.",
       "importance": 4
     },
     {
-      "title": "Áremelést jelentett be a YouTube TV",
-      "summary": "Hét dollárral emeli alapcsomagjának árat a YouTube TV az Egyesült Államokban. A streaming-szolgáltatók körében folytatódik a drágulási hullám.",
-      "importance": 2
+      "title": "Szigorít az OpenAI a független értékelők ellenőrzésén",
+      "summary": "Az Apollo Research vezetőjének nyilatkozata szerint az OpenAI korlátozza független kutatóinak tevékenységét. A lépés áttételesen a mesterséges intelligencia biztonsági felügyeletét gyengítheti.",
+      "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Új gyógyszer segíthet kordában tartani a gyakori melldaganatokat",
-      "summary": "Ígéretes eredményeket hozott egy új gyógyszer, amely hatékonyan segíthet a leggyakoribb emlődaganatok visszaszorításában. A kutatók szerint ez jelentős áttörést hozhat az onkológiában.",
+      "title": "Ígéretesek a szívrohamra fejlesztett őssejtes kezelések",
+      "summary": "Újabb klinikai vizsgálatok mutatják, hogy a szívelégtelenség gyógyítására szánt őssejtes terápiák komoly áttörést hozhatnak. A kutatók szerint izgalmas idők várnak a regeneratív gyógyászatra.",
       "importance": 5
     },
     {
-      "title": "Súlyos biztonsági frissítésre szorul az internet a kvantumszámítógépek miatt",
-      "summary": "Szakértők arra figyelmeztetnek, hogy az internetbiztonságnak sürgős 'poszt-kvantum' frissítésre van szüksége. A jelenlegi titkosítások a jövőbeli kvantumszámítógépek számára könnyen feltörhetővé válhatnak.",
-      "importance": 5
-    },
-    {
-      "title": "Megfejtették a kutatók a madártojások rendkívüli szilárdságának rejtélyét",
-      "summary": "Sikerült tudományos magyarázatot találni arra a paradoxonra, hogy miként képesek a vékony tojáshéjak ilyen nagy fizikai terhelést elviselni. A felfedezés az anyagtudományban is hasznosulhat.",
+      "title": "Tetőzik a szuper El Niño, és komoly éveket jeleznek előre",
+      "summary": "A meteorológusok figyelmeztetése szerint a jelenlegi szuper El Niño jelenség tetőzéséhez érkezett, és a 2027-es prognózisok is aggasztóak. A klímaváltozás hatásai továbbra is komoly kihívást jelentenek.",
       "importance": 4
     },
     {
-      "title": "Átvonuló ritka pulzárt azonosítottak a csillagászok",
-      "summary": "Egy rendkívül ritka, otthonától nagy sebességgel távolodó pulzárt figyeltek meg a kutatók. Az égitest mozgása újabb adalékokkal szolgál a csillagfejlődés megértéséhez.",
+      "title": "Ritka, nagy sebességű pulzárt fedeztek fel",
+      "summary": "Csillagászok egy szokatlanul gyorsan száguldó, otthonától távolodó pulzárt azonosítottak az univerzumban. A jelenség segít megérteni a szupernóva-robbanások utáni dinamikát.",
+      "importance": 3
+    },
+    {
+      "title": "MI nehézségek a tudományos nyelvhasználatban",
+      "summary": "A legfrissebb tanulmányok szerint a mesterséges intelligencia önmagában nem képes megszüntetni a nyelvi egyenlőtlenségeket a tudományos életben. A globális kutatóknak továbbra is nyelvi akadályokkal kell szembenézniük.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Ötgólos vereséggel kezdte a kézilabda Eb-t a női válogatott",
-      "summary": "Nem sikerült jól a rajt a magyar női kézilabda-válogatott számára az Európa-bajnokságon, ugyanis ötgólos vereséget szenvedtek az első mérkőzésükön. A csapatnak a folytatásban kell megpróbálnia korrigálni a hibákat.",
+      "title": "Odnoga Lotti az észak-amerikai profi hokiligába szerződött",
+      "summary": "Történelmi igazolással Odnoga Lotti a tengerentúli női profi jégkorongligában folytatja karrierjét. Ez jelentős mérföldkő a magyar hoki történetében.",
       "importance": 5
     },
     {
-      "title": "Fekete szalaggal ragasztották le az MVM-logókat a Fradi játékosai",
-      "summary": "Szokatlan jelenségre figyelhettek szurkolók a Ferencváros mérkőzésén: a játékosok fekete szalaggal ragasztották le a mezükön szereplő MVM-logókat. Az eset hátteréről egyelőre hivatalos tájékoztatás nem érkezett.",
+      "title": "Megvan a Vidi labdarúgócsapatának új jelentkezője",
+      "summary": "Komoly érdeklődő jelentkezett a Videoton FC megvásárlására, ami új fejezetet nyithat a klub életében. A tulajdonosváltás stabilizálhatja a csapat jövőjét.",
       "importance": 4
     },
     {
-      "title": "Héder Barna a TV2-nél folytatja pályafutását",
-      "summary": "A jól ismert sportriporter és műsorvezető, Héder Barna a jövőben a TV2-nél dolgozik. Az átigazolás a hazai sportmédiumok egyik meghatározó híre.",
+      "title": "Vizsgálat indul a vezetés közben telefonáló buszsofőr ügyében",
+      "summary": "A MÁV-csoport belső vizsgálatot indított az után a sofőr után, akit vezetés közben kaptak lencsevégre telefonálás közben. Az eset felveti a közúti biztonság kérdését a tömegközlekedésben.",
+      "importance": 3
+    },
+    {
+      "title": "Távoznak a kulcsemberek a győri kézilabdaklubból",
+      "summary": "A vezetőség és Görbicz Anita távozása alapjaiban rázza meg a győri női kézilabdacsapatot. A klub új vezetése azonnal nehéz feladatok elé néz.",
       "importance": 3
     }
   ]

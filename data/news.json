@@ -1,238 +1,354 @@
 {
-  "Telex": [],
+  "Telex": [
+    {
+      "title": "Hathavi börtönre ítélték Trump volt tanácsadóját, későbbi bírálóját",
+      "link": "https://telex.hu/kulfold/2026/12/04/hathonapi-bortonre-iteltek-boltont-trump-volt-tanacsadojat",
+      "summary": "John Bolton egyike Trump azon ismert bírálóinak, akik ellen vizsgálat és bűnvádi eljárás indult, és ő az első közülük, akit letöltendő börtönbüntetésre ítéltek."
+    },
+    {
+      "title": "Ennyire naiv lenne? Nem akarok sértő lenni, de azt hiszi, hogy Elvis még mindig él?",
+      "link": "https://telex.hu/kulfold/2026/12/04/jensen-huang-szenatus-meghallgatas-nvidia-kongresszus-egyesult-allamok-kina",
+      "summary": "Republikánus és demokrata szenátorok ritka egyetértésben estek neki az Nvidia visszahelyezett vezérigazgatójának az élőben közvetített újabb meghallgatáson. Naivnak, arrogánsnak és hazugnak nevezték a milliárdost, akit szerintük nem érdekelt az USA nemzetbiztonsága. Mindent Huang sem tudott kikerülni, és voltak meglepő válaszai."
+    },
+    {
+      "title": "Egy 43 éves magyar férfi észak-ciprusi lakásokat adott el magyaroknak, mire a dél-ciprusiak elfogták, és 3,5 évre börtönbe zárták",
+      "link": "https://telex.hu/kulfold/2026/12/04/43-eves-magyar-ferfi-eszak-ciprus-eliteltek-3-5-evre-bortonbe",
+      "summary": "A magyar férfi más magyaroknak közvetített ki ingatlanokat, amiért a következő éveket börtönben töltheti."
+    },
+    {
+      "title": "Az Orbán Viktor által elrendelt állítólagos kilépési stopról üzenget egymásnak Magyar Péter és a Fidesz",
+      "link": "https://telex.hu/belfold/2026/12/04/fidesz-kilepesi-stop-orban-magyar",
+      "summary": "Van a Fideszből kilépési stop, vagy nincs kilépési stop?"
+    },
+    {
+      "title": "Szombattól tilos kivinni az országból két hasnyálmirigy-gyógyszert",
+      "link": "https://telex.hu/belfold/2026/12/04/szombattol-tilos-kivinni-az-orszagbol-ezt-a-ket-hasnyalmirigy-gyogyszert",
+      "summary": "A Kreon és a Pangrol nevű készítmények kiviteli tilalma fél évig tart."
+    },
+    {
+      "title": "Majdnem négy évet bujkált Vietnámban, most visszavitte az Egyesült Államokba az FBI a nőt, aki 50 milliárd forint értékű csalást szervezhetett",
+      "link": "https://telex.hu/kulfold/2026/12/04/csalas-142-millio-dollar-egyesult-allamok-hazahoztak-emylee-thai-fbi",
+      "summary": "Emylee Thai korábban egy houstoni laboratórium tulajdonosa volt. A gyanú szerint levágta magáról a nyomkövetőt, és hamis személyazonosságot szerzett, így menekülhetett el a hatóságok elől."
+    },
+    {
+      "title": "A legtitkosabb orosz város nukleáris központjának balesetéről szokatlanul gyorsan jöttek a hírek, de így sem tudni, mi történt pontosan",
+      "link": "https://telex.hu/kulfold/2026/12/04/oroszorszag-nuklearis-kozpont-szarov-baleset",
+      "summary": "Oroszország egyik legzártabb városában működik az a nukleáris kutatóközpont, ahol csütörtökön súlyos incidens történt. Öten meghaltak, az intézmény szerint sem a lakosság, sem a környezet nincs veszélyben. Már a sztálini vezetés itt jelölte ki a szovjet atomfegyver kifejlesztésének központját, és Szarovban született meg a Cár-bomba is."
+    },
+    {
+      "title": "Lemondott Görbicz Anita és a vezetőség, a teljes megújulás a cél a győri kézilabdában",
+      "link": "https://telex.hu/sport/2026/12/04/gyori-kezilabda-vezetocsere-gorbicz-fata-vanyus",
+      "summary": "A hétszeres BL-győztes klub már a Fidesz alatt is bajban volt, akkor az állami hátterű cégek segítettek."
+    },
+    {
+      "title": "Szalay-Bobrovniczky Kristóf kézzel-lábbal tiltakozik az ellen, hogy nyilvánosságra hozzák a csádi misszió dokumentumait",
+      "link": "https://telex.hu/belfold/2026/12/04/szalay-bobrovniczky-kristof-csadi-misszio",
+      "summary": "Szalay-Bobrovniczky szerint Magyar Péter járatlan nemzetbiztonsági ügyekben, és a csádi misszió adatainak kiadásával „egész Magyarország biztonsági érdekeit veszélyezteti”."
+    },
+    {
+      "title": "Két történelmi párt már jelezte, hogy részt venne az alkotmányozásban. De melyik politikai közösségeknek kéne még jelentkezniük a feladatra?",
+      "link": "https://telex.hu/zacc/2026/12/04/mszp-momentum-alkotmanyozas-kispartok-szavazzon",
+      "summary": "Sokszínű a választék, szavazzon!"
+    },
+    {
+      "title": "Megjelent a motoros rollerek régen várt szabályozása, így lehet vezetni őket ezentúl",
+      "link": "https://telex.hu/belfold/2026/12/04/motoros-roller-szabalyozas-magyar-kozlony",
+      "summary": "Megkülönböztetik a kis és nagy teljesítményű rollereket, a rendelet január elsején lép hatályba."
+    },
+    {
+      "title": "A kokain volt a zöld gomb, amit ha benyomtam, minden oké volt",
+      "link": "https://telex.hu/video/2026/12/04/felvono-tombor-zoltan-tomber-nelli",
+      "summary": "A függőség és a napi szintű szerhasználat bagatellizálásáról, a hedonista életmód árnyoldalairól, a parentifikációról, sőt a családalapítással és a rákdiagnózissal járó felelősségről is beszélt Tombor Nelli és Zoltán a Felvonó friss adásában."
+    },
+    {
+      "title": "Lázár alatt 294,3 millióért adott tanácsot Klaus Mangold cége az ÉKM-nek és a MÁV-nak",
+      "link": "https://telex.hu/belfold/2026/12/04/lazar-janos-klaus-mangold-mav-ekm",
+      "summary": "Vitézyék feljelentést tesznek."
+    },
+    {
+      "title": "Senkinél sem kapcsolják ki az ünnepek alatt az áramot vagy a gázt",
+      "link": "https://telex.hu/gazdasag/2026/12/04/senkinel-nem-kapcsoljak-ki-az-unnepek-alatt-az-aramot-vagy-a-gazt",
+      "summary": "A kikapcsolási moratórium a 2026. december 14. és 2027. január 4. közötti időszakra vonatkozik."
+    },
+    {
+      "title": "Önöktől nem fogadunk el se erkölcsi, semmilyen kioktatást – Magyar Péter vs. propagandasajtó",
+      "link": "https://telex.hu/video/2026/12/04/magyar-peter-propaganda-sajtotajekoztato-nagy-ervin-alkotmanyvedelmi-hivatal-klimatorveny",
+      "summary": "Magyar Péter maratoni sajtótájékoztatóján szó esett az alkotmányozásról, Nagy Ervin politikai hibájáról, az Alkotmányvédelmi Hivatal átvilágításáról. A késlekedő klímatörvényről és Habony biomasszájáról is kérdeztük a miniszterelnököt, aki többször nekiment a propagandasajtónak is."
+    }
+  ],
   "Portfolio": [],
   "444": [
     {
-      "title": "Rendkívüli teljes kúriai ülést hívott össze Varga Zs. András, miután az Országos Bírói Tanács hat tagja az államfőnél kérte az eltávolítását",
-      "link": "https://444.hu/2026/12/04/rendkivuli-teljes-kuriai-ulest-hivott-ossze-varga-zs-andras-miutan-az-orszagos-biroi-tanacs-hat-tagja-az-allamfonel-kerte-az-eltavolitasat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A bírói testület tizenhárom pontban kifogásolta Varga Zs. kúriaelnöki ténykedését. Közben három kinevezettje is lemondott."
+      "title": "Egy éve a bóvli szélére lökte az országot, most javított a magyar adósságkilátásokon a Fitch",
+      "link": "https://444.hu/2026/12/04/egy-eve-a-bovli-szelere-lokte-az-orszagot-most-javitott-a-magyar-adossagkilatasokon-a-fitch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "A magyar államadósság kilátásait mindhárom nagy hitelminősítő jobbnak látja, mint egy éve vagy idén tavasszal. Elhárult a közvetlen veszélye annak, hogy befektetésre nem ajánlott kategóriába kerüljünk."
     },
     {
-      "title": "Két céget és egy villát kaptak ajándékba a Seszták-ügyben meggyanúsított Fabó György gyerekei",
-      "link": "https://444.hu/2026/12/04/ket-ceget-es-egy-villat-kaptak-ajandekba-a-sesztak-ugyben-meggyanusitott-fabo-gyorgy-gyerekei?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Az elmúlt hónapokban."
+      "title": "Az oroszok azt állíták, hogy hagyományos lőportöltet robbanása okozta a balesetet a nukleáris központban",
+      "link": "https://444.hu/2026/12/04/az-oroszok-azt-allitak-hogy-hagyomanyos-loportoltet-felrobbanasa-okozta-a-balesetet-a-nuklearis-kozpontban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Szarov tovább üzemel."
     },
     {
-      "title": "Gyanús vásárlások, munkaszerződések milliós bérekkel a kampány idejére – tiltott pártfinanszírozásra költhettek a Fudan-alapítvány pénzeiből, feljelentést tett a minisztérium",
-      "link": "https://444.hu/2026/12/04/fudan-egyetem-partfinanszirozas-gyanu-feljelentes-beadvany-nni-allami-szamvevoszek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Mire kellett súgógép, csipmikrofon és milliós fényképezőgép egy kekvának? Az Állami Számvevőszékhez közérdekű bejelentést, a Nemzeti Nyomozó Irodához hűtlen kezelés gyanújával feljelentést nyújtottak be. Csák János, Palkovics László és Varga-Bajusz Veronika neve is szerepel a 444 birtokába került feljelentésben."
+      "title": "Fél év letöltendőre ítélték a 78 éves John Boltont, Trump egykori nemzetbiztonsági főtanácsadóját",
+      "link": "https://444.hu/2026/12/04/fel-ev-letoltendore-iteltek-a-78-eves-john-boltont-trump-egykori-nemzetbiztonsagi-fotanacsadojat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Törvénytelenül kezelt titkosított dokumentumokat. Hiába volt hajlandó kifizetni 2,2 millió dollárt, ülnie kell."
     },
     {
-      "title": "A kormány nemzetközi konferenciával fokozná a korrupció elleni harcot",
-      "link": "https://444.hu/2026/12/03/a-kormany-nemzetkozi-konferenciaval-erositene-a-korrupcio-elleni-harcot?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "2028-ban hoznák Magyarországra az IACC-t."
+      "title": "Magyar Hang: Kilépési stop van a Fidesznél",
+      "link": "https://444.hu/2026/12/04/kilepesi-stop-van-a-fidesznel?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "A Seszták-ügy okán többen is távozni akartak, de Orbán Viktor arra kérte őket, még maradjanak."
     },
     {
-      "title": "Ötgólos vereséggel kezdte a kézi Eb-t a női válogatott",
-      "link": "https://444.hu/2026/12/03/otgolos-vereseggel-kezdte-a-kezi-eb-t-a-noi-valogatott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A legnehezebb csoportellenféltől, Montenegrótól kaptunk ki 33-28-ra."
+      "title": "Jack Lowden Mr. Darcyja ha nem is körözte le, de simán utolérte Colin Firth Mr. Darcyját, és ehhez még vizes ing sem kellett",
+      "link": "https://444.hu/jo/2026/12/04/jack-lowden-mr-darcyja-ha-nem-is-korozte-le-de-siman-utolerte-colin-firth-mr-darcyjat-es-ehhez-meg-vizes-ing-sem-kellett?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Jaj ne, egy újabb Büszkeség és balítélet feldolgozás? Igen. És egyáltalán nem lett rossz. Sőt. Szűz szemmel lehet, hogy egyenesen kiváló. Egészen biztos, hogy lesz olyan generáció, akinek ez lesz A Büszkeség és balítélet Igazi és Egyetlen, Szerethető Feldolgozása."
     },
     {
-      "title": "Magyar Péter: Az MCC vezetői a hetedik emeleten írták át a felvételi rangsorokat",
-      "link": "https://444.hu/2026/12/03/magyar-peter-az-mcc-vezetoi-a-hetedik-emeleten-irtak-at-a-felveteli-rangsorokat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A diákok pedig magasabb ösztöndíjat kaphattak, ha rendszeresen jártak ideológiai rendezvényekre - derült ki az MCC gazdálkodásának átvilágításából, aminek részeredményeiről a miniszterelnök számolt be."
+      "title": "Megjelentek a motoros rollerekre vonatkozó szabályok a Közlönyben, jogsi nélkül csak a kicsik vezethetők",
+      "link": "https://444.hu/2026/12/04/megjelentek-a-motoros-rollerekre-vonatkozo-szabalyok-a-kozlonyben-jogsi-nelkul-csak-a-kicsik-vezethetok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Rollerrel behajtani tilos!"
     },
     {
-      "title": "A lengyel parlament befagyasztotta 2027-ra a gázárakat",
-      "link": "https://444.hu/2026/12/03/a-lengyel-parlament-befagyasztotta-2027-ra-a-gazarakat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Az árkorlátozás a háztartásokra, a lakóközösségekre és lakásszövetkezetekre, valamint a közfeladatokat ellátó intézményekre vonatkozik."
+      "title": "Távozik a győri női kézicsapat két ügyvezetője és Görbicz Anita sportigazgató is",
+      "link": "https://444.hu/2026/12/04/tavozik-a-gyori-noi-kezicsapat-ket-ugyvezetoje-es-a-sportigazgatoja?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Az egyesület nehéz anyagi helyzetbe került."
     },
     {
-      "title": "Vučić pártja bojkottálja a szerb elnökválasztást",
-      "link": "https://444.hu/2026/12/03/vucic-parja-bojkottalja-a-szerb-elnokvalasztast?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A volt elnök mindenkit arra kér, hogy december 27-én maradjon otthon."
+      "title": "Szalay-Bobrovniczky Kristóf szerint emberéletekbe kerülhet, ha Magyar Péter kikotyogja a csádi misszió jelentéseit",
+      "link": "https://444.hu/2026/12/04/szalay-bobrovniczky-kristof-szerint-embereletekbe-kerulhet-ha-magyar-peter-kikotyogja-a-csadi-misszio-jelenteseit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "„Olcsó belpolitikai cirkusza érdekében.”"
     },
     {
-      "title": "Négy magyar meghalt egy olaszországi autópályán történt balesetben",
-      "link": "https://444.hu/2026/12/03/negy-magyar-meghalt-egy-olaszorszagi-autopalyan-tortent-balesetben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A helyszínre mentőhelikoptert is küldtek, de az autóban ülők életét már nem tudták megmenteni."
+      "title": "Van egy magyar jelentkező a Vidi focicsapatára",
+      "link": "https://444.hu/2026/12/04/van-egy-magyar-jelentkezo-a-vidi-focicsapatara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Csak annyit tudni róla, hogy magyar. A klubot a NER ellőbb felfuttatta, majd eldobta, mint egy csikket, most isszák a levét."
     },
     {
-      "title": "Alkotmánybírósághoz fordulnak a reklámcégek a köztéri hirdetések drasztikus visszaszorítása miatt",
-      "link": "https://444.hu/2026/12/03/alkotmanybirosaghoz-fordulnak-a-reklamcegek-a-kozteri-hirdetesek-drasztikus-visszaszoritasa-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A rendkívül rövid határidőt és a kártalanítás hiányát is kifogásolják."
+      "title": "Oroszország bővíti a katonai létesítményeit a finn és a norvég határ mentén",
+      "link": "https://444.hu/2026/12/04/oroszorszag-boviti-a-katonai-letesitmenyeit-a-finn-es-norveg-hatar-menten?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Újabb orosz laktanyák és bázisok épülnek a NATO északkeleti szárnya mentén."
     },
     {
-      "title": "Leváltaná a Tisza a Gazdasági Versenyhivatal elnökét",
-      "link": "https://444.hu/2026/12/03/levaltana-a-tisza-a-gazdasagi-versenyhivatal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Egy új javaslattal alapvetően vizsgálnák felül a Gazdasági Versenyhivatal szervezeti és irányítási rendszerét. Magyar Péter szerint újabb NER-bábuk távoznak."
+      "title": "A teljes rothadást bemutató őszinte adventi naptárral sokkol a pécsi múzeum",
+      "link": "https://444.hu/2026/12/04/a-teljes-rothadast-bemutato-oszinte-adventi-naptarral-sokkol-a-pecsi-muzeum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Napról napra megmutatják, hogy csodás kincseiket a valóságban milyen nyomorúságos körülmények között tárolják."
     },
     {
-      "title": "Egyre több Spotify-felhasználó gyanakszik arra, hogy zenei ikertestvére nem is létezik",
-      "link": "https://444.hu/2026/12/03/egyre-tobb-spotify-felhasznalo-gyanakszik-arra-hogy-zenei-ikertestvere-nem-is-letezik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A Spotify tagadja, hogy mesterséges intelligenciával generálta volna a találatokat, a politikusok viszont már saját slopagandával lovagolják meg a Wrapped körüli felhajtást."
+      "title": "Háborognak a kínaiak, mert felbukkan egy tajvani zászló a GTA VI-ban",
+      "link": "https://444.hu/2026/12/04/haborognak-a-kinaiak-mert-felbukkan-egy-tajvani-zaszlo-a-gta-vi-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Ráadásul szuverén országok zászlai mellett."
     },
     {
-      "title": "Minimalizálná az oroszoknak kiadott vízumok számát az EU",
-      "link": "https://444.hu/2026/12/03/minimalizalna-az-oroszoknak-kiadott-vizumok-szamat-az-eu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Az orosz veteránokra vízumtilalmat vezetnek be."
+      "title": "Két MÁV-cég és a közlekedési tárca közösen tesz feljelentést az Orbán-kormány „Mr. Oroszországgal” kötött szerződései miatt",
+      "link": "https://444.hu/2026/12/04/ket-mav-ceg-es-a-kozlekedesi-tarca-kozosen-tesz-feljelentest-az-orban-kormany-mr-oroszorszaggal-kotott-szerzodesei-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Csaknem 295 millió forintot fizettek ki három év alatt a Lázár Jánossal régóta jó kapcsolatot ápoló német üzletember tanácsadócégének. A feljelentés szerint a MÁV-nál minisztériumi elvárásra kötötték meg a szerződéseket, a szolgáltatások tényleges haszna pedig nem mutatható ki."
     },
     {
-      "title": "Fekete szigszalaggal ragasztották le a Fradi-játékosok mezén az MVM-logókat",
-      "link": "https://444.hu/2026/12/03/fekete-szigszalaggal-ragasztottak-le-a-fradi-jatekosok-mezen-az-mvm-logokat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Az állami cég évente 4,5 milliárd forintot adott az FTC-nek, de november végén lejárt a szerződés."
+      "title": "Hallva a rendőri elővezetésről, Rogán kabinetfőnöke végre jelentkezett a parlamenti vizsgálóbizottságnál",
+      "link": "https://444.hu/2026/12/04/hallva-a-rendori-elovezetesrol-rogan-kabinetfonoke-vegre-jelentkezett-a-parlamenti-vizsgalobizottsagnal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Nagy Ádámot december 9-én tervezik meghallgatni."
     },
     {
-      "title": "Tomin Szilvia is elmondta a parlamenti bizottságnak, ő hogyan emlékszik a Fürcht-féle titkos találkozós sztorira a Völner-Schadl ügy elindításáról",
-      "link": "https://444.hu/2026/12/03/tomin-szilvia-is-elmondta-a-parlamenti-bizottsagnak-o-hogy-emlekszik-a-furcht-fele-titkos-talalkozos-sztorira-a-volner-schadl-ugy-elinditasarol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Tomin azt mondta, szolgálati autó hátsó ülésén biztos nem egyeztettek, és szerinte felsőbb nyomás sem volt az ügy leállítására, de az NVSZ vezetője akkor valóban úgy döntött, hogy az NVSZ nem fog feljelentést tenni, ő pedig tényleg megkereste ezután Fürchtöt."
+      "title": "25 évet kapott egy kriminalisztikát hallgató brit diák, aki a Dexter című sorozat által inspirálva ölt meg egy nőt",
+      "link": "https://444.hu/2026/12/04/25-evet-kapott-egy-brit-kriminalisztika-hallgato-aki-a-dexter-cimu-sorozatbol-inspiralva-olt-meg-egy-not?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Lefóliázott szobába csalta a szexmunkást, hogy meggyilkolja."
     }
   ],
   "HVG": [
     {
-      "title": "Irány 1975! Periszkópos szuperritka Lamborghinit kínálnak eladásra",
-      "link": "https://hvg.hu/cegauto/20261204_irany-1975-periszkopos-szuperritka-lamborghini-countach-lp400-elado",
-      "summary": "A 370 lóerős olasz szupersportkocsi 51 éves, mégis kevesebb, mint 600 kilométer van csak benne."
+      "title": "Háromból három: a Fitch is stabilra javította Magyarország adóskilátását",
+      "link": "https://hvg.hu/gazdasag/20261204_fitch-2026-december-minosites",
+      "summary": "A leminősítésre utaló negatívról stabilra javította a magyar adósbesoroláshoz kapcsolt kilátást a Fitch nemzetközi hitelminősítő. A Fitch pozitívan értékelte a Tisza-kormány reformerejét, illetve az euróbevezetés melletti elköteleződést"
     },
     {
-      "title": "Lakóparképítés ellen tiltakozó civilek tárták fel, hogyan ejtette foglyul Veszprémet Seszták hű embere",
-      "link": "https://hvg.hu/360/20261204_hvg-veszprem-aranyosvolgy-epitkezes-nyomozas-sesztak-miklos-mihalovics-peter-szivek-norbert",
-      "summary": "Különösen nagy vagyoni hátrányt okozó hűtlen kezelés gyanúja miatt nyomoz a rendőrség a veszprémi önkormányzat ingatlaneladásai ügyeiben. Mire azonban idáig jutott a város, a letartóztatott Seszták Miklós exminiszter egykori kabinetfőnökének üzleti köre alaposan behálózta Veszprémet."
+      "title": "Megtiltották két hiánycikknek számító gyógyszer kivitelét",
+      "link": "https://hvg.hu/itthon/20261204_megtiltottak-ket-hianycikknek-szamito-gyogyszer-kivitelet",
+      "summary": "A Kreon és a Pangrol esetében ellátási zavar miatt hozta meg a rendkívüli intézkedést az Országos Gyógyszerészeti Intézet."
     },
     {
-      "title": "Tomin Szilvia tagadja, hogy egy kocsiban egyeztetett volna Fürcht Pállal a Schadl–Völner-ügyről",
-      "link": "https://hvg.hu/itthon/20261204_tomin-szilvia-tagadja-hogy-egy-kocsiban-egyeztetett-volna-furcht-pallal-a-volner-schadl-ugyrol",
-      "summary": "Tomin Szabona szerint indíthattak volna nyomozást Völner Pál ellen, de a Nemzeti Védelmi Szolgálat akkori vezetője, Bolcsik Zoltán végül úgy döntött, nem tesz feljelentést."
+      "title": "Az amerikai profi hokiligába szerződött Odnoga Lotti",
+      "link": "https://hvg.hu/sport/20261204_az-amerikai-profi-hokiligaba-szerzodott-odnoga-lotti",
+      "summary": "A magyar hátvédet a Toronto Sceptres szerződtette."
     },
     {
-      "title": "Továbbra is vizsgálja a rendőrség az augusztus 20-i állami ünnepség körüli mutyigyanút",
-      "link": "https://hvg.hu/itthon/20261204_rendorseg-nyomozas-augusztus-20-allami-unnepseg-mutyigyanu",
-      "summary": "Folyamatban van a nyomozás, amely tisztázná, történt-e jogsértés, bennfenteskedés a már a Tisza-kormány idején levezényelt augusztus 20-i állami ünnepség körül, ahol egy Tisza-közeli személy és Radnai Márk neve is zavarba ejtő kontextusban bukkant fel."
+      "title": "Börtönre ítélték Donald Trump volt nemzetbiztonsági tanácsadóját",
+      "link": "https://hvg.hu/vilag/20261204_donald-trump-volt-nemzetbiztonsagi-tanacsado-john-bolton-birosagi-itelet-bortonbuntetes",
+      "summary": "Az amerikai elnökkel korábban szembeforduló John Boltont azzal vádolták, hogy saját munkájáról jegyzeteket készített, majd a titkosított információkat is tartalmazó feljegyzéseket a családtagjaival is megosztotta. Fél év letöltendő börtönre ítélték."
     },
     {
-      "title": "Az elásott pénz árnyékában: bíróság elé kerül a hitelezői egyezkedés Seszták üzlettársánál",
-      "link": "https://hvg.hu/360/20261204_sesztak-miklos-fabo-gyorgy-korrupcio-szamlagyar-ramiris-bestbyte-birosag",
-      "summary": "A csőd közelébe került BestByte tulajdonosa, Fabó György azoktól várná a nagyobb áldozatot, akiknek a pénze bennragadt az elektronikai eszközök kereskedelmével foglalkozó cégnél. Ő az, akit hírbe hoztak a 6,5 milliárd forintnyi készpénzzel."
+      "title": "A Parlamentet őrző rendőrök fogtak el egy férfit, aki kitépte egy amerikai nő kezéből a mobilját",
+      "link": "https://hvg.hu/itthon/20261204_rendorseg-parlament-rablas-elfogas",
+      "summary": "A rabló az Országház déli oldalának lezárt területére futott be a zsákmánnyal, ott kapták el."
     },
     {
-      "title": "Héder Barna a TV2-nél dolgozik",
-      "link": "https://hvg.hu/elet/20261204_heder-barna-tv2-szerzodes-hirado-gonczi-gabor-marsi-aniko",
-      "summary": "A Media1 szerint továbbra is a csatornánál dolgozik Gönczi Gábor, aki értekezleteket is tart, de az Origóhoz igazoló Marsi Anikó is időnként feltűnik a TV2 székházában."
+      "title": "Baka András az osztrák közmédiának: fontos, hogy megszabaduljunk a korábbi rendszertől, amely nem jogállami volt",
+      "link": "https://hvg.hu/itthon/20261204_baka-andras-osztrak-kozmedia-orf-jogallamisag",
+      "summary": "A köztársasági elnök úgy véli, hogy új korszakba léptünk, és szerinte határozott szándék mutatkozik arra, hogy Magyarország egy teljesen más ország legyen."
     },
     {
-      "title": "Új megvilágításban Tiborcz biznisze, az ÁSZ vizsgálja a Tavaszi szél című filmet – Newscast",
-      "link": "https://hvg.hu/itthon/20261204_uj-megvilagitasban-tiborcz-biznisze-az-asz-vizsgalja-a-tavaszi-szelet-newscast",
-      "summary": "Az ügyészség újranyitja az Elios-ügyet, a Farkas Flóriánhoz kapcsolódó Híd a munkába program kapcsán is nyomoznak. Az Állami Számvevőszék vizsgálatot indított a Tavaszi szél című film miatt. Az Alkotmánybíróság egyhangú döntése kimondta, hogy az állami vagyon védelméről szóló törvény több ponton sérti az Alaptörvényt, így az visszakerül az Országgyűlés elé. Orosz támadás ért egy bevásárlóközpontot Kijevben. Kezdje a napot a HVG hírpodcastjával!"
+      "title": "A legfelsőbb bíróság sem mentette meg, kivégzik a Fort Hood-i tömeggyilkost",
+      "link": "https://hvg.hu/vilag/20261204_egyesult-allamok-nidal-hasan-fort-hood-tomeggyilkos",
+      "summary": "Nidal Hasanon várhatóan már szombaton végrehajtják a halálos ítéletet."
     },
     {
-      "title": "Ötgólos vereséggel kezdte az Eb-t a női kézilabda-válogatott",
-      "link": "https://hvg.hu/sport/20261203_vereseg-noi-kezilabda-valogatott-montenegro-europa-bajnoksag",
-      "summary": "Montenegró végig vezetve győzte le Klujber Katrinékat."
+      "title": "Távozik a Győr két ügyvezetője, Görbicz Anita sem marad",
+      "link": "https://hvg.hu/kkv/20261204_gyori-audi-eto-kc-ugyvezeto-sportigazgato-lemondas-gorbicz-anita",
+      "summary": "A hétszeres Bajnokok Ligája-győztes, de súlyos anyagi helyzetbe került kézilabdaklub vezetői „a megújulási folyamat érdekében” szállnak ki."
     },
     {
-      "title": "A kocsijában alvó, bedrogozott férfihoz hívták ki a rendőröket, mikor kiértek, egy óriásteknőst, két sivatagiróka-kölyköt és egy kígyót is találtak nála – videóval",
-      "link": "https://hvg.hu/elet/20261203_allatok-illegalis-tartas-auto-ferfi-drogok-rendorseg-amerika",
-      "summary": "A férfi azt állította, a háziállatai."
+      "title": "Videó: rárontottak Chris Hemsworthre az új Bosszúállók-film promóciós eseményén",
+      "link": "https://hvg.hu/elet/20261204_video-rarontottak-chris-hemsworthre-az-uj-bosszuallok-film-promocios-esemenyen",
+      "summary": "A támadót a biztonságiak teperték le."
     },
     {
-      "title": "Magyar Péter: Megszüntetjük a politikai kifizetőhelyeket az MCC-ben",
-      "link": "https://hvg.hu/itthon/20261203_magyar-peter-mathias-corvinus-collegium-mcc-atvilagitas",
-      "summary": "A kormányfő a Mathias Corvinus Collegium gazdálkodását érintő átvilágítás első eredményeit ismertette."
+      "title": "„Az orosz nép csodálatos, a tragédia az, hogy egy szarfej a vezetőjük” – Dylan Moran a HVG-nek",
+      "link": "https://hvg.hu/360/20261204_dylan-moran-interju-stand-up",
+      "summary": "Kemény szavakkal ostorozza Putyint és megvan a véleménye a magyar süteményekről is. A tavasszal hazánkba látogató komikust a Sztárom a párom könyvtolvajaként ismeri mindenki, de nem tűnik boldognak az emléktől. Interjú."
     },
     {
-      "title": "2027 nyarán a Puskás Arénában lép fel Jennifer Lopez",
-      "link": "https://hvg.hu/kultura/20261203_jennifer-lopez-budapest-koncert-2027-puskas-arena",
-      "summary": "Másodjára fog Magyarországon koncertezni."
+      "title": "Új tulajdonoshoz került a világ legdrágább modern Bugattija, de a márka inkább őrzőként tekint rá",
+      "link": "https://hvg.hu/cegauto/20261204_bugatti-la-voiture-noire-uj-tulajdonos-titokzatos-vevo",
+      "summary": "Azt nem mondják meg persze, kiről van szó."
     },
     {
-      "title": "Autóbalesetben meghalt négy magyar férfi Olaszországban",
-      "link": "https://hvg.hu/cegauto/20261203_olaszorszag-autobaleset-magyar-halalos-aldozatok",
-      "summary": "A ráfutásos baleset az észak-olaszországi A4-es autópályán történt."
+      "title": "Vezetés közben telefonált a győri buszsofőr, a MÁV-csoport vizsgálatot indított",
+      "link": "https://hvg.hu/itthon/20261204_vezetes-kozben-telefonalt-a-gyori-buszsofor-a-mav-csoport-vizsgalatot-inditott",
+      "summary": "Még a körforgalomban sem tette le a mobilját, pedig bőven voltak utasok a járművön."
     },
     {
-      "title": "Alkotmánybírósághoz fordul a reklámszövetség a közterületi reklámpiac átalakítása miatt",
-      "link": "https://hvg.hu/kkv/20261203_reklamszovetseg-alkotmanybirosag-kozteruleti-reklampiac-atalaktas",
-      "summary": "A szervezet szerint súlyos alkotmányossági és versenyjogi aggályokat vet fel a közterületi reklámpiac új szabályozása."
+      "title": "Megjelent az elektromos rollerek közlekedését szabályozó rendelet",
+      "link": "https://hvg.hu/cegauto/20261204_elektromos-roller-maygar-kozlony-kormanyrendelet",
+      "summary": "Az új szabályozás január 1-jétől hatályos."
     },
     {
-      "title": "Áramot vezettek a sapkába, gyorsabb lett a tanulás, csökkent a depresszió",
-      "link": "https://hvg.hu/tudomany/20261203_elektromos-aram-agyi-stimulacio-tanulas-depresszio",
-      "summary": "Kínai kutatók vizsgálata szerint a hétköznapi ember számára is hasznos lehet egy kezelés azzal a viselhető eszközzel, amely finom árammal stimulálja az agy mélyét."
+      "title": "20 év alatt annyi fát vágtak ki, ami 19 Magyarországon férne csak el",
+      "link": "https://hvg.hu/tudomany/20261204_erdoirtas-fakivagas-muhold-felmeres-kutatas",
+      "summary": "Műholdas adatokat elemezve számolta ki egy nemzetközi kutatócsoport, mekkora erdő tűnt el a Földről 2001 és 2020 között."
     },
     {
-      "title": "Fel kellett újítani a műtőt, ezért öt napig egy kórteremben műtöttek a szegedi női klinikán",
-      "link": "https://hvg.hu/itthon/20261203_szegedi-noi-klinika-korterem-engedely-nelkuli-mutet-abortusz",
-      "summary": "A klinika igazgatóját felmentették a munkavégzés alól."
+      "title": "Magyar Hang: Orbán Viktor kilépési stopot rendelt el a Fideszben",
+      "link": "https://hvg.hu/itthon/20261204_fidesz-orban-viktor-kilepesi-stop",
+      "summary": "A lap úgy tudja, a döntés azért született, mert több politikus is elhagyná a pártot."
     }
   ],
   "BBC": [
     {
-      "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
-      "link": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey."
+      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+      "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu."
     },
     {
-      "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "summary": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
+      "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show."
     },
     {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
     },
     {
-      "title": "What we learned from Jensen Huang's tense Senate hearing",
-      "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-      "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company."
+      "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said."
     },
     {
-      "title": "David Jason says online allegations of being sexual predator are 'nasty and false'",
-      "link": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
-      "summary": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\"."
+      "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
+      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
     },
     {
-      "title": "How 2026 became one of the most extraordinary weather years on record",
-      "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
-      "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains"
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
     },
     {
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death."
+      "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
+      "link": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest."
     },
     {
-      "title": "Number of billionaires hits record high, banking giant says",
-      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
+      "title": "Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+      "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy."
     },
     {
-      "title": "Why are tech firms worried about our online security?",
-      "link": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
-      "summary": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards."
+      "title": "Man, 28, denies killing politician Ann Widdecombe",
+      "link": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Joshua Kerry denies killing the former Conservative minister and preparing terrorist acts against politicians."
     },
     {
-      "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
-      "link": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
-      "summary": "\"I’ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let’s see! Let’s see it!'\" the pop megastar said."
+      "title": "Chancellor confirms £1.2bn miners' pension cash move",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+      "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\"."
     },
     {
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro."
+      "title": "Girl dies after Channel small boat crossing attempt",
+      "link": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
+      "summary": "The girl, believed to be of primary-school age, was airlifted to hospital but later pronounced dead."
     },
     {
-      "title": "'Landlord tax' to be introduced in Scotland, SNP announces in budget",
-      "link": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Finance Secretary Jenny Gilruth has announced the government's tax and spending plans for 2027-28."
+      "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
+      "link": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim"
     },
     {
-      "title": "Pride and Prejudice director says new series is a 'huge responsibility'",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e05d414l9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Euros Lyn directed Neflix's Pride and Prejudice series, which stars Jack Lowden and Emma Corrin."
+      "title": "The crime that saw 'Dexter' killer handed a life sentence",
+      "link": "https://www.bbc.co.uk/news/videos/cwx2ep92kmldo?at_medium=RSS&at_campaign=rss",
+      "summary": "Forensics student Benjamin Day has been jailed for more than 25 years for murdering a woman in a \"kill room\" based on TV drama Dexter."
     },
     {
-      "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
-      "link": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-      "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral."
+      "title": "Dior Dublin show is 'not a cliché', says Jonathan Anderson",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgdnqxznkno?at_medium=RSS&at_campaign=rss",
+      "summary": "The designer brought the historic fashion house's pre-fall 2027 show to Trinity College Dublin in a highly anticipated event which has been teased for months."
     },
     {
-      "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
-      "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night"
+      "title": "I had chemo in a hospital with a picture of me on the wall, says comedian Rhod Gilbert",
+      "link": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
+      "summary": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show."
     }
   ],
   "TechCrunch": [
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory."
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+    },
+    {
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India."
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+    },
+    {
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads."
+    },
+    {
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike."
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+    },
+    {
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow."
+    },
     {
       "title": "T. Rowe Price raises $880M for late-stage startups",
       "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
@@ -251,7 +367,7 @@
     {
       "title": "Inference startup Baseten raises $3B at $30B valuation",
       "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation."
+      "summary": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation."
     },
     {
       "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
@@ -267,53 +383,53 @@
       "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
       "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
       "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies."
-    },
-    {
-      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said."
-    },
-    {
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion."
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
-    },
-    {
-      "title": "YouTube TV’s base plan price is increasing by $7",
-      "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99."
-    },
-    {
-      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-      "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers."
-    },
-    {
-      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-      "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-      "summary": "Pillowfort will be available to users aged 18 and above at launch."
-    },
-    {
-      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-      "link": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
-      "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else."
     }
   ],
   "Nature": [
     {
+      "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+      "link": "https://www.nature.com/articles/s41586-026-11503-6",
+      "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11503-6\">doi:10.1038/s41586-026-11503-6</a></p>Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor"
+    },
+    {
+      "title": "What’s going on with AI and Internet encryption?",
+      "link": "https://www.nature.com/articles/d41586-026-03989-x",
+      "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03989-x\">doi:10.1038/d41586-026-03989-x</a></p>We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography."
+    },
+    {
       "title": "A rare runaway pulsar hurtles away from home",
       "link": "https://www.nature.com/articles/d41586-026-03915-1",
       "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03915-1\">doi:10.1038/d41586-026-03915-1</a></p>A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy."
+    },
+    {
+      "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "link": "https://www.nature.com/articles/d41586-026-03930-2",
+      "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03930-2\">doi:10.1038/d41586-026-03930-2</a></p>Race to develop engineered tissue for damaged hearts heats up."
+    },
+    {
+      "title": "Why AI alone can’t end language inequality in science",
+      "link": "https://www.nature.com/articles/d41586-026-03959-3",
+      "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03959-3\">doi:10.1038/d41586-026-03959-3</a></p>Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it."
+    },
+    {
+      "title": "What the world’s biggest AI research conference reveals about the future of the field",
+      "link": "https://www.nature.com/articles/d41586-026-02726-8",
+      "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-02726-8\">doi:10.1038/d41586-026-02726-8</a></p>As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared."
+    },
+    {
+      "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+      "link": "https://www.nature.com/articles/d41586-026-03759-9",
+      "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03759-9\">doi:10.1038/d41586-026-03759-9</a></p>Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend."
+    },
+    {
+      "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
+      "link": "https://www.nature.com/articles/d41586-026-03976-2",
+      "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03976-2\">doi:10.1038/d41586-026-03976-2</a></p>The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs."
+    },
+    {
+      "title": "The suns of Jupiter",
+      "link": "https://www.nature.com/articles/d41586-026-03526-w",
+      "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03526-w\">doi:10.1038/d41586-026-03526-w</a></p>Gas pressure."
     },
     {
       "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
@@ -344,46 +460,6 @@
       "title": "Meet the moth with a magnificent moustache — November’s best science images",
       "link": "https://www.nature.com/articles/d41586-026-03794-6",
       "summary": "<p>Nature, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03794-6\">doi:10.1038/d41586-026-03794-6</a></p>The month’s sharpest science shots, selected by Nature’s photo team."
-    },
-    {
-      "title": "NIH plans sweeping preprint mandate that could transform academic publishing",
-      "link": "https://www.nature.com/articles/d41586-026-03969-1",
-      "summary": "<p>Nature, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03969-1\">doi:10.1038/d41586-026-03969-1</a></p>US biomedical funder wants scientists to share manuscripts online as soon as they submit them to journals."
-    },
-    {
-      "title": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
-      "link": "https://www.nature.com/articles/d41586-026-03971-7",
-      "summary": "<p>Nature, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03971-7\">doi:10.1038/d41586-026-03971-7</a></p>Researchers have spent decades preparing for quantum threats. Now governments and tech firms are urging the migration to post-quantum cryptography."
-    },
-    {
-      "title": "Cracked: researchers solve the paradox of eggshells’ strength",
-      "link": "https://www.nature.com/articles/d41586-026-03931-1",
-      "summary": "<p>Nature, Published online: 02 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03931-1\">doi:10.1038/d41586-026-03931-1</a></p>A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could slash construction emissions."
-    },
-    {
-      "title": "‘Ghost’ ships revealed by microphone-toting seabirds",
-      "link": "https://www.nature.com/articles/d41586-026-03903-5",
-      "summary": "<p>Nature, Published online: 02 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03903-5\">doi:10.1038/d41586-026-03903-5</a></p>Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters."
-    },
-    {
-      "title": "Second light",
-      "link": "https://www.nature.com/articles/d41586-026-03524-y",
-      "summary": "<p>Nature, Published online: 02 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03524-y\">doi:10.1038/d41586-026-03524-y</a></p>Another round?"
-    },
-    {
-      "title": "Inverted shock waves turn gas physics upside down",
-      "link": "https://www.nature.com/articles/d41586-026-03616-9",
-      "summary": "<p>Nature, Published online: 02 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03616-9\">doi:10.1038/d41586-026-03616-9</a></p>In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — a rarefaction shock wave — has been observed for the first time."
-    },
-    {
-      "title": "Ice-age France witnessed various population influxes",
-      "link": "https://www.nature.com/articles/d41586-026-03289-4",
-      "summary": "<p>Nature, Published online: 02 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03289-4\">doi:10.1038/d41586-026-03289-4</a></p>Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed that people from Southern Europe and even Siberia moved to the region. This indicates that population movements in Europe were much more dynamic than previously thought."
-    },
-    {
-      "title": "Author Correction: Virus reactivation in acute and long COVID-19",
-      "link": "https://www.nature.com/articles/s41586-026-11447-x",
-      "summary": "<p>Nature, Published online: 02 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11447-x\">doi:10.1038/s41586-026-11447-x</a></p>Author Correction: Virus reactivation in acute and long COVID-19"
     }
   ]
 }

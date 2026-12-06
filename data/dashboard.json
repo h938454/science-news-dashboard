@@ -1,112 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Szalay-Bobrovniczky szerint Ruszin-Szendi kezdeményezte az afrikai missziót",
-      "summary": "A honvédelmi miniszter dokumentumokkal alátámasztva jelezte, hogy nem Orbán Gáspár, hanem a volt vezérkari főnök és munkatársai kezdeményezték a csádi missziót.",
+      "title": "Ruszin-Szendi Romulusz kritikája a csádi misszióról",
+      "summary": "Ruszin-Szendi hülyeségnek nevezte Szalay-Bobrovniczy Kristóf megjegyzését, és kijelentette, hogy a csádi misszió tervezése kikerült a vezérkar kezéből.",
       "importance": 5
     },
     {
-      "title": "Nyilvánosságra hozták a 2012-es kormányülések összefoglalóit",
-      "summary": "Betekintést nyerhet a nyilvánosság abba, hogyan építették a kormánytagok a NER-t a 2012-es kabinetülések dokumentumain keresztül.",
+      "title": "Tragikus baleset Olaszországban",
+      "summary": "Négy magyar férfi vesztette életét egy olaszországi autópályán történt súlyos balesetben.",
+      "importance": 5
+    },
+    {
+      "title": "Felmentették a magyar betörőt lelövő osztrák nyugdíjast",
+      "summary": "Az osztrák hatóságok önvédelemnek minősítették az esetet, így ejtették a vádat a nyugdíjas ellen.",
       "importance": 4
     },
     {
-      "title": "Magyar Péter előalkotmányozásra hívja a magyarokat",
-      "summary": "A politikus egy új kezdeményezés keretében az állampolgárokat vonná be az alapvető közös szabályok megalkotásába.",
+      "title": "Magyarország elhatárolódott a 2020-as ENSZ-szavazattól",
+      "summary": "A kormány hivatalosan elhatárolódott a Fidesz-kormány korábbi, gyógyászati kannabiszt ellenző ENSZ-szavazatától.",
       "importance": 4
-    },
-    {
-      "title": "Már csak hatan versenyben az MTI vezérigazgatói posztjáért",
-      "summary": "Szűkült a kör az állami hírügynökség élére pályázók mezőnyében, már csak hat jelölt maradt versenyben.",
-      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Michael Waltz lett Trump új szóvivője",
-      "summary": "A Fehér Ház új kommunikációs igazgatójaként kezd el dolgozni az a személy, akit korábban a hírhedt Signalgate-ügyhöz kötöttek.",
+      "title": "Kivégezték a Fort Hood-i tömeggyilkost",
+      "summary": "Az amerikai hadsereg végrehajtotta a halálos ítéletet a Fort Hood-i támadón lőtt osztag általi kivégzéssel.",
       "importance": 5
     },
     {
-      "title": "Lezuhant egy amerikai vadászgép a Hormuzi-szorosnál",
-      "summary": "Balesetet szenvedett az Egyesült Államok egyik katonai gépe, de a pilótát sikerült szerencsésen kimenteni.",
+      "title": "Helyi tűzszünet a zaporizzsjai atomerőműnél",
+      "summary": "Oroszország és Ukrajna ideiglenes helyi tűzszünetet hirdetett, hogy megjavítsák a zaporizzsjai atomerőmű sérült rendszereit.",
+      "importance": 5
+    },
+    {
+      "title": "Luigi Mangione bocsánatot kért",
+      "summary": "Az UnitedHealthcare vezetőjének lelövésével vádolt férfi bocsánatot kért tettéért, miközben hangsúlyozta, hogy nem hős.",
       "importance": 4
     },
     {
-      "title": "Öt halálos áldozat és túszdráma egy pakisztáni bányánál",
-      "summary": "Fegyveres militánsok támadtak rá egy bányára Pakisztánban, öt embert megöltek és külföldi túszokat ejtettek.",
-      "importance": 4
-    },
-    {
-      "title": "MI6-főnök: Oroszország szabotázst és kibertámadásokat hajt végre",
-      "summary": "A brit hírszerzés vezetője nyíltan vádolta Moszkvát a nyugati országok elleni titkos műveletekkel és merényletekkel.",
+      "title": "Brit figyelmeztetés Oroszország tevékenységére",
+      "summary": "Az MI6 vezetője Oroszországot szabotázsokkal, merényletekkel és kibertámadásokkal vádolta meg.",
       "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "Jensen Huang kongresszusi meghallgatása nehéz helyzetbe hozta az Nvidiát",
-      "summary": "Az Nvidia vezérigazgatója többszáz alkalommal válaszolt úgy a kérdésekre, hogy nem emlékszik, ami tovább növelte a cég körül kialakult nyomást.",
+      "title": "Kriptográfiai sebezhetőségekre figyelmeztet az OpenAI és az Anthropic",
+      "summary": "Az OpenAI és az Anthropic által felfedezett titkosítási sebezhetőségek miatt az Egyesült Államok is figyelmeztetést adott ki, bár a cégek szerint nincsenek azonnali veszélyben a felhasználók.",
       "importance": 5
     },
     {
-      "title": "Hatalmas, 100 milliárd dolláros bővítést jelentett be a TSMC Arizonában",
-      "summary": "A chipgyártó óriás jelentősen növeli az amerikai gyártókapacitását a globálisan kiemelkedő chipigények miatt.",
+      "title": "Jensen Huang szenátusi meghallgatása",
+      "summary": "Az Nvidia vezérigazgatójának vallomása és a SEC vizsgálata jelentős kérdéseket vetett fel a technológiai szektor óriása számára.",
+      "importance": 5
+    },
+    {
+      "title": "A YouTube kiszűri a teljesen mesterséges intelligenciával készült zenéket",
+      "summary": "A platform bejelentette, hogy kizárja a kizárólag MI által generált számokat a felosztási kifizetésekből.",
       "importance": 4
     },
     {
-      "title": "Az OpenAI évesített bevétele eléri az 50 milliárd dollárt",
-      "summary": "Pénzügyi jelentések szerint hatalmas ütemben növekszik a mesterséges intelligenciával foglalkozó vállalat bevétele.",
+      "title": "Hatalmas tőkebevonás a TSMC-től",
+      "summary": "A TSMC további 100 milliárd dollárt fektet be az arizonai gyárába a növekvő chipkereslet miatt.",
       "importance": 4
-    },
-    {
-      "title": "Hatalmas tőkebevonással indít egy új infrastruktúra-startup",
-      "summary": "A Baseten nevű inferencia startup 3 milliárd dolláros tőkét gyűjtött be, így értékelése eléri a 30 milliárd dollárt.",
-      "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Újabb matematikai áttörést ért el az OpenAI mesterséges intelligenciája",
-      "summary": "A rendszerek sikerrel vették az akadályokat a komplex Poincaré-sejtés kapcsán, ami újabb mérföldkő a tudományban.",
+      "title": "MI-áttörés a matematika területén",
+      "summary": "Az OpenAI állítása szerint mesterséges intelligencia segítségével sikerült újabb jelentős matematikai áttörést elérni a Poincaré-sejtés kapcsán.",
       "importance": 5
     },
     {
-      "title": "Ígéretes eredményeket mutatnak a szívelégtelenség elleni őssejt-kezelések",
-      "summary": "Klinikai kutatások szerint az őssejtes eljárások komoly reményt nyújthatnak a súlyos szívbetegek számára.",
+      "title": "Ígéretes őssejt-kezelések szívelégtelenségre",
+      "summary": "Új kutatási eredmények mutatják, hogy a szívelégtelenség kezelésére alkalmazott őssejt-terápiák komoly potenciállal bírnak.",
+      "importance": 5
+    },
+    {
+      "title": "Ritka elszabadult pulzár a világűrben",
+      "summary": "A csillagászok egy rendkívül ritka, szülőhelyétől nagy sebességgel távolodó futó pulzárt figyeltek meg.",
       "importance": 4
     },
     {
-      "title": "Veszélyesen erős El Niño-jelenség tetőzésére figyelmeztetnek",
-      "summary": "A meteorológusok előrejelzései szerint a következő időszakban rekordokat dönthet a globális időjárást befolyásoló jelenség.",
+      "title": "Veszélyes szuper El Niño közeleg",
+      "summary": "A legfrissebb előrejelzések szerint a tetőző szuper El Niño komoly időjárási kihívásokat tartogat a következő időszakra.",
       "importance": 4
-    },
-    {
-      "title": "Ritka, elszabadult pulzárt fedeztek fel a csillagászok",
-      "summary": "Egy különlegesen gyorsan mozgó neutroncsillag száguld távol a születési helyétől a világűrben.",
-      "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Kós Hubert ezüstérmet szerzett 100 méter pillangón a rövidpályás úszó-vb-n",
-      "summary": "Kiváló úszással magyar érmet hozott el a világbajnokságról a klasszis versenyző.",
+      "title": "Fantasztikus visszatérés a női kéziválogatottól az Eb-n",
+      "summary": "Kilencgólos hátrányból felállva, a végén döntetlent játszott a magyar női kézilabda-válogatott Szlovéniával az Európa-bajnokságon.",
       "importance": 5
     },
     {
-      "title": "A Manchester United szurkolói próbálták megakadályozni a csapat indulását",
-      "summary": "Feszült helyzet alakult ki a klub edzőközpontjánál, a dühös drukkerek fizikailag is próbálták útját állni a busznak.",
+      "title": "Tragédia a ringben",
+      "summary": "Életét vesztette egy lengyel bokszoló egy mérkőzést követően.",
       "importance": 4
     },
     {
-      "title": "Közel került az NHL-hez a magyar hokitehetség, Szongoth Domán",
-      "summary": "A fiatal sportoló interjúban mesélt arról, hogy gyermekkori álmának beteljesítése felé tart az észak-amerikai ligában.",
-      "importance": 3
+      "title": "Cápatámadás áldozata lett egy szörfös",
+      "summary": "Halálos cápatámadás történt Ausztrália keleti partjainál, életét vesztette egy szörfös.",
+      "importance": 4
     },
     {
-      "title": "Letartóztattak egy dél-amerikai futballmérkőzésen tömegverekedést szító szurkolót",
-      "summary": "A rendőrség beazonosította és elfogta a stadionban kitört botrány fő szervezőjét.",
-      "importance": 2
+      "title": "Kihúzták az ötös lottó nyerőszámait",
+      "summary": "Megvannak a legfrissebb ötös lottó nyerőszámai, amelyek ezrével vonzották a játékosokat.",
+      "importance": 3
     }
   ]
 }

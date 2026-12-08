@@ -1,101 +1,96 @@
 {
   "hungary": [
     {
-      "title": "Költségvetési csalás gyanúja miatt nyomoz a NAV a Dunaújvárosi Egyetem alapítványánál",
-      "summary": "A Nemzeti Adó- és Vámhivatal költségvetési csalás gyanújával indított eljárást a Dunaújvárosi Egyetemért Alapítványnál. Az ügyben jelenleg is zajlanak a vizsgálatok.",
+      "title": "Azonnali hatállyal felfüggesztették Merkely Bélát",
+      "summary": "Munkajogi kötelezettségszegések miatt vizsgálatot indított a Semmelweis Egyetem kuratóriuma a rektor ellen, akit azonnali hatállyal felfüggesztettek.",
       "importance": 5
     },
     {
-      "title": "Felfüggesztették Pócs János mentelmi jogát és kitiltották a parlamentből",
-      "summary": "Az Országgyűlés megszavazta Pócs János mentelmi jogának felfüggesztését, valamint három ülésnapra szóló kitiltását is. Az intézkedésre egy korábbi ügy miatt került sor.",
+      "title": "Novák Katalin a gyermekvédelmi bizottság előtt hallgatták meg",
+      "summary": "A volt államfő a Parlamentben elmondta, hogy nem értett egyet az Orbán-kormány döntésével egy örökbefogadási kérdésben, és beszélt a bukásához vezető útról.",
       "importance": 4
     },
     {
-      "title": "Balog Zoltán nem megy el a kegyelmi ügyet vizsgáló bizottság meghallgatására",
-      "summary": "Balog Zoltán püspöki feladataira hivatkozva jelezte, hogy nem vesz részt a kegyelmi ügyet vizsgáló bizottság pénteki ülésén. A döntés miatt szigorú kritikákat kapott ellenzéki oldalról.",
-      "importance": 4
-    },
-    {
-      "title": "Ismeretlenek a tölgyfa padokból raktak tüzet a Normafán",
-      "summary": "Vandálok szétbontották az erdei bútorokat a Normafán, és tüzet raktak a tölgyfa padokból. A hatóságok keresik az elkövetőket.",
+      "title": "Hivatalvesztéssel sújtották Fürcht Pált",
+      "summary": "A legfőbb ügyész hivatalvesztéssel sújtotta az aranykonvojügy miatt lemondott Fürcht Pált.",
       "importance": 3
+    },
+    {
+      "title": "Elfogtak egy TOP 50-es magyar bűnözőt",
+      "summary": "Rendőri igazoltatás során egy másik körözött adatait diktálta be egy toplistás bűnöző, de a hatóságok így is elfogták.",
+      "importance": 2
     }
   ],
   "world": [
     {
-      "title": "16 éven aluliak közösségi média tilalmáról döntöttek Nagy-Britanniában",
-      "summary": "Nagy-Britanniában május 26-tól életbe lép a 16 éven aluliakat érintő közösségi média tilalom. A kormány ezzel a lépéssel védi a fiatalok mentális egészségét.",
+      "title": "Történelmi győzelmet aratott a szélsőjobb Németországban",
+      "summary": "A második világháború óta először fordul elő, hogy egy német tartományban szélsőjobboldali miniszterelnöke lesz a kormányzatnak.",
       "importance": 5
     },
     {
-      "title": "Újabb Storm Shadow rakétákat küld Ukrajnának Nagy-Britannia",
-      "summary": "Volodimir Zelenszkij ukrán elnök brit látogatása során megerősítették, hogy London további Storm Shadow rakétákkal támogatja Ukrajnát. A védelmi csomag célja az ország harci képességeinek fenntartása.",
-      "importance": 5
-    },
-    {
-      "title": "Tizennyolc évesen, börtönből szervezte Kylian Mbappé elrablását egy fiatal banda",
-      "summary": "A hatóságok elfogtak hat fiatalt, akik a gyanú szerint egy börtönben ülő 18 éves irányításával tervezték meg Kylian Mbappé francia labdarúgó elrablását. A tervezett akciót időben sikerült megakadályozni.",
+      "title": "Alexandria Ocasio-Cortez szenátorválasztáson indul",
+      "summary": "A progresszív amerikai ikon bejelentette, hogy a 2028-as választásokon a szenátusi helyért indul, nem pedig a demokrata elnökjelöltségért.",
       "importance": 4
     },
     {
-      "title": "Pofon vágták a francia jobboldali médiamogult a bíróságon",
-      "summary": "Megütötték Vincent Bolloré francia médiamogult, amikor megérkezett a bíróság épületébe. Az eset gyorsan nagy visszhangot váltott ki a francia sajtóban.",
+      "title": "Felfüggesztette Vučić pártjának tagságát az Európai Néppárt",
+      "summary": "Hosszú hezitálás után az Európai Néppárt hivatalosan is felfüggesztette a szerb elnök pártjának tagságát.",
       "importance": 3
+    },
+    {
+      "title": "Mariah Carey lép fel a Super Bowl megnyitóján",
+      "summary": "Az amerikai énekesnő adja elő a himnuszt a következő Super Bowl hivatalos megnyitóján.",
+      "importance": 2
     }
   ],
   "technology": [
     {
-      "title": "Hatalmas adatszivárgás: több mint 273 millió felhasználó címe szivárgott ki a DoorDashnél",
-      "summary": "A DoorDash adatszivárgási incidense során több mint 273 millió felhasználó lakcíme került illetéktelen kezekbe. A vállalat vizsgálja a biztonsági rés eredetét.",
+      "title": "Perrel fenyegeti a New York Times a Grok fejlesztőjét",
+      "summary": "A lap azért perli a SpaceXAI-t, mert állításuk szerint engedély nélkül használták fel szerzői jogvédelem alatt álló cikkeiket a Grok tanításához.",
       "importance": 5
     },
     {
-      "title": "A New York Times 330 millió dollárért felvásárolja a Letterboxdot",
-      "summary": "A The New York Times megállapodást kötött a népszerű filmkedvelő közösségi oldal, a Letterboxd felvásárlásáról 330 millió dollárért. A tranzakció tovább bővítheti a lap digitális portfólióját.",
+      "title": "Azonnali szoftverfrissítést kér a TeamViewer",
+      "summary": "Egy súlyos biztonsági hiba miatt a hackerek könnyen átvehetik az irányítást a felhasználók eszközei felett, ezért frissítésre van szükség.",
       "importance": 4
     },
     {
-      "title": "A Reddit szigorítja a tizenévesek hozzáférését a csevegéshez és a felnőtt tartalmakhoz",
-      "summary": "A Reddit új szigorításokat vezet be, amelyek korlátozzák a tizenéves felhasználók hozzáférését a chatelekhez és a felnőtt jellegű tartalmakhoz. A platform ezzel a kiskorúak biztonságát kívánja növelni.",
-      "importance": 4
+      "title": "Szigorít a Reddit a tizenévesek védelmében",
+      "summary": "A platform korlátozza a fiatalok hozzáférését a csevegésekhez és a felnőtt tartalmakhoz a nagyobb biztonság érdekében.",
+      "importance": 3
     },
     {
-      "title": "A Kindle könyvek saját rendezői kommentárt kapnak 'Author Notes' néven",
-      "summary": "Az Amazon bejelentette az 'Author Notes' funkciót a Kindle-höz, amely hasonló a filmek rendezői kommentárjaihoz. Így az olvasók közvetlenül a szerzőktől kaphatnak háttérinformációkat a művekről.",
+      "title": "Tízmilliárd dolláros tőkebevonás a Blue Origin számára",
+      "summary": "A Szilícium-völgy és a Wall Street meghatározó szereplői tízmilliárd dollárral támogatják Jeff Bezos űrvállalatát.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Lenyűgöző első felvételeket küldött a NASA új űrteleszkópja",
-      "summary": "A NASA új űrteleszkópja, a Roman űrteleszkóp elkészítette és elküldte első lenyűgöző képeit az univerzumról. A felvételek elvarázsolták a csillagászokat és új kutatási utakat nyithatnak meg.",
+      "title": "Kőevő mikrobák segíthetnek a fémhiány leküzdésében",
+      "summary": "A világ kritikus fémhiánnyal néz szembe, amelyet a kutatók szerint speciális, kőevő mikrobák alkalmazásával lehetne enyhíteni.",
       "importance": 5
     },
     {
-      "title": "Sikeresen fejtették meg a kutatók a tojáshéjak paradoxonát",
-      "summary": "Tudósoknak sikerült megoldaniuk a biológia egyik régóta fennálló rejtélyét a tojáshéjak szerkezetével kapcsolatban. Az eredmények hozzájárulhatnak azonos tulajdonságú mesterséges anyagok fejlesztéséhez.",
+      "title": "Megoldották a madártojások héjának paradoxonját",
+      "summary": "A kutatóknak sikerült megfejteniük, hogyan képesek a tojáshéjak egyszerre elég vékonyak lenni a fiókák kijöveteléhez és elég erősek a védelemhez.",
       "importance": 4
     },
     {
-      "title": "Sokoldalú antitest semlegesíti a legveszélyesebb kígyómérgeket",
-      "summary": "Kutatók olyan univerzális antitestet fejlesztettek ki, amely képes hatástalanítani több különböző kígyóméreg mérgező toxinbeit. Ez a felfedezés forradalmasíthatja a kígyómarások elleni kezeléseket.",
+      "title": "Sokoldalú antitest semlegesíti a kígyómérgeket",
+      "summary": "Egy frissen felfedezett antitest képes hatástalanítani két különböző kígyóméreg-típust is, ami új alapokra helyezheti a marások kezelését.",
       "importance": 4
     },
     {
-      "title": "Megtalálták a rendkívül ritka 'ragasztógömb' részecskéket két évtizedes kutatás után",
-      "summary": "Fizikusoknak húsz évnyi keresés után sikerült azonosítaniuk a rendkívül ritka, úgynevezett 'glueball' (ragasztógömb) részecskéket. A felfedezés alapvető betekintést nyújt a részecskefizika törvényeibe.",
-      "importance": 4
+      "title": "A mesterséges intelligencia szenvedési képességéről",
+      "summary": "Tudósok arra hívják fel a figyelmet, hogy ideje elkezdeni tervezni annak a lehetőségét, hogy a jövőbeli mesterséges intelligenciák képesek legyenek szenvedni.",
+      "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Magabiztos győzelem Izland ellen, középdöntős a női kéziválogatott az Eb-n",
-      "summary": "A magyar női kézilabda-válogatott 11 gólos győzelmet aratott Izland felett az Európa-bajnokságon. Ezzel a sikerrel a csapat biztosította a továbbjutását a középdöntőbe.",
-      "importance": 5
-    },
-    {
-      "title": "Komoly vádak érték a Manchester City vezetőit a pénzügyi vizsgálat során",
-      "summary": "A Manchester City egyik vezetője megpróbálta félrevezetni a klub pénzügyeit vizsgáló bizottságot, míg egy másik tisztviselő állítólag ismételten hazudott. Az eset súlyos következményekkel járhat a klub számára.",
+      "title": "Válaszolt a sportállamtitkár Kubatov Gábornak",
+      "summary": "Nyilvános üzenetváltás zajlott a sportállamtitkár és Kubatov Gábor között egy elmaradt személyes találkozó ügyében.",
       "importance": 4
     }
   ]

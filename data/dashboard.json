@@ -1,97 +1,91 @@
 {
   "hungary": [
     {
-      "title": "Azonnali hatállyal felfüggesztették Merkely Bélát",
-      "summary": "Munkajogi kötelezettségszegések miatt vizsgálatot indított a Semmelweis Egyetem kuratóriuma a rektor ellen, akit azonnali hatállyal felfüggesztettek.",
+      "title": "Azonnali lépéseket várnak a Bajcsy-Zsilinszky Kórház túlterhelt kardiológiai osztályán",
+      "summary": "Fenyegető helyzet alakult ki a kórházban, az orvosok ugyanis azonnali beavatkozást követelnek, különben felmondanak. A túlterheltség komoly veszélyt jelent az ellátás biztonságára.",
       "importance": 5
     },
     {
-      "title": "Novák Katalin a gyermekvédelmi bizottság előtt hallgatták meg",
-      "summary": "A volt államfő a Parlamentben elmondta, hogy nem értett egyet az Orbán-kormány döntésével egy örökbefogadási kérdésben, és beszélt a bukásához vezető útról.",
+      "title": "Másfél méteres árhullám jöhet a Dunán Budapesten",
+      "summary": "Jelentős vízszintemelkedésre kell számítani a főváros térségében a következő napokban. A hatóságok folyamatosan figyelik a folyó alakulását.",
       "importance": 4
     },
     {
-      "title": "Hivatalvesztéssel sújtották Fürcht Pált",
-      "summary": "A legfőbb ügyész hivatalvesztéssel sújtotta az aranykonvojügy miatt lemondott Fürcht Pált.",
-      "importance": 3
-    },
-    {
-      "title": "Elfogtak egy TOP 50-es magyar bűnözőt",
-      "summary": "Rendőri igazoltatás során egy másik körözött adatait diktálta be egy toplistás bűnöző, de a hatóságok így is elfogták.",
-      "importance": 2
-    }
-  ],
-  "world": [
-    {
-      "title": "Történelmi győzelmet aratott a szélsőjobb Németországban",
-      "summary": "A második világháború óta először fordul elő, hogy egy német tartományban szélsőjobboldali miniszterelnöke lesz a kormányzatnak.",
-      "importance": 5
-    },
-    {
-      "title": "Alexandria Ocasio-Cortez szenátorválasztáson indul",
-      "summary": "A progresszív amerikai ikon bejelentette, hogy a 2028-as választásokon a szenátusi helyért indul, nem pedig a demokrata elnökjelöltségért.",
+      "title": "Tállai András visszautasítja a vádakat a Volán-Seszták ügyben",
+      "summary": "A politikust abszolút hazugsággal vádolta meg az egyik gyanúsított, de ő bízik benne, hogy be tudja bizonyítani az igazát. Az ügy az elmúlt napok egyik legfőbb belpolitikai témájává vált.",
       "importance": 4
     },
     {
-      "title": "Felfüggesztette Vučić pártjának tagságát az Európai Néppárt",
-      "summary": "Hosszú hezitálás után az Európai Néppárt hivatalosan is felfüggesztette a szerb elnök pártjának tagságát.",
+      "title": "Megrovásban részesítette Magyar Pétert az ügyészség",
+      "summary": "Lezárult a telefonos ügyben indított eljárás, amelyben az ügyészség vádemelés nélkül, de megrovással zárta le az ügyet. A döntés fontos állomása az ellenzéki politikus jogi ügyeinek.",
       "importance": 3
-    },
-    {
-      "title": "Mariah Carey lép fel a Super Bowl megnyitóján",
-      "summary": "Az amerikai énekesnő adja elő a himnuszt a következő Super Bowl hivatalos megnyitóján.",
-      "importance": 2
     }
   ],
+  "world": [],
   "technology": [
     {
-      "title": "Perrel fenyegeti a New York Times a Grok fejlesztőjét",
-      "summary": "A lap azért perli a SpaceXAI-t, mert állításuk szerint engedély nélkül használták fel szerzői jogvédelem alatt álló cikkeiket a Grok tanításához.",
+      "title": "Egy dollárra csökkentették az Nvidia vezérének fizetését",
+      "summary": "Az Nvidia radikális lépésre szánta el magát Jensen Huang fizetését illetően, miközben a cég új üzleti figyelmeztetéseket is kiadott. A döntés hátterében belső vizsgálatok és kínai botrányok is állhatnak.",
       "importance": 5
     },
     {
-      "title": "Azonnali szoftverfrissítést kér a TeamViewer",
-      "summary": "Egy súlyos biztonsági hiba miatt a hackerek könnyen átvehetik az irányítást a felhasználók eszközei felett, ezért frissítésre van szükség.",
+      "title": "Hatalmas tőkeemelés az MI-alapú gyógyszerkutatásban",
+      "summary": "A Valkai nevű mesterséges intelligenciával foglalkozó startup 1,5 milliárd dolláros értékelést ért el a neves kockázati tőkealapok támogatásával. Ez is mutatja az MI óriási térnyerését az egészségügyben.",
       "importance": 4
     },
     {
-      "title": "Szigorít a Reddit a tizenévesek védelmében",
-      "summary": "A platform korlátozza a fiatalok hozzáférését a csevegésekhez és a felnőtt tartalmakhoz a nagyobb biztonság érdekében.",
-      "importance": 3
+      "title": "Újabb rekordfinanszírozás az MI-alapú keresők piacán",
+      "summary": "Az Exa nevű mesterséges intelligencia kereső startup 500 millió dolláros tőkét vonzott be, amivel értékelése 7 milliárd dollárra ugrott. A szektor döbbenetes ütemben növekszik.",
+      "importance": 4
     },
     {
-      "title": "Tízmilliárd dolláros tőkebevonás a Blue Origin számára",
-      "summary": "A Szilícium-völgy és a Wall Street meghatározó szereplői tízmilliárd dollárral támogatják Jeff Bezos űrvállalatát.",
+      "title": "Az Oura vereséget szenvedett az okosgyűrűk szabadalmi harcában",
+      "summary": "Az amerikai piacon jogi akadályokba ütközött az Oura az Ultrahuman elleni szabadalmi vitában. Az okosgyűrűk piacán élesedő verseny újabb fordulatot vett.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Kőevő mikrobák segíthetnek a fémhiány leküzdésében",
-      "summary": "A világ kritikus fémhiánnyal néz szembe, amelyet a kutatók szerint speciális, kőevő mikrobák alkalmazásával lehetne enyhíteni.",
+      "title": "Áttörést hozhat a gyógyászatban az új fém-lencse technológia",
+      "summary": "A nanotechnológiás 'metalens' megoldások alapjaiban változtathatják meg a jövő orvosi eszközeit és okostelefonjait. A kutatók szerint a miniatürizálásban is óriási a potenciál.",
       "importance": 5
     },
     {
-      "title": "Megoldották a madártojások héjának paradoxonját",
-      "summary": "A kutatóknak sikerült megfejteniük, hogyan képesek a tojáshéjak egyszerre elég vékonyak lenni a fiókák kijöveteléhez és elég erősek a védelemhez.",
+      "title": "Globális felmelegedés gyengítheti az óceáni áramlatokat",
+      "summary": "A legújabb kutatások szerint a klímaváltozás komoly veszélyt jelent az óceáni szállítószalagokra, ami akár Európa jelentős lehűléséhez is vezethet. A tudósok azonnali kibocsátáscsökkentést szorgalmaznak.",
+      "importance": 5
+    },
+    {
+      "title": "Óriási buborékokat fúj a Tejút",
+      "summary": "A csillagászok részletes térképet készítettek a galaxisunk által kibocsátott hatalmas szuperbuborékokról. Ez a felfedezés segít megérteni a csillagok életciklusát és a galaktikus szelek működését.",
       "importance": 4
     },
     {
-      "title": "Sokoldalú antitest semlegesíti a kígyómérgeket",
-      "summary": "Egy frissen felfedezett antitest képes hatástalanítani két különböző kígyóméreg-típust is, ami új alapokra helyezheti a marások kezelését.",
-      "importance": 4
-    },
-    {
-      "title": "A mesterséges intelligencia szenvedési képességéről",
-      "summary": "Tudósok arra hívják fel a figyelmet, hogy ideje elkezdeni tervezni annak a lehetőségét, hogy a jövőbeli mesterséges intelligenciák képesek legyenek szenvedni.",
+      "title": "Ősi DNS adhat választ az európai kutyafajták eredetére",
+      "summary": "DNS-vizsgálatok feltárták az európai házikutya-populációk ősi gyökereit és fejlődéstörténetét. Az eredmények rávilágítanak arra, hogyan váltak a farkasok az ember legjobb barátjává.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Válaszolt a sportállamtitkár Kubatov Gábornak",
-      "summary": "Nyilvános üzenetváltás zajlott a sportállamtitkár és Kubatov Gábor között egy elmaradt személyes találkozó ügyében.",
+      "title": "A Real Madrid legyőzte az Arsenalt a Bajnokok Ligájában",
+      "summary": "Egy rendkívül eseménydús, gólgazdag első félidő után a spanyol sztárcsapat felülkerekedett az Ágyúsokon. A sikerrel a Real biztosította helyét a legjobb nyolc között.",
+      "importance": 5
+    },
+    {
+      "title": "Kikapott a Liverpool a Porto otthonában",
+      "summary": "Nehéz mérkőzést játszott idegenben a Pool, amelyet végül a portugál csapat győzött le. A vereség nehezíti a vörösök továbbjutási eseményeit.",
       "importance": 4
+    },
+    {
+      "title": "Szoboszlai Dominik pihent a BL-mérkőzésen",
+      "summary": "A magyar válogatott csapatkapitánya ezúttal nem lépett pályára a kezdőben, a szakvezetés esélyt adás és pihentetés miatt küldte cserepadra a találkozón.",
+      "importance": 3
+    },
+    {
+      "title": "Végérvényesen felmentették Dani Alvest a nemi erőszak vádja alól",
+      "summary": "A spanyol Legfelsőbb Bíróság jogerős döntést hozott a labdarúgó ügyében, akit minden vád alól felmentettek. Az ügy hosszú hónapokon át tartotta lázban a sportvilágot.",
+      "importance": 3
     }
   ]
 }

@@ -1,90 +1,111 @@
 {
   "hungary": [
     {
-      "title": "Azonnali lépéseket várnak a Bajcsy-Zsilinszky Kórház túlterhelt kardiológiai osztályán",
-      "summary": "Fenyegető helyzet alakult ki a kórházban, az orvosok ugyanis azonnali beavatkozást követelnek, különben felmondanak. A túlterheltség komoly veszélyt jelent az ellátás biztonságára.",
+      "title": "Magyar Péter a titkosszolgálati jelentésről",
+      "summary": "Magyar Péter szerint a titkosszolgálati visszaélések és a megfigyelések miatt súlyos jogsértések történtek, és a Watergate-botrányhoz hasonlította az ügyet. A NAV és a Tanítanék Mozgalom is hatósági eljárást kezdeményezett az ügyben.",
       "importance": 5
     },
     {
-      "title": "Másfél méteres árhullám jöhet a Dunán Budapesten",
-      "summary": "Jelentős vízszintemelkedésre kell számítani a főváros térségében a következő napokban. A hatóságok folyamatosan figyelik a folyó alakulását.",
+      "title": "Bezárják a csádi nagykövetséget",
+      "summary": "A kormány költségvetési spórolási intézkedései keretében bezárja a csádi nagykövetséget és több más külképviseletet. Ezzel párhuzamosan a belföldi intézményeknél is folytatódnak a kiadáscsökkentések.",
       "importance": 4
     },
     {
-      "title": "Tállai András visszautasítja a vádakat a Volán-Seszták ügyben",
-      "summary": "A politikust abszolút hazugsággal vádolta meg az egyik gyanúsított, de ő bízik benne, hogy be tudja bizonyítani az igazát. Az ügy az elmúlt napok egyik legfőbb belpolitikai témájává vált.",
+      "title": "A NAV hatósági eljárást indít a Fidesz listázása miatt",
+      "summary": "A Nemzeti Adó- és Vámhivatal (NAV) bejelentést tett és hatósági eljárást kezdeményezett a Fidesz által készített, hatósági személyeket listázó adatbázis miatt. A Fidesz szerint a listázás teljesen jogszerű.",
       "importance": 4
     },
     {
-      "title": "Megrovásban részesítette Magyar Pétert az ügyészség",
-      "summary": "Lezárult a telefonos ügyben indított eljárás, amelyben az ügyészség vádemelés nélkül, de megrovással zárta le az ügyet. A döntés fontos állomása az ellenzéki politikus jogi ügyeinek.",
+      "title": "Újraindulnak a kórházi adórendezések",
+      "summary": "Ismét megkezdődik az egészségügyi intézmények felgyülemlett adósságainak rendezése a magyar egészségügyben. A lépés célja a folyamatos betegellátás biztosítása.",
       "importance": 3
     }
   ],
-  "world": [],
-  "technology": [
+  "world": [
     {
-      "title": "Egy dollárra csökkentették az Nvidia vezérének fizetését",
-      "summary": "Az Nvidia radikális lépésre szánta el magát Jensen Huang fizetését illetően, miközben a cég új üzleti figyelmeztetéseket is kiadott. A döntés hátterében belső vizsgálatok és kínai botrányok is állhatnak.",
+      "title": "Gadi Eisenkot az új izraeli miniszterelnök",
+      "summary": "Megválasztották az új izraeli kormányt, amellyel véget ért a Netanjahu-korszak, az új miniszterelnök Gadi Eisenkot lett. A koalíció célja az ország politikai stabilitásának helyreállítása.",
       "importance": 5
     },
     {
-      "title": "Hatalmas tőkeemelés az MI-alapú gyógyszerkutatásban",
-      "summary": "A Valkai nevű mesterséges intelligenciával foglalkozó startup 1,5 milliárd dolláros értékelést ért el a neves kockázati tőkealapok támogatásával. Ez is mutatja az MI óriási térnyerését az egészségügyben.",
+      "title": "Ursula von der Leyen befejezi elnöki mandátumát 2029-ben",
+      "summary": "Ursula von der Leyen bejelentette, hogy nem indul el újra az Európai Bizottság elnöki posztjáért a mandátuma lejártakor. A döntés új fejezetet nyithat az uniós vezetés jövőjében.",
+      "importance": 5
+    },
+    {
+      "title": "Ukrán támadás ért egy orosz várost",
+      "summary": "Ukrán csapás következtében 14 ember vesztette életét az oroszországi Taganrog városában a helyi hatóságok közlése szerint. A feszültség tovább fokozódik a régióban.",
       "importance": 4
     },
     {
-      "title": "Újabb rekordfinanszírozás az MI-alapú keresők piacán",
-      "summary": "Az Exa nevű mesterséges intelligencia kereső startup 500 millió dolláros tőkét vonzott be, amivel értékelése 7 milliárd dollárra ugrott. A szektor döbbenetes ütemben növekszik.",
+      "title": "Orosz 40 ezres sereg Kalinyingrádban",
+      "summary": "Az ukrán hírszerzés jelentése szerint Oroszország 40 ezer fős katonai erőt készül telepíteni a Kalinyingrádi területre. Ez a lépés jelentős biztonsági kockázatot jelent a szomszédos európai országok számára.",
+      "importance": 4
+    }
+  ],
+  "technology": [
+    {
+      "title": "Google-mérnök mondott le az AI fejlődési tempója miatt",
+      "summary": "Egy magas rangú Google-mérnök lemondott pozíciójáról a mesterséges intelligencia fejlesztésének meggondolatlan és veszélyes tempója miatt. Az eset ismét felvetette az AI-biztonság etikai kérdéseit.",
+      "importance": 5
+    },
+    {
+      "title": "hatalmas bírságot fizet a Rocket Money",
+      "summary": "A Rocket Money 27,5 millió dolláros bírságot fizet az amerikai szövetségi kereskedelmi bizottságnak (FTC) a félrevezető előfizetési ígéretei miatt. A cég korábban azt állította, hogy automatikusan jelentős összegeket takarít meg a felhasználóknak.",
       "importance": 4
     },
     {
-      "title": "Az Oura vereséget szenvedett az okosgyűrűk szabadalmi harcában",
-      "summary": "Az amerikai piacon jogi akadályokba ütközött az Oura az Ultrahuman elleni szabadalmi vitában. Az okosgyűrűk piacán élesedő verseny újabb fordulatot vett.",
+      "title": "FBI adatszivárgás érintett 100 ezer embert",
+      "summary": "Egy törvényhozó által napvilágra hozott jelentés szerint egy FBI-hoz kapcsolódó adatszivárgás 100 ezer ember személyes adatait tette ki veszélynek. Az incidens rávilágít a kormányzati rendszerek kiberbiztonsági hiányosságaira.",
+      "importance": 4
+    },
+    {
+      "title": "Új AI fintech cég ért el magas értékelést",
+      "summary": "A mesterséges intelligenciára fókuszáló Rogo nevű fintech startup mindössze 8 hónappal a legutóbb tőkebevonása után elérté a 3,75 milliárd dolláros piaci értékelést. Ez jól mutatja a pénzügyi szektor töretlen bizalmát az AI iránt.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Áttörést hozhat a gyógyászatban az új fém-lencse technológia",
-      "summary": "A nanotechnológiás 'metalens' megoldások alapjaiban változtathatják meg a jövő orvosi eszközeit és okostelefonjait. A kutatók szerint a miniatürizálásban is óriási a potenciál.",
+      "title": "Megfejtették az 'immortal' medúza titkát",
+      "summary": "A biológusok végre megértették, hogy a halhatatlanságra képes medúzafaj hogyan tudja sikeresen elkerülni a biológiai halált. A felfedezés új utakat nyithat az öregedéskutatásban.",
       "importance": 5
     },
     {
-      "title": "Globális felmelegedés gyengítheti az óceáni áramlatokat",
-      "summary": "A legújabb kutatások szerint a klímaváltozás komoly veszélyt jelent az óceáni szállítószalagokra, ami akár Európa jelentős lehűléséhez is vezethet. A tudósok azonnali kibocsátáscsökkentést szorgalmaznak.",
+      "title": "Forradalmi 'metalens' technológia érkezhet",
+      "summary": "Az új fejlesztésű fém-alapú lencsetextúra (metalens) alapjaiban változtathatja meg a gyógyászatot és a jövő okostelefonjainak kamerarendszereit. A technológia sokkal kisebb és hatékonyabb optikai eszközök gyártását teszi lehetővé.",
       "importance": 5
     },
     {
-      "title": "Óriási buborékokat fúj a Tejút",
-      "summary": "A csillagászok részletes térképet készítettek a galaxisunk által kibocsátott hatalmas szuperbuborékokról. Ez a felfedezés segít megérteni a csillagok életciklusát és a galaktikus szelek működését.",
+      "title": "Új AlphaFold modell a sejtek kémiai jeleihez",
+      "summary": "Az AlphaFold legújabb verziója képes feltérképezni a sejteken belüli rejtett kémiai jelzéseket és folyamatokat. Ez a modell óriási áttörést jelent a gyógyszerkutatásban és a molekuláris biológiában.",
       "importance": 4
     },
     {
-      "title": "Ősi DNS adhat választ az európai kutyafajták eredetére",
-      "summary": "DNS-vizsgálatok feltárták az európai házikutya-populációk ősi gyökereit és fejlődéstörténetét. Az eredmények rávilágítanak arra, hogyan váltak a farkasok az ember legjobb barátjává.",
+      "title": "Ősi elefántmészárlás nyomai",
+      "summary": "A csontokon talált vágásnyomok és a betört koponya egyértelmű bizonyítékai szolgálnak az ősi emberi elefántmészárlásnak. A lelet újabb részleteket árul el az őskori ember vadászati szokásairól.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "A Real Madrid legyőzte az Arsenalt a Bajnokok Ligájában",
-      "summary": "Egy rendkívül eseménydús, gólgazdag első félidő után a spanyol sztárcsapat felülkerekedett az Ágyúsokon. A sikerrel a Real biztosította helyét a legjobb nyolc között.",
+      "title": "Megszakadt a Ferencváros veretlenségi sorozata",
+      "summary": "A Ferencváros 2-1-es vereséget szenvedett a Poznan ellen, így megszakadt a csapata veretlenségi sorozata a nemzetközi kupában. A vereség ellenére a továbbjutási esélyei megmaradtak a csarnokban.",
       "importance": 5
     },
     {
-      "title": "Kikapott a Liverpool a Porto otthonában",
-      "summary": "Nehéz mérkőzést játszott idegenben a Pool, amelyet végül a portugál csapat győzött le. A vereség nehezíti a vörösök továbbjutási eseményeit.",
+      "title": "Salman Rushdie támadója újabb börtönbüntetést kapott",
+      "summary": "A Salman Rushdie írót megsebesítő támadó a meglévő 25 éve mellé további 10 év börtönbüntetést kapott. Az ítéletet a bíróság a súlyos testi sértés és a veszélyeztetés miatt szabta ki.",
       "importance": 4
     },
     {
-      "title": "Szoboszlai Dominik pihent a BL-mérkőzésen",
-      "summary": "A magyar válogatott csapatkapitánya ezúttal nem lépett pályára a kezdőben, a szakvezetés esélyt adás és pihentetés miatt küldte cserepadra a találkozón.",
+      "title": "Marad a 150 km/h-s sebességhatár egy cseh autópályán",
+      "summary": "A cseh hatóságok úgy határoztak, hogy fenntartják a tesztjelleggel bevezetett 150 km/h-s maximális sebességhatárt az egyik érintett autópálya-szakaszon. A baleseti statisztikák kedvező alakulása tette lehetővé a döntést.",
       "importance": 3
     },
     {
-      "title": "Végérvényesen felmentették Dani Alvest a nemi erőszak vádja alól",
-      "summary": "A spanyol Legfelsőbb Bíróság jogerős döntést hozott a labdarúgó ügyében, akit minden vád alól felmentettek. Az ügy hosszú hónapokon át tartotta lázban a sportvilágot.",
+      "title": "Indiai elefántok a szökésben lévő tigris nyomában",
+      "summary": "Két idomított elefántot vetettek be Indiában, hogy nyomára akadjanak egy lakott terület közelében szökésben lévő bengáli tigrisnek. A hatóságok azon dolgoznak, hogy biztonságosan befogják az állatot.",
       "importance": 3
     }
   ]

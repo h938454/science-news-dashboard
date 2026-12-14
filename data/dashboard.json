@@ -1,112 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Egy hete nincs meleg víz a Szent János Kórház szülészetén",
-      "summary": "Csőtörés miatt már egy hete nem biztosított a meleg víz szolgáltatás a Szent János Kórház szülészetén.",
+      "title": "Orbán Viktor is részt vett Gyürk András emlékére szervezett gyertyagyújtáson",
+      "summary": "Orbán Viktor mellett Rogán Antal és Gulyás Gergely is ott volt a Gyürk András emlékére rendezett megemlékezésen. A politikusok gyertyagyújtással búcsúztak el kollégájuktól.",
       "importance": 5
     },
     {
-      "title": "Magyarország simán megverte Romániát a női kézilabda Eb-n",
-      "summary": "Magyarország válogatottja magabiztos győzelmet aratott Románia csapata ellen a női kézilabda Európa-bajnokságon.",
+      "title": "A TV2 bocsánatot kért Szoboszlai Dominik feleségétől",
+      "summary": "Jogos felháborodást követően a TV2 Aktív bocsánatot kért a bántó műsor miatt. Szoboszlai felesége korábban jogi lépéseket helyezett kilátásba az ügyben.",
       "importance": 4
     },
     {
-      "title": "Vitézy Dávid átalakítaná az autópálya-matricák rendszerét",
-      "summary": "Vitézy bevezetné a 365 napos matricát, és nagyobb gépjármű-kategóriákat is bevonna a D1-es körbe.",
-      "importance": 3
+      "title": "Újra van meleg víz a Szent János Kórházban",
+      "summary": "Magyar Péter szerint a NER-hez köthető B+N volt a hibás a Szent János kórházban felmerült problémákért. Csak decemberben 72-szer volt gond a százéves csőrendszerrel.",
+      "importance": 4
     },
     {
-      "title": "Tüntetést tartottak Hankó Balázs és Varga-Bajusz Veronika szabadlábra helyezéséért",
-      "summary": "Szimpátiatüntetést szerveztek a letartóztatott állami tisztviselőkért, amelyen több ezren vették ki a részüket.",
+      "title": "Eredményes, de kudarcos lett a szélenergia-pályázat",
+      "summary": "Közzétették a várt szélerőműtender eredményét, amely a szakmai várakozások szerint ellentmondásos fogadtatásra talált. A pályázat lezárása újabb vitákat indított el az energetikai szektorban.",
       "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Hatalmas robbanás rázott meg egy szerbiai hadiipari gyárat",
-      "summary": "Súlyos robbanások pusztítottak egy szerbiai lőszergyárban, ami több halálos áldozatot és rengeteg sérültet követelt.",
+      "title": "Szerbiai gyárrobbanás: 14-re emelkedett a halálos áldozatok száma",
+      "summary": "Tizennégyre emelkedett a szombati szerbiai gyárrobbanás áldozatainak száma, miközben ezrek maradtak otthonuk nélkül. A hatóságok megerősítették az összes katonai és hadiipari létesítmény védelmét.",
       "importance": 5
     },
     {
-      "title": "Lemondott Belgium miniszterelnöke",
-      "summary": "A sikertelen költségvetési tárgyalások nyomán benyújtotta lemondását Belgium kormányfője.",
-      "importance": 5
-    },
-    {
-      "title": "Kilenc év emigráció után hazatért Carles Puigdemont",
-      "summary": "A volt katalán elnök csaknem egy évtized után visszatért Barcelonába.",
+      "title": "Erőszakossá váltak a tüntetések Tel-Avivban",
+      "summary": "Erőszakos tüntetések törték meg a békét Tel-Avivban Benjamin Netanjahu mellett. Netanjahu az összecsapások után úgy fogalmazott, hogy még csak most kezdetek bele.",
       "importance": 4
     },
     {
-      "title": "Adatszivárgás érintette a Ryanair és a Jet2 utasait",
-      "summary": "Több százezer utazó adatai kerültek veszélybe egy komoly biztonsági incidens során a két légitársaságnál.",
+      "title": "Két újabb tartályhajó lángol a Hormuzi-szorosnál",
+      "summary": "Fokozódik a feszültség a Közel-Keleten, miután két újabb tartályhajó kezdett égni a Hormuzi-szoros közelében. A nemzetközi közösség aggodalommal figyeli az eseményeket.",
       "importance": 4
+    },
+    {
+      "title": "Putyin videóhíváson jelentkezik be a G20-ra",
+      "summary": "Vlagyimir Putyin videóhíváson keresztül vesz részt a G20-as csúcstalálkozón, ahová Ukrajnát nem hívták meg. A részvétel ellen több nyugati vezető is hangosan tiltakozott.",
+      "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Az OpenAI növekedési ütemének jelentős lassulásáról számolnak be",
-      "summary": "A legfrissebb hírek szerint az OpenAI bevételeinek növekedése érezhetően lelassult az utóbbi időszakban.",
-      "importance": 5
-    },
-    {
-      "title": "Volt OpenAI-s és Anthropic-os szakemberek fordultak a törvényhozókhoz",
-      "summary": "A mesterséges intelligenciával foglalkozó cégek volt biztonsági szakértői szabályozást szorgalmaznak korábbi munkaadóik felett.",
+      "title": "Az Apple 2027-ben okosszemüveget és számos új iPhone-t dobhat piacra",
+      "summary": "Ipari pletykák szerint az Apple komoly termékdömpingre készül 2027-ben. A várt eszközök között egy új okosszemüveg is szerepel.",
       "importance": 4
     },
     {
-      "title": "SpaceX-ihletésű hőszivattyús startup gyűjtött tőkét adatközpontok hűtésére",
-      "summary": "Hatalmas, 320 millió dolláros tőkeemelést hajtott végre egy olyan startup, amely adatközpontok hűtésére szakosodott.",
+      "title": "A legnagyobb kérés a Claude felhasználóitól az AI biztonság",
+      "summary": "A mesterséges intelligenciával foglalkozó cégek egyre nagyobb nyomással szembesülnek a felhasználók részéről. A biztonsági protokollok fejlesztése élvez prioritást a legtöbb platformon.",
+      "importance": 4
+    },
+    {
+      "title": "Kutatások szerint a Tetris-szerű videójátékok akadályozhatják a kibertámadásokat",
+      "summary": "Biztonsági kutatók rájöttek, hogy bizonyos vizuális játékok segíthetnek megakadályozni az MI alapú kibertámadásokat. A felfedezés új utakat nyithat a digitális védelemben.",
       "importance": 3
     },
     {
-      "title": "Saját 'Közeli barátok' funkciót kap a Threads",
-      "summary": "Az Instagramhoz hasonló szelektív megosztási lehetőséggel bővül a Meta szövegalapú közösségi oldala.",
+      "title": "Jelentős bevétel-lassulásról számolnak be az OpenAI-nál",
+      "summary": "Hírek szerint az OpenAI növekedési üteme váratlanul lelassult az utóbbi időszakban. Ez rávilágíthat a generatív mesterséges intelligencia piacának telítődésére.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Az amerikai törvényhozók blokkolták a Fehér Ház tudományos átalakítását",
-      "summary": "A Kongresszus megállította a kormányzat által javasolt vitatott tudománypolitikai reformokat.",
-      "importance": 5
-    },
-    {
-      "title": "A biológusok megfejtették az 'immortalitással' bíró medúza titkát",
-      "summary": "Kutatók rájöttek, miként képes a halál elől folyamatosan megmenekülni és újjászületni ez a különleges medúzafaj.",
+      "title": "Blokkolták a vitatott fehérházi tudományos reformot az amerikai törvényhozók",
+      "summary": "Az amerikai kongresszus tagjai megállították a Fehér Ház által szorgalmazott vitatott tudományos átalakítást. A döntés célja a független kutatások védelme.",
       "importance": 4
     },
     {
-      "title": "Politikai szűréshez kötik a kutatási támogatások csúszását az NIH-nál",
-      "summary": "Politikai indíttatású vizsgálatok lassítják az amerikai Nemzeti Egészségügyi Intézet (NIH) pályázatainak megújítását.",
+      "title": "Hogyan élik túl a púpos bálnák a trópusi melegséget?",
+      "summary": "Kutatók megfejtették, milyen biológiai mechanizmusok segítenek a púpos bántáknak hűteni magukat a meleg vizekben. A felfedezés fontos lehet a klímaváltozás hatásainak megértésében.",
       "importance": 4
     },
     {
-      "title": "Három matematikai probléma, amivel még mindig küzd a mesterséges intelligencia",
-      "summary": "A legfejlettebb MI-rendszerek is akadályokba ütköznek bizonyos összetett matematikai sejtések megoldásában.",
+      "title": "Három matematikai probléma, amit az MI eddig még nem tudott megoldani",
+      "summary": "Bár a mesterséges intelligencia óriási fejlődésen ment keresztül, a 'ikerprímek' és más komplex matematikai rejtvények továbbra is kifognak rajta. A szakértők szerint ezek a kihívások mutatják az algoritmikus korlátokat.",
       "importance": 3
+    },
+    {
+      "title": "Megfejtették, hogyan kerüli el a halált az 'immortális' medúza",
+      "summary": "A biológusok végre feltárták a titkát annak a különleges medúzafajnak, amely képes visszafordítani az öregedési folyamatát. Ez a kutatás úttörő jelentőségű lehet az öregedéskutatás számára.",
+      "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Magyarország magabiztos győzelmet aratott Románia ellen",
-      "summary": "Sikeres mérkőzést zárt a magyar női kézilabda-válogatott a román csapat ellen az Európa-bajnokságon.",
+      "title": "Harry Kane nyerte a 2026-os BBC Sports Personality of the Year díjat",
+      "summary": "A brit közszolgálati média idén is átadta a legfontosabb sportolónak járó elismerést. A rangos díjat ezúttal Harry Kane érdemelte ki kimagasló teljesítményéért.",
       "importance": 5
     },
     {
-      "title": "Kilép a BBC-től Mike Bushell 37 év után",
-      "summary": "Hosszú évtizedek után elhagyja a brit közszolgálati csatorna sportműsor-vezetője a szerkesztőséget.",
+      "title": "30 méterről lőtt bombagólt Vitális Milán a görög bajnokságban",
+      "summary": "Fantasztikus találatot szerzett Vitális Milán a görög labdarúgó-bajnokságban. A játékos harminc méterről vette be az ellenfél kapuját.",
+      "importance": 4
+    },
+    {
+      "title": "Lacey Turner feladta a Strictly Come Dancing versenyt",
+      "summary": "A népszerű műsor közepén kénytelen volt feladni a versenyt Lacey Turner feltételezett bordatörés miatt. A rajongók sajnálattal vették tudomásul a kiválását.",
       "importance": 3
     },
     {
-      "title": "Lacey Turner kénytelen volt visszalépni a Strictly Come Dancingtől",
-      "summary": "Egy sérülés miatt fel kellett adnia a népszerű táncos show-műsorban való szereplését a színésznőnek.",
+      "title": "Helen Rollason-díjat kapott Goodburn",
+      "summary": "Megható pillanatokban volt részük a nézőknek, amikor átadták a Helen Rollason-díjat. A kitüntetést egy olyan megható történet után ítélték oda, amely a miniszterelnököt is megérintette.",
       "importance": 3
-    },
-    {
-      "title": "Letartóztatás történt a Strictly Come Dancing botrányos zajai miatt",
-      "summary": "Rendőrségi intézkedés történt a népszerű televíziós show-műsor forgatásán felmerült incidensek kapcsán.",
-      "importance": 2
     }
   ]
 }

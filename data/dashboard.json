@@ -1,112 +1,97 @@
 {
   "hungary": [
     {
-      "title": "Hazatért Baliról, és őrizetbe vették a lélegeztetőgép-biznisz egyik főszereplőjét",
-      "summary": "Hazatért Baliról, a rendőrség pedig kihallgatta és őrizetbe vette a korábbi lélegeztetőgép-biznisz egyik gyanúsítottját. Az ügyben folyamatban van a nyomozás a vitatott ügyletek miatt.",
+      "title": "Mégsem lesz Vaszily Miklós az Index tulajdonosa",
+      "summary": "A Gazdasági Versenyhivatal megtorpedózta az üzletet, így Vaszily Miklós mégsem vásárolhatja ki Ziegler Gábort az Indamediából.",
       "importance": 5
     },
     {
-      "title": "Átadták a 26 km-es észak-erdélyi autópálya-szakaszt, ami 22 évig épült",
-      "summary": "Két évtizedes csúszás és építkezés után hivatalosan átadták a 26 kilométeres észak-erdélyi autópálya-szakaszt. A beruházás jelentősen javítja a régió közlekedési kapcsolatait.",
+      "title": "Százmillió forintos bírságot kapott a komáromi akkumulátorgyár",
+      "summary": "Környezetvédelmi bírsággal sújtotta a hatóság az SK Battery komáromi gyárát.",
       "importance": 4
     },
     {
-      "title": "Megsemmisítette a minisztérium a debreceni Semcorp gyár felfüggesztéséről szóló határozatot",
-      "summary": "A szaktárca megsemmisítette a debreceni Semcorp gyár felfüggesztéséről korábban kiadott határozatot. Ezzel elhárultak az adminisztratív akadályok a beruházás folytatása elől.",
-      "importance": 4
+      "title": "A németekkel játszik az Eb-elődöntőben a magyar női kéziválogatott",
+      "summary": "Hatalmas sikert elérve a német válogatott ellen mérkőzik meg a magyar csapat az Európa-bajnokság elődöntőjében.",
+      "importance": 5
     },
     {
-      "title": "Megszüntették a Szuverenitásvédelmi Hivatal miatt indított kötelezettségszegési eljárást Magyarország ellen",
-      "summary": "Az Európai Bizottság lezárta és megszüntette a Szuverenitásvédelmi Hivatal miatt Magyarország ellen indított kötelezettségszegési eljárást. A döntés fontos fordulatot jelent az uniós vitákban.",
+      "title": "Visszatért Baliról és őrizetbe vették a lélegeztetőgép-biznisz egyik főszereplőjét",
+      "summary": "A rendőrség lecsapott a külföldről hazatérő gyanúsítottra a korábbi vitás egészségügyi beszerzések ügyében.",
       "importance": 4
     }
   ],
   "world": [
     {
-      "title": "Kétezer fős fogolycserét hajtott végre Ukrajna és Oroszország",
-      "summary": "Jelentős, összesen kétezer főt érintő fogolycserét hajtott végre egymással Ukrajna és Oroszország. A felek amerikai közvetítők részvételével egyeztek meg a nagyszabású cseréről.",
+      "title": "ENSZ-létesítményt ért izraeli találat Szíriában",
+      "summary": "Több békefenntartó életét vesztette déli-szíriai posztjuk tűz alá vételekor.",
       "importance": 5
     },
     {
-      "title": "Két békefenntartó meghalt Szíriában izraeli találat miatt",
-      "summary": "Életét vesztette két ENSZ-békefenntartó, miután izraeli tüzérségi találat ért egy ENSZ-létesítményt Dél-Szíriában. Az ENSZ főtitkára élesen elítélte a történteket.",
-      "importance": 5
+      "title": "Menesztették a Nobel-békedíj bizottság elnökét",
+      "summary": "Váratlan döntéssel leváltották a rangos elismerést odaítélő testület vezetőjét.",
+      "importance": 4
     },
     {
-      "title": "Izraeli miniszterelnök elítélte az arabok elleni rasszista támadásokat",
-      "summary": "Benjamin Netanjahu izraeli kormányfő nyilvánosan elítélte a kormányellenes tüntetések során arabok ellen elkövetett rasszista támadásokat. Az esetek miatt több letartóztatás is történt.",
+      "title": "Új BBC finanszírozási tervet jelentettek be",
+      "summary": "A brit kulturális miniszter új, minden háztartásra kiterjedő licencdíjas rendszert vázolt fel.",
       "importance": 3
     },
     {
-      "title": "Észak-koreai hackerek rekordmennyiségű, 7,4 milliárd dollár kriptovalutát loptak el",
-      "summary": "A hatóságok jelentése szerint észak-koreai hátterű hackerek minden eddiginél több, összesen 7,4 milliárd dollár értékű kriptovalutát tulajdonítottak el. A kibertámadások nemzetközi szinten is aggodalmat keltettek.",
+      "title": "Börtönbüntetés terrorista merényletek kiterveléséért",
+      "summary": "Hosszú fegyházbüntetésre ítéltek egy férfit terrortámadások előkészítése miatt.",
       "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "A Google engedélyezi az iskoláknak az AI kikapcsolását a Keresőben",
-      "summary": "Egy egymilliárd dolláros tranzakciót követően a Google új funkciót vezet be, amellyel az iskolák letilthatják a mesterséges intelligencia alapú válaszokat a Keresőben. Ezzel a lépéssel az oktatási intézmények igényeire reagálnak.",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "A Google bemutatta legújabb, kifejezetten kiberbiztonsági feladatokra szánt fejlett modelljét.",
+      "importance": 5
+    },
+    {
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "summary": "A Tesla hivatalos engedélyeztetési eljárást indított önvezető robotaxi szolgáltatásának kaliforniai bevezetésére.",
       "importance": 4
     },
     {
-      "title": "Az Allstate elismerte, hogy mesterséges intelligencia által indított kibertámadás okozta a leállást",
-      "summary": "Az Allstate biztosító hivatalosan is elismerte, hogy hatalmas technikai leállásukat fejlett, AI-alapú kibertámadások okozták. Az eset jól mutatja a gépi tanulású fenyegetések veszélyeit.",
+      "title": "Cyera raises $1B in cybersecurity funding",
+      "summary": "Az ügynökbiztonságra fókuszáló kiberbiztonsági startup, a Cyera egymilliárd dolláros tőkebevonást hajtotta végre.",
       "importance": 4
     },
     {
-      "title": "Az Adobe lehetővé teszi a felhasználóknak a generatív mesterséges intelligencia kikapcsolását",
-      "summary": "A Photoshop és a Lightroom felhasználói a jövőben teljesen ki tudják majd kapcsolni a generatív mesterséges intelligencia funkciókat. A szoftvercég ezzel nagyobb szabadságot ad a hagyományos alkotói munka kedvelőinek.",
-      "importance": 3
-    },
-    {
-      "title": "A Meta új tizenéves-biztonsági funkciókat vezet be",
-      "summary": "A Meta 15 perces szünetemlékeztetőkkel és szigorúbb biztonsági beállításokkal bővíti a fiatalok védelmét szolgáló funkcióit. Az intézkedésekre egy jelentős, 18 milliárdos egyezséget követően került sor.",
+      "title": "Fervo Energy gets $4.8B DOE loan for geothermal power plant",
+      "summary": "hatalmas, milliárdos állami hitelt kapott a Fervo Energy a Google-t kiszolgáló geotermikus erőművének bővítésére.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Történelmi lépés: Európa saját emberes űrrepülési programot indít",
-      "summary": "Az Európai Űrügynökség hivatalosan is bejelentette egy önálló emberes űrrepülési program elindítását. Ez a stratégiai lépés új korszaka lehet az európai űrkutatásnak.",
+      "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+      "summary": "Ultra magas nyomású kísérletek során nulla Celsius-fok körüli szupravezetést figyeltek meg a kutatók.",
       "importance": 5
     },
     {
-      "title": "Szupravezetési hőmérsékleti mérföldkő: nulla Celsius-fok körüli eredmények",
-      "summary": "Kutatóknak ultra-nagy nyomású kísérletek során sikerült szupravezetést elérniük nulla Celsius-fok körüli hőmérsékleten. Ez az áttörés közelebb vihet a szobahőmérsékletű szupravezetők gyakorlati alkalmazásához.",
+      "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
+      "summary": "Történelmi jelentőségű lépésként önálló emberes űrrepülési programot indít Európa.",
       "importance": 5
     },
     {
-      "title": "Idegenek szemével vizsgálnák a Földet a lakható exobolygók kereséséhez",
-      "summary": "Tudósok olyan módszert dolgoztak ki, amely egy „külső szemlélő” perspektívájából vizsgálja a Földet, hogy hatékonyabban találhassanak hasonlóan lakható exobolygókat. A kutatás új irányt szabhat az asztrobiológiának.",
+      "title": "Light from a lonely planet hints at a trio of exomoons",
+      "summary": "Egy magányos bolygóról érkező fényjel utalhat három exomhold jelenlétére.",
       "importance": 4
     },
     {
-      "title": "A 3D nyomtatás csökkentheti az emberiség anyagi lábnyomát",
-      "summary": "A legfrissebb elemzések szerint a korszerű 3D nyomtatási technológiák jelentősen csökkenthetik az ipari termelés alapanyag-felhasználását. Ezzel a technológiával hatékonyabbá és fenntarthatóbbá válhat a globális gyártás.",
-      "importance": 3
+      "title": "Old blood stem cells act young again after peptide treatment",
+      "summary": "Természetes peptidkezelés hatására a megöregedett vér őssejtek visszanyerték fiatalkori aktivitásukat.",
+      "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Újabb pótselejtezős helyet kap Európa a 2030-as foci-vb-n",
-      "summary": "A Nemzetközi Labdarúgó-szövetség (FIFA) döntése értelmében Európa egy plusz pótselejtezős hellyel gazdagodik a 2030-as labdarúgó-világbajnokságon. A változtatás növeli az európai válogatottak kijutási esélyeit.",
-      "importance": 4
-    },
-    {
-      "title": "Küzdeni fognak az olimpiai száműzetés ellen a magyar sikersportágak",
-      "summary": "Aggasztónak és megdöbbentőnek nevezték a hazai sportvezetők egyes sikersportágak olimpiai programból való kiszorulását. A magyar szövetségek minden erejükkel fognak küzdeni a sportágak megőrzéséért.",
-      "importance": 4
-    },
-    {
-      "title": "Vitray Tamás hivatalosan is örök-közmédiás lett",
-      "summary": "Életműve elismeréseként hivatalosan is örök-közmédiássá avatták a legendás televíziós újságírót, Vitray Tamást. A rangos elismerést ünnepélyes keretek között adták át.",
-      "importance": 3
-    },
-    {
-      "title": "Súlyos bírálatok értek egy rászorulókat segítő program leállítását",
-      "summary": "Kritikaözön zúdult egy brit szállodaláncra, amiért megszüntette a hajléktalanok és rászorulók elszállásolására kötött szerződéseit. Az érintett szervezetek az utcára kerülő emberek támogatását követelik.",
-      "importance": 2
+      "title": "A németekkel játszik az Eb-elődöntőben a magyar női kéziválogatott",
+      "summary": "A mieink a német csapattal küzdenek meg a döntőbe jutásért a kézilabda Európa-bajnokságon.",
+      "importance": 5
     }
   ]
 }

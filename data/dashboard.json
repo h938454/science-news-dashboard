@@ -1,102 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Zelenszkij hajlandó lemondani az elnökségről a békéért",
-      "summary": "Volodimir Zelenszkij ukrán elnök kijelentette, hogy hajlandó lemondani a posztjáról, ha azzal véget érhet az Oroszország elleni háború. A bejelentés nagy visszhangot váltott ki a nemzetközi és a hazai sajtóban is.",
+      "title": "Hazatért Baliról, és őrizetbe vették a lélegeztetőgép-biznisz egyik főszereplőjét",
+      "summary": "Hazatért Baliról, a rendőrség pedig kihallgatta és őrizetbe vette a korábbi lélegeztetőgép-biznisz egyik gyanúsítottját. Az ügyben folyamatban van a nyomozás a vitatott ügyletek miatt.",
       "importance": 5
     },
     {
-      "title": "Visszafizeti a Waberer’s az MFB-től kapott hitelt",
-      "summary": "Wáberer György bejelentette, hogy a cég visszafizeti az MFB-től a választások előtt kapott 100 millió eurós hitelt. Hozzátette, hogy akkor lesz elégedett, ha a „maffia” teljesen fel lesz számolva.",
+      "title": "Átadták a 26 km-es észak-erdélyi autópálya-szakaszt, ami 22 évig épült",
+      "summary": "Két évtizedes csúszás és építkezés után hivatalosan átadták a 26 kilométeres észak-erdélyi autópálya-szakaszt. A beruházás jelentősen javítja a régió közlekedési kapcsolatait.",
       "importance": 4
     },
     {
-      "title": "Schadl és Völner a parlamentben szólal meg",
-      "summary": "Schadl György a házi őrizetet elhagyva, míg Völner Pál hosszú hallgatását megtörve szólalt meg a parlamentben. Az ügy a hazai politikai élet egyik legfőbb fejleménye.",
+      "title": "Megsemmisítette a minisztérium a debreceni Semcorp gyár felfüggesztéséről szóló határozatot",
+      "summary": "A szaktárca megsemmisítette a debreceni Semcorp gyár felfüggesztéséről korábban kiadott határozatot. Ezzel elhárultak az adminisztratív akadályok a beruházás folytatása elől.",
       "importance": 4
     },
     {
-      "title": "Pesty László bocsánatkérést követel Hegedűs Zsolttól",
-      "summary": "Pesty László keményen reagált a mentőalapítvány Porsche vásárlására, és bocsánatkérést vár Hegedűs Zsolttól. Az ügyben a NER-hez köthető közegek visszásságai kerületek fókuszba.",
-      "importance": 3
+      "title": "Megszüntették a Szuverenitásvédelmi Hivatal miatt indított kötelezettségszegési eljárást Magyarország ellen",
+      "summary": "Az Európai Bizottság lezárta és megszüntette a Szuverenitásvédelmi Hivatal miatt Magyarország ellen indított kötelezettségszegési eljárást. A döntés fontos fordulatot jelent az uniós vitákban.",
+      "importance": 4
     }
   ],
   "world": [
     {
-      "title": "Vádat emeltek egy határőr ellen Alex Pretti agyonlövésének ügyében",
-      "summary": "Hivatalosan is vádat emeltek egy amerikai határőr ellen Alex Pretti minneapolisi meggyilkolása miatt. Az eset tovább szította a feszültséget az Egyesült Államok bevándorlási politikája körül.",
+      "title": "Kétezer fős fogolycserét hajtott végre Ukrajna és Oroszország",
+      "summary": "Jelentős, összesen kétezer főt érintő fogolycserét hajtott végre egymással Ukrajna és Oroszország. A felek amerikai közvetítők részvételével egyeztek meg a nagyszabású cseréről.",
       "importance": 5
     },
     {
-      "title": "Feszültségek a G20-csúcson: Trump és a szövetségesek vitája Oroszországról",
-      "summary": "A G20-csúcstalálkozót mély árnyékkal borították az Ukrajna körüli viták és Donald Trump megnyilvánulásai. A találkozón nyíltan napvilágra kerültek a szövetségesek közötti ellentétek.",
+      "title": "Két békefenntartó meghalt Szíriában izraeli találat miatt",
+      "summary": "Életét vesztette két ENSZ-békefenntartó, miután izraeli tüzérségi találat ért egy ENSZ-létesítményt Dél-Szíriában. Az ENSZ főtitkára élesen elítélte a történteket.",
       "importance": 5
     },
     {
-      "title": "Milorad Dodik fia lett a Boszniai Szerb Köztársaság vezetője",
-      "summary": "Igor Dodik, Milorad Dodik fia vette át a Boszniai Szerb Köztársaság miniszterelnöki tisztségét. A dinasztikus hatalomátvétel komoly aggodalmakat keltett a régió stabilitását illetően.",
-      "importance": 4
-    },
-    {
-      "title": "Ideiglenes főtitkára lehet az ENSZ-nek",
-      "summary": "Spekulációk és diplomáciai egyeztetések indultak arról, hogy az ENSZ élére ideiglenes főtitkár kerülhet a közeljövőben. A szervezet vezetésének átalakulása globális figyelmet kapott.",
+      "title": "Izraeli miniszterelnök elítélte az arabok elleni rasszista támadásokat",
+      "summary": "Benjamin Netanjahu izraeli kormányfő nyilvánosan elítélte a kormányellenes tüntetések során arabok ellen elkövetett rasszista támadásokat. Az esetek miatt több letartóztatás is történt.",
       "importance": 3
+    },
+    {
+      "title": "Észak-koreai hackerek rekordmennyiségű, 7,4 milliárd dollár kriptovalutát loptak el",
+      "summary": "A hatóságok jelentése szerint észak-koreai hátterű hackerek minden eddiginél több, összesen 7,4 milliárd dollár értékű kriptovalutát tulajdonítottak el. A kibertámadások nemzetközi szinten is aggodalmat keltettek.",
+      "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "A Tesla zöld utat kapott az EU-ban az önvezető szoftverhez",
-      "summary": "A Tesla hivatalosan is engedélyt kapott arra, hogy értékesítse asszisztált vezetési szoftverét az Európai Unió területén. Ez jelentős mérföldkő az autonóm járművek európai elterjedésében.",
-      "importance": 5
-    },
-    {
-      "title": "Az Allstate elismerte, hogy AI-alapú kibertámadás okozta a leállást",
-      "summary": "Az Allstate biztosítató cég hivatalosan beismerte, hogy hatalmas technológiai leállásukat mesterséges intelligencia által vezérelt kibertámadások okozták. Az eset figyelmeztetés a szektor számára.",
+      "title": "A Google engedélyezi az iskoláknak az AI kikapcsolását a Keresőben",
+      "summary": "Egy egymilliárd dolláros tranzakciót követően a Google új funkciót vezet be, amellyel az iskolák letilthatják a mesterséges intelligencia alapú válaszokat a Keresőben. Ezzel a lépéssel az oktatási intézmények igényeire reagálnak.",
       "importance": 4
     },
     {
-      "title": "Az Anthropic szerint elkezdődött az emberi tempót lehagyó AI korszaka",
-      "summary": "Az Anthropic kutatói szerint elérkeztünk ahhoz a ponthoz, ahol az emberek már nem képesek lépést tartani a mesterséges intelligencia fejlődésének ütemével. Ez alapjaiban változtatja meg a technológiai jövőt.",
+      "title": "Az Allstate elismerte, hogy mesterséges intelligencia által indított kibertámadás okozta a leállást",
+      "summary": "Az Allstate biztosító hivatalosan is elismerte, hogy hatalmas technikai leállásukat fejlett, AI-alapú kibertámadások okozták. Az eset jól mutatja a gépi tanulású fenyegetések veszélyeit.",
       "importance": 4
     },
     {
-      "title": "A Tesco drónos kiszállítást tervez",
-      "summary": "A Tesco bejelentette, hogy hamarosan drónok segítségével is indít élelmiszer-kiszállításokat. Az innovatív logisztikai lépés új fejezetet nyithat a kiskereskedelemben.",
+      "title": "Az Adobe lehetővé teszi a felhasználóknak a generatív mesterséges intelligencia kikapcsolását",
+      "summary": "A Photoshop és a Lightroom felhasználói a jövőben teljesen ki tudják majd kapcsolni a generatív mesterséges intelligencia funkciókat. A szoftvercég ezzel nagyobb szabadságot ad a hagyományos alkotói munka kedvelőinek.",
+      "importance": 3
+    },
+    {
+      "title": "A Meta új tizenéves-biztonsági funkciókat vezet be",
+      "summary": "A Meta 15 perces szünetemlékeztetőkkel és szigorúbb biztonsági beállításokkal bővíti a fiatalok védelmét szolgáló funkcióit. Az intézkedésekre egy jelentős, 18 milliárdos egyezséget követően került sor.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Hogyan alakította át a mesterséges intelligencia a matematikát négy év alatt?",
-      "summary": "A legfrissebb tudományos elemzések azt vizsgálják, hogyan vette át a mesterséges intelligencia az irányítást a matematika bizonyos területein alig négy év alatt. A folyamat teljesen átformálja a kutatók munkáját.",
+      "title": "Történelmi lépés: Európa saját emberes űrrepülési programot indít",
+      "summary": "Az Európai Űrügynökség hivatalosan is bejelentette egy önálló emberes űrrepülési program elindítását. Ez a stratégiai lépés új korszaka lehet az európai űrkutatásnak.",
       "importance": 5
     },
     {
-      "title": "Az AI adatközpontoknak számolniuk kell a szezonális vízhiánnyal",
-      "summary": "Kutatók rámutattak, hogy a gombamód szaporodó mesterségesintelligencia-adatközpontok vízigénye komoly fenyegetést jelent a szezonális vízhiánnyal küzdő térségekben. Ez új szabályozások kidolgozását teszi szükségessé.",
+      "title": "Szupravezetési hőmérsékleti mérföldkő: nulla Celsius-fok körüli eredmények",
+      "summary": "Kutatóknak ultra-nagy nyomású kísérletek során sikerült szupravezetést elérniük nulla Celsius-fok körüli hőmérsékleten. Ez az áttörés közelebb vihet a szobahőmérsékletű szupravezetők gyakorlati alkalmazásához.",
+      "importance": 5
+    },
+    {
+      "title": "Idegenek szemével vizsgálnák a Földet a lakható exobolygók kereséséhez",
+      "summary": "Tudósok olyan módszert dolgoztak ki, amely egy „külső szemlélő” perspektívájából vizsgálja a Földet, hogy hatékonyabban találhassanak hasonlóan lakható exobolygókat. A kutatás új irányt szabhat az asztrobiológiának.",
       "importance": 4
     },
     {
-      "title": "Mi tartja vissza a CRISPR-t a gyógyászatban?",
-      "summary": "Bár a CRISPR génszerkesztési technológia forradalmasíthatná az orvostudományt, a klinikai áttörést számos biológiai és szabályozási akadály nehezíti. A kutatók most ezeket a gátló tényezőket térképezik fel.",
-      "importance": 4
-    },
-    {
-      "title": "Tudományos vizsgálat cáfolta a heavy metal dobosok mítoszát",
-      "summary": "Egy friss kutatás cáfolta azt a régóta tartó hiedelmet, amely szerint a heavy metal zenekarok dobosai halnak meg a leggyakrabban. Az eredmények megnyugtatóak a műfaj rajongói számára.",
-      "importance": 2
+      "title": "A 3D nyomtatás csökkentheti az emberiség anyagi lábnyomát",
+      "summary": "A legfrissebb elemzések szerint a korszerű 3D nyomtatási technológiák jelentősen csökkenthetik az ipari termelés alapanyag-felhasználását. Ezzel a technológiával hatékonyabbá és fenntarthatóbbá válhat a globális gyártás.",
+      "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Elődöntős a magyar női kéziválogatott az Eb-n",
-      "summary": "Bár a magyar női kézilabda-válogatott kikapott a címvédő Norvégiától, csoportmásodikként így is bejutott az Európa-bajnokság elődöntőjébe. A csapat emelt fővel harcolta ki a továbbjutást.",
-      "importance": 5
+      "title": "Újabb pótselejtezős helyet kap Európa a 2030-as foci-vb-n",
+      "summary": "A Nemzetközi Labdarúgó-szövetség (FIFA) döntése értelmében Európa egy plusz pótselejtezős hellyel gazdagodik a 2030-as labdarúgó-világbajnokságon. A változtatás növeli az európai válogatottak kijutási esélyeit.",
+      "importance": 4
     },
     {
-      "title": "Újabb szexuális zaklatási vádak a West Ham társtulajdonosa ellen",
-      "summary": "David Sullivan, a West Ham United társtulajdonosa ellen 12 nőtől érkeztek újabb súlyos szexuális visszaélési vádak. Az ügy komoly botrányt kavart a brit labdarúgásban.",
+      "title": "Küzdeni fognak az olimpiai száműzetés ellen a magyar sikersportágak",
+      "summary": "Aggasztónak és megdöbbentőnek nevezték a hazai sportvezetők egyes sikersportágak olimpiai programból való kiszorulását. A magyar szövetségek minden erejükkel fognak küzdeni a sportágak megőrzéséért.",
       "importance": 4
+    },
+    {
+      "title": "Vitray Tamás hivatalosan is örök-közmédiás lett",
+      "summary": "Életműve elismeréseként hivatalosan is örök-közmédiássá avatták a legendás televíziós újságírót, Vitray Tamást. A rangos elismerést ünnepélyes keretek között adták át.",
+      "importance": 3
+    },
+    {
+      "title": "Súlyos bírálatok értek egy rászorulókat segítő program leállítását",
+      "summary": "Kritikaözön zúdult egy brit szállodaláncra, amiért megszüntette a hajléktalanok és rászorulók elszállásolására kötött szerződéseit. Az érintett szervezetek az utcára kerülő emberek támogatását követelik.",
+      "importance": 2
     }
   ]
 }

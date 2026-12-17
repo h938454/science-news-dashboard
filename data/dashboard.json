@@ -1,112 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Matolcsy György szerint az Orbán-kormány háborút folytatott a jegybank ellen",
-      "summary": "Matolcsy György kemény kritikát fogalmazott meg a kabinettel kapcsolatban, szerinte az Orbán-kormány nyílt harcot vívott az általa vezetett MNB ellen. Az Állami Számvevőszék friss jelentése szerint ráadásul hatalmas, 65,6 milliárdos veszteséget is hoztak az alapítványi befektetések.",
+      "title": "Az Economist Magyarországot választotta az év országának",
+      "summary": "A brit lap elismerése szerint Magyarország kiemelkedő eredményeket ért el az elmúlt időszakban, ami miatt az év országává avatták.",
       "importance": 5
     },
     {
-      "title": "Közel 1,7 milliárd eurós védelmi hitelkeretet kaphat Magyarország az EU-tól",
-      "summary": "Újabb uniós források érkezhetnek hazánkba, ezúttal mintegy 620 milliárd forintnak megfelelő összeget fordíthatunk védelemre. A SAFE-pénzek lehívásáról szóló megállapodás jelentős erősítést jelenthet a katonai fejlesztések terén.",
+      "title": "ÁSZ: 65,6 milliárdot bukott az MNB-hez köthető kecskeméti alapítvány az Optima-kötvényeken",
+      "summary": "Hatalmas összegű vagyonvesztésről számolt be az Állami Számvevőszék egy Kecskeméthez köthető alapítvány ügyében.",
+      "importance": 5
+    },
+    {
+      "title": "Leminősítési felülvizsgálat alá helyezte az MBH Bankot a Moody's hitelminősítő",
+      "summary": "A Moody's elemzői negatív irányú felülvizsgálat alá vonták az MBH Bank besorolását a friss gazdasági adatok alapján.",
       "importance": 4
     },
     {
-      "title": "Cser-Palkovics András a Fidesz gyűlésén kritizálta a pártot",
-      "summary": "Széles körű visszhangot váltott ki a székesfehérvári polgármester beszéde a Fidesz évzáró összetartásán. Cser-Palkovics szerint nagy szükség lenne a valós problémákkal való szembenézésre és őszinte bocsánatkérésre.",
+      "title": "Tiltakoznak a szakszervezetek, amiért az óvodapedagógusok kimaradnak a jubileumi jutalmakból",
+      "summary": "A pedagógus-szakszervezetek felháborodásukat fejezték ki amiatt, hogy az óvodák dolgozói nem részesülnek a jubileumi pénzosztásban.",
       "importance": 4
-    },
-    {
-      "title": "A XIII. kerület népszavazással vagy a lakókra bízva korlátozná az Airbnb-t",
-      "summary": "Döntött a helyi önkormányzat a lakhatási feszültségek enyhítéséről: a jövőben a lakóközösségen múlhat, hogy engedélyezik-e a rövid távú lakáskiadást a társasházakban. Emellett a kerület aktívan küzd a Margitsziget visszaszerzéséért is.",
-      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Megszüntetné a Lordok Házát a brit kormány",
-      "summary": "A brit kabinet radikális intézkedéssorozat részeként a Lordok Házának felszámolását tűzte ki célul. A reformok célja a parlamenti struktúra modernizálása és a döntéshozatali folyamatok hatékonyabbá tétele.",
+      "title": "Trump hiába próbálta megvétózni az Epstein-akták nyilvánosságra hozatalát",
+      "summary": "A képviselőház szinte teljes egységben megkerülte az elnöki vétót, így nyilvánosságra kerülnek a sokat vitatott iratok.",
       "importance": 5
     },
     {
-      "title": "Aleksandar Vucicot választották a Szerb Haladó Párt elnökévé",
-      "summary": "Újra a kormánypárt élére került a szerb elnök a politikai szervezet kongresszusán. A döntés tovább erősíti a jelenlegi politikai vezetőség pozícióit a szomszédos országban.",
+      "title": "Romániai infrastruktúrák elleni szabotázs akciókkal kísérletezik Oroszország",
+      "summary": "Biztonsági források szerint a szomszédos ország kritikus infrastruktúráját célzó akciókat terveznek.",
+      "importance": 5
+    },
+    {
+      "title": "Havi 500 eurós támogatást kapnak a szicíliai fiatalok, ha nem mennek el",
+      "summary": "A helyi kormányzat pénzügyi ösztönzővel próbálja megfékedni a fiatal generáció elvándorlását Szicíliából.",
       "importance": 4
     },
     {
-      "title": "Németország kettészakadóban a szélsőségek erősödése miatt",
-      "summary": "Elemzések szerint a német társadalom egyre inkább polarizálódik, a politikai paletta mindkét szélsősége jelentős táborra tesz szert. Ez komoly kihívást jelent az ország stabilitása és demokratikus intézményei számára.",
+      "title": "Ismét pártelnökké választották Aleksandar Vucicot",
+      "summary": "A Szerb Haladó Párt kongresszusán újraválasztották a szerb elnököt, aki kemény üzenetet küldött a politikai ellenfeleinek.",
       "importance": 4
-    },
-    {
-      "title": "Hollandiában 2030-tól eltörlik a nemek feltüntetését a személyi igazolványokon",
-      "summary": "A diszkrimináció csökkentése és a magánszféra védelme érdekében a holland kormány radikális változtatást jelentett be. A hivatalos igazolványokból kikerül a nemre utaló jelölés az évtized végére.",
-      "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "2 milliárd dolláros bírságot kapott a TikTok az EU-tól",
-      "summary": "Az Európai Unió példátlan mértékű, kétmilliárd dolláros pénzbírsággal sújtotta a videómegosztó platformot. A hatóságok szerint a TikTok addiktív kialakítása bizonyítottan káros hatással van a felhasználókra, különösen a fiatalokra.",
+      "title": "Mistral új modellekkel veszi célba a kínai AI-dominanciát",
+      "summary": "Az európai mesterségesintelligencia-fejlesztő két új modellel bővítette kínálatát, hogy megküzdjön a piacon lévő ázsiai riválisokkal.",
       "importance": 5
     },
     {
-      "title": "Alkalmazottaik szerint is „halott termék” az Apple Vision Pro",
-      "summary": "Belső források és kiskereskedelmi dolgozók nyilatkozatai szerint az Apple drága kiterjesztett valóság szemüvege nem váltotta be a hozzá fűzött reményeket. A készülék iránti gyenge kereslet komoly fejtörést okoz a vállalatnak.",
+      "title": "Claude hangalapú feladatkezelést és elemírást kapott",
+      "summary": "A népszerű AI-asszisztens már hangvezérléssel is képes feladatokat indítani és üzeneteket megfogalmazni a felhasználók számára.",
       "importance": 4
     },
     {
-      "title": "Volt mesterségesintelligencia-kutatók szerint az OpenAI és az Anthropic is feladta a biztonsági sztenderdeket",
-      "summary": "Ipari bennfentesek vádjai szerint a vezető AI-cégek a piaci verseny nyomása alatt háttérbe szorították a biztonsági teszteket. Ezzel veszélybe sodorhatják a gyorsan fejlődő technológia etikus felügyeletét.",
+      "title": "Anthropic 100 millió dollárt ajánl fel biológiai AI-sejtések tesztelésére",
+      "summary": "A vállalat hatalmas pénzjutalommal ösztönzi a kutatókat, hogy teszteljék a mesterséges intelligencia által generált biológiai elméleteket.",
       "importance": 4
     },
     {
-      "title": "Új funkciót kapott a Suno: zenei promptok nélkül is lehet már zenét remixelni",
-      "summary": "A mesterséges intelligencián alapuló zeneszerkesztő platform kiadta az új Spin nevű funkciót. Ezzel a felhasználók bonyolult szöveges parancsok megadása nélkül is könnyedén alakíthatják át a dalokat.",
-      "importance": 3
+      "title": "Feltörtek egy nagy hazai webáruház-szolgáltatót",
+      "summary": "Komoly kibertámadás érte az egyik jelentős magyar e-kereskedelmi szolgáltató rendszereit.",
+      "importance": 4
     }
   ],
   "science": [
     {
-      "title": "Új peptid csökkenti a súlyt és az étvágyat a GLP-1 gyógyszerek mellékhatásai nélkül",
-      "summary": "A kutatók olyan új vegyületet azonosítottak, amely ígéretes eredményeket mutat a testsúlycsökkentésben. Az új anyag ráadásul elkerüli a jelenlegi népszerű fogyasztószerek kellemetlen mellékhatásait.",
+      "title": "Bőre alatt is tud lélegezni a meztelen turkáló",
+      "summary": "A különleges rágcsálók újabb túlélési trükkét fedezték fel a kutatók, amely oxigénhiányos állapotban segít nekik.",
       "importance": 5
     },
     {
-      "title": "Mesterséges intelligencia szűrt ki százával generált adatokat tartalmazó hamis tudományos cikkeket",
-      "summary": "Egy új AI-alapú módszer segítségével számtalan olyan kutatási dokumentumot azonosítottak, amelyek adatait láthatóan véletlenszám-generátorokkal hamisítottak. Ez a felfedezés súlyos kérdéseket vet fel a tudományos publikációk hitelességéről.",
-      "importance": 4
+      "title": "Új peptid csökkenti a súlyt és az étvágyat a GLP-1 gyógyszerek mellékhatásai nélkül",
+      "summary": "Ígéretes klinikai eredmények születtek egy olyan új vegyületről, amely hatékonyan segít a fogyásban kellemetlen mellékhatások nélkül.",
+      "importance": 5
     },
     {
       "title": "Történelmi lépés: Európa saját emberes űrrepülési programot indít",
-      "summary": "Az öreg kontinens hivatalosan is elkötelezte magát egy önálló emberes űrrepülési misszió kidolgozása mellett. A program új fejezetet nyithat az európai űrkutatás történetében.",
+      "summary": "Az EU hivatalosan is elindította önálló űrprogramját az asztronauták utaztatására.",
       "importance": 4
     },
     {
-      "title": "Magányos bolygó fénye árulkodhat egy exohold-trióról",
-      "summary": "Csillagászok olyan különleges fényjeleket elemeztek, amelyek egy csillagrendszeren kívüli bolygó körüli holdhármas jelenlétére utalhatnak. A megfigyelés alapjaiban formálhatja át az égitestek keletkezéséről szóló elméleteket.",
-      "importance": 3
+      "title": "AI szűri ki a véletlenszám-generátorokkal hamisított kutatási papírokat",
+      "summary": "A mesterséges intelligencia segítségével sikerült azonosítani számos olyan tudományos publikációt, amelyek adatait meghamisították.",
+      "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Megvan a csődközeli győri kéziklub válságmenedzsere",
-      "summary": "Nehéz helyzetbe került a patinás győri kézilabdaklub, amely új szakembert bízott meg a megmentésével. A kinevezett válságmenedzsernek komoly pénzügyi hiányt kell áthidalnia.",
-      "importance": 5
-    },
-    {
-      "title": "Elrendelték Májer Bálint letartóztatását",
-      "summary": "A bíróság meghozta döntését a sportvilágot is érintő ügyben, és elrendelte Májer Bálint letartóztatását. Az intézkedés részleteiről a hatóságok hamarosan további tájékoztatást adnak.",
+      "title": "Végleg kiszáll a Hoffenheim irányításából Dietmar Hopp",
+      "summary": "A Bundesliga egyik legismertebb és legtöbbet vitatott patrónusa végleg feladja a klub irányítását.",
       "importance": 4
     },
     {
-      "title": "Újabb fordulat a hazai sportszövetségi ügyekben",
-      "summary": "A sportélet kulisszái mögött zajló vizsgálatok és átszervezések komoly figyelmet kapnak a sajtóban. A sportszervezetek átláthatósága érdekében újabb ellenőrzéseket helyeztek kilátásba.",
-      "importance": 2
+      "title": "Megszűnhet a Győri Audi ETO a válságmenedzser szerint",
+      "summary": "A klubhoz érkezett új szakember komoly figyelmeztetést adott ki a sikercsapat jövőjét illetően.",
+      "importance": 5
     },
     {
-      "title": "Nemzetközi sportsikerek és hétvégi bajnoki dömping",
-      "summary": "A hétvégén számos izgalmas mérkőzést rendeztek a hazai és nemzetközi porondon is. A szurkolók ezúttal sem maradtak drámai hajrák és meglepő eredmények nélkül.",
-      "importance": 2
+      "title": "Öngyilkossággal fenyegetőzött egy férfi a Bayern München edzőközpontjánál",
+      "summary": "Drámai pillanatok zajlottak le a német futballklub edzőpályáján, amikor egy szurkoló felmászott egy oszlopra.",
+      "importance": 4
+    },
+    {
+      "title": "Brit lovassportosokat váratlanul érte a brisbane-i olimpia döntése",
+      "summary": "A sportolók csalódottságukat fejezték ki a 2032-es ötkarikás játékok szervezőinek váratlan határozata miatt.",
+      "importance": 3
     }
   ]
 }

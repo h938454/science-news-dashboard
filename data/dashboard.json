@@ -1,97 +1,102 @@
 {
   "hungary": [
     {
-      "title": "Mégsem lesz Vaszily Miklós az Index tulajdonosa",
-      "summary": "A Gazdasági Versenyhivatal megtorpedózta az üzletet, így Vaszily Miklós mégsem vásárolhatja ki Ziegler Gábort az Indamediából.",
-      "importance": 5
-    },
-    {
       "title": "Százmillió forintos bírságot kapott a komáromi akkumulátorgyár",
-      "summary": "Környezetvédelmi bírsággal sújtotta a hatóság az SK Battery komáromi gyárát.",
-      "importance": 4
-    },
-    {
-      "title": "A németekkel játszik az Eb-elődöntőben a magyar női kéziválogatott",
-      "summary": "Hatalmas sikert elérve a német válogatott ellen mérkőzik meg a magyar csapat az Európa-bajnokság elődöntőjében.",
+      "summary": "Az SK Battery komáromi gyára 100 millió forintos környezetvédelmi bírságot kapott, miután egy veszélyes anyag mértéke 381 százalékkal meghaladta a megengedett határértéket.",
       "importance": 5
     },
     {
-      "title": "Visszatért Baliról és őrizetbe vették a lélegeztetőgép-biznisz egyik főszereplőjét",
-      "summary": "A rendőrség lecsapott a külföldről hazatérő gyanúsítottra a korábbi vitás egészségügyi beszerzések ügyében.",
+      "title": "Magyar Péter feloldotta a vétóját az uniós források ügyében",
+      "summary": "A magyar kormány és Magyar Péter lépései nyomán megnyílhatnak Ukrajna utolsó uniós csatlakozási fejezetei is Brüsszelben.",
       "importance": 4
+    },
+    {
+      "title": "Megsemmisítették a Semcorp működését felfüggesztő határozatot",
+      "summary": "A minisztérium hatályon kívül helyezte a debreceni Semcorp gyár felfüggesztéséről szóló korábbi határozatot.",
+      "importance": 4
+    },
+    {
+      "title": "Meghiúsult az Indamedia nagyszabású tulajdonosváltása",
+      "summary": "A GVH elutasító álláspontja miatt Vaszily Miklós mégsem vásárolja ki Ziegler Gábort az Indamediából.",
+      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "ENSZ-létesítményt ért izraeli találat Szíriában",
-      "summary": "Több békefenntartó életét vesztette déli-szíriai posztjuk tűz alá vételekor.",
-      "importance": 5
-    },
-    {
       "title": "Menesztették a Nobel-békedíj bizottság elnökét",
-      "summary": "Váratlan döntéssel leváltották a rangos elismerést odaítélő testület vezetőjét.",
+      "summary": "Váratlan hír érkezett Norvégiából, miután menesztették a Nobel-békedíj bizottság eddigi elnökét.",
       "importance": 4
     },
     {
-      "title": "Új BBC finanszírozási tervet jelentettek be",
-      "summary": "A brit kulturális miniszter új, minden háztartásra kiterjedő licencdíjas rendszert vázolt fel.",
+      "title": "Két békefenntartó meghalt egy szíriai ENSZ-létesítményt ért találatban",
+      "summary": "Izraeli katonai találat ért egy ENSZ-létesítményt Szíriában, melynek következtében két békefenntartó életét vesztette.",
+      "importance": 5
+    },
+    {
+      "title": "A Trump-adminisztráció engedélyezi a fegyverviselést a nemzeti parkokban",
+      "summary": "Az Egyesült Államokban egy új döntés értelmében fegyvereket lehet majd bevinni a nemzeti parkok létesítményeibe.",
       "importance": 3
     },
     {
-      "title": "Börtönbüntetés terrorista merényletek kiterveléséért",
-      "summary": "Hosszú fegyházbüntetésre ítéltek egy férfit terrortámadások előkészítése miatt.",
+      "title": "Eddig ismeretlen koronavírus bukkant fel denevéreknél",
+      "summary": "Kutatók egy csoportja új, eddig ismeretlen koronavírus-törzseket azonosított 69 vizsgált denevérfajnál.",
       "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "summary": "A Google bemutatta legújabb, kifejezetten kiberbiztonsági feladatokra szánt fejlett modelljét.",
+      "title": "Rekordösszegű, egymilliárd dolláros büntetést fizet a Google az MI-eszközök miatt",
+      "summary": "A Google rekordszintű, 1 milliárd dolláros bírságot kapott az FTC-től amiatt, hogy mesterséges intelligencia eszközöket 'tolt' gyermekekre és iskolákra.",
       "importance": 5
     },
     {
-      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-      "summary": "A Tesla hivatalos engedélyeztetési eljárást indított önvezető robotaxi szolgáltatásának kaliforniai bevezetésére.",
+      "title": "Négy amerikai állam beperelte a nagy MI-cégeket",
+      "summary": "A technológiai óriások ellen indított perben független biztonsági felügyelet felállítását követelik az állami főügyészek.",
       "importance": 4
     },
     {
-      "title": "Cyera raises $1B in cybersecurity funding",
-      "summary": "Az ügynökbiztonságra fókuszáló kiberbiztonsági startup, a Cyera egymilliárd dolláros tőkebevonást hajtotta végre.",
-      "importance": 4
-    },
-    {
-      "title": "Fervo Energy gets $4.8B DOE loan for geothermal power plant",
-      "summary": "hatalmas, milliárdos állami hitelt kapott a Fervo Energy a Google-t kiszolgáló geotermikus erőművének bővítésére.",
+      "title": "A Meta Muse nevű rendszere már képeket és videókat is készít",
+      "summary": "A Meta új generatív eszköze, a Muse megjelent az AI-szemüvegeken az Egyesült Államokban, újabb vizuális tartalommal bővítve a funkciókat.",
       "importance": 3
+    },
+    {
+      "title": "A Tesla győzködi a szabályozó hatóságokat a kaliforniai robotaxiért",
+      "summary": "A Tesla hivatalos szabályozási kérelmet nyújtott be önvezető robotaxi szolgáltatásának kaliforniai beindítása érdekében.",
+      "importance": 4
     }
   ],
   "science": [
     {
-      "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
-      "summary": "Ultra magas nyomású kísérletek során nulla Celsius-fok körüli szupravezetést figyeltek meg a kutatók.",
+      "title": "Történelmi lépés: önálló űrutazási programot indít Európa",
+      "summary": "Az Európai Unió hivatalosan is elindította saját, embereket a világűrbe juttató űrprogramját.",
       "importance": 5
     },
     {
-      "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
-      "summary": "Történelmi jelentőségű lépésként önálló emberes űrrepülési programot indít Európa.",
+      "title": "Szupravezetés 0 Celsius-fok közelében ultra-magas nyomáson",
+      "summary": "Kutatóknak sikerült szupravezetési jelenséget megfigyelniük szobahőmérséklet közelében, extrém nyomási kísérletek során.",
       "importance": 5
     },
     {
-      "title": "Light from a lonely planet hints at a trio of exomoons",
-      "summary": "Egy magányos bolygóról érkező fényjel utalhat három exomhold jelenlétére.",
+      "title": "Visszanyerték fiatalságukat az öreg vér őssejtek",
+      "summary": "Egy természetes peptid alkalmazásával sikerült elérni, hogy az idős vér őssejtek újra fiatalosan kezdjenek működni.",
       "importance": 4
     },
     {
-      "title": "Old blood stem cells act young again after peptide treatment",
-      "summary": "Természetes peptidkezelés hatására a megöregedett vér őssejtek visszanyerték fiatalkori aktivitásukat.",
+      "title": "Egy magányos bolygó fénye árulkodik három exomholdról",
+      "summary": "A csillagokhoz nem kötődő, magányos bolygó megfigyelése révén nyomára bukkantak három lehetséges kísérő holdnak.",
       "importance": 4
     }
   ],
   "sports": [
     {
       "title": "A németekkel játszik az Eb-elődöntőben a magyar női kéziválogatott",
-      "summary": "A mieink a német csapattal küzdenek meg a döntőbe jutásért a kézilabda Európa-bajnokságon.",
+      "summary": "Fantasztikus menetelés után a német válogatott ellen lép pályára a magyar női kézilabda-válogatott az Európa-bajnokság elődöntőjében.",
       "importance": 5
+    },
+    {
+      "title": "A Liverpool győzött a Ligakupában",
+      "summary": "Gólgazdag mérkőzésen, 4-2 arányban múlta felül a Liverpool csapata a Bournemouth együttesét az angol Ligakupában.",
+      "importance": 3
     }
   ]
 }

@@ -1,81 +1,5 @@
 {
-  "Telex": [
-    {
-      "title": "Hegedűs Zsolt: A ceglédi kórház 65 ágyas belgyógyászatán gyakran egyszerre 90 beteget kezelnek",
-      "link": "https://telex.hu/belfold/2026/12/17/cegled-korhat-belgyogyaszat-tulterheltseg-kihasznaltsag-hegedus-zsolt",
-      "summary": "Mindössze öt szakorvos és két rezidens dolgozik az osztályon."
-    },
-    {
-      "title": "Feltörtek egy nagy hazai webáruház-szolgáltatót",
-      "link": "https://telex.hu/techtud/2026/12/17/feltortek-az-unas-hu-webaruhaz-szolgaltatot-hekkerek",
-      "summary": "Jelszavak és bankkártyaadatok elvileg nem kerülhettek ki az Unas.hu-tól, de más személyes adatok igen."
-    },
-    {
-      "title": "Indigo: Mindenkinek kívánom, hogy találjon egy történetet, amelyben minden olvasással új felfedezésekre lel",
-      "link": "https://telex.hu/karakter/konyvespolc/2026/12/17/indigo-halasz-emese-eletem-konyve-paulo-coelho",
-      "summary": "Az énekesnő tisztában van vele, hogy Coelho sokaknak túl szentimentális és romantikus, őt viszont megragadja a szerző mondanivalója és életereje."
-    },
-    {
-      "title": "Lemondatná a kecskeméti polgármestert az ÁSZ-jelentés miatt egy helyi egyesület",
-      "link": "https://telex.hu/gazdasag/2026/12/17/neumann-alapitvany-kecskemeti-egyetem-asz-jelentes-hiros-varos-szemereyne-pataki-klaudia",
-      "summary": "A Neumann János Egyetemért Alapítvány ellenőrzésekor sok csontváz kiesett a szekrényből, a Hírös Város Egyesület szerint Szemereyné Pataki Klaudiát terheli a felelősség."
-    },
-    {
-      "title": "Egyre erősödik egy olyan politikus, aki izgalmassá teszi a versenyt a francia elnökválasztáson",
-      "link": "https://telex.hu/kulfold/2026/12/17/david-lisnard-cannes-polgarmestere-francia-elnokvalasztas-jobbkozep-konzervativ-jelolt",
-      "summary": "A cannes-i polgármester egy volt a jobboldali jelöltek között, aztán az elmúlt hetekben meredeken ívelt felfelé a támogatottsága, hétvégi kampányrendezvényén 15 ezren vettek részt. David Lisnard távol áll Macrontól, sokkterápiával oldaná meg a francia gazdaság gondjait, iratdarálós akciója miatt pedig Mileihez is hasonlítják. Sokan már benne látják azt a jelöltet, aki legyőzheti Le Pent."
-    },
-    {
-      "title": "Egérürülék miatt zártak be egy macskás kávézót Birminghamben",
-      "link": "https://telex.hu/zacc/2026/12/17/egerurulek-miatt-zartak-be-egy-macskas-kavezot-birminghamben",
-      "summary": "Otthon van a macska, cincognak az egerek."
-    },
-    {
-      "title": "Az Economistnál az év országa: Magyarország",
-      "link": "https://telex.hu/kulfold/2026/12/17/az-economistnal-az-ev-orszaga-magyarorszag",
-      "summary": "Az ok: Orbán leváltása, Magyar reformjai."
-    },
-    {
-      "title": "A PDSZ inkább az iskoláknak adná az igazolások szabályozását a központi rendezés helyett",
-      "link": "https://telex.hu/belfold/2026/12/17/pedagogusok-demokratikus-szakszervezete-oktatas-iskola-hianyzas-igazolas",
-      "summary": "A szakszervezet nehezményezte, hogy egyeztetés nélkül változtat az oktatási tárca."
-    },
-    {
-      "title": "Fejes Péter megtiltotta egyes volt ügyészségi vezetők személyes autóhasználatát",
-      "link": "https://telex.hu/belfold/2026/12/17/fejes-peter-megtiltotta-a-volt-ugyeszsegi-vezetok-szemelyes-autohasznalatat",
-      "summary": "Ez érintheti Nagy Gábor Bálint korábbi legfőbb ügyészt is."
-    },
-    {
-      "title": "Még azt sem hozták fel a tiszások, amit a cikkeinkben feltártunk",
-      "link": "https://telex.hu/video/2026/12/17/rogan-meghallgatas-vizsgalibizottsag-elemzes-weiler-vilmos",
-      "summary": "Több mint három órán át kérdezték Rogán Antalt a végrehajtási visszaélésekkel foglalkozó vizsgálóbizottságban. Weiler Vilmossal, a Telex újságírójával értékeltük a bizottsági ülés fordulatait."
-    },
-    {
-      "title": "Olasz puskával védené az országot a drónoktól a Honvédség",
-      "link": "https://telex.hu/belfold/2026/12/17/benelli-m4-soretes-puska-dron-elleni-fegyver-honvedsegi-rendszeresites",
-      "summary": "A Benelli sörétes fegyvereit készülnek rendszeresíteni."
-    },
-    {
-      "title": "Csőszi Attila: Az MNB ötlete volt az alapítványok létrehozása, az Orbán-kormány pedig elősegítette ezt",
-      "link": "https://telex.hu/belfold/2026/12/17/csoszi-attila-matolcsy-gyorgy-vizsgalobizottsag-atv-egyenes-beszed",
-      "summary": "Az MNB-ügyet vizsgáló bizottság tiszás elnöke szerint Matolcsy egyre érdekesebb dolgokat mondott a börtönben tartott meghallgatásán."
-    },
-    {
-      "title": "Attól, hogy öt helyen olvasol valamiről, még nem biztos, hogy igaz",
-      "link": "https://telex.hu/ellenorzo/2026/12/17/fact-check-tenyellenorzes-forrasok-felhasznalasa-fuggetlen-informaciok-adatgyujtes",
-      "summary": "Attól, hogy egy állítás több helyen is megjelenik, még nem biztos, hogy igaz: a tényellenőrzéshez azt is meg kell nézni, honnan származik az információ, és valóban független források erősítik-e meg."
-    },
-    {
-      "title": "Orbán Viktor itt van a fejünkben és irányít bennünket",
-      "link": "https://telex.hu/video/2026/12/17/fidesz-frakcio-evvegi-rendezveny",
-      "summary": "A Fidesz általában, Magyar Péter konkrétan agresszív – a Fidesz-frakció évadzáró eseményén jártunk."
-    },
-    {
-      "title": "Magyar Péter: A Rogán Antal-féle bűnözőket nem Toroczkai Lászlónak kéne simogatnia és mentegetnie",
-      "link": "https://telex.hu/belfold/2026/12/17/magyar-peter-a-rogan-antal-fele-bunozoket-nem-toroczkai-laszlonak-kene-simogatnia-es-mentegetnie",
-      "summary": "A miniszterelnök reagált Rogán parlamenti meghallgatására."
-    }
-  ],
+  "Telex": [],
   "Portfolio": [],
   "444": [
     {
@@ -243,9 +167,14 @@
       "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water."
     },
     {
-      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+    },
+    {
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
       "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher."
+      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher."
     },
     {
       "title": "How MI5 stopped an Iran 'assassination' plot in London",
@@ -253,24 +182,29 @@
       "summary": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK."
     },
     {
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+    },
+    {
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science."
+    },
+    {
       "title": "Medical experts submit new report to challenge Letby appeal evidence",
       "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss",
       "summary": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions."
     },
     {
-      "title": "Flu warning ahead of Christmas parties",
-      "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned."
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator."
     },
     {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
-    },
-    {
-      "title": "Fiona Harvey denies antisemitic harassment of lawyer",
-      "link": "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Fiona Harvey has pleaded not guilty to racially and religiously motivated harrassment."
+      "title": "With one week to go will it be a white Christmas?",
+      "link": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Christmas Day forecast is not yet set in stone, but does it look like snow will be likely or not? BBC Weather Presenter Matt Taylor offers his expertise."
     },
     {
       "title": "Medics viewed tiger attack victim's body without permission, inquest told",
@@ -278,29 +212,19 @@
       "summary": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park."
     },
     {
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions."
-    },
-    {
       "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
       "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
       "summary": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics."
     },
     {
-      "title": "Watch: Plans to abolish the House of Lords prompts Palace statement",
-      "link": "https://www.bbc.co.uk/news/videos/c6rrggn0g2kwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC understands the prime minister shared his plans for the House of Lords with Buckingham Palace earlier this week."
+      "title": "Have yourself a whimsical Christmas with these cheap and cheerful decor tips",
+      "link": "https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss",
+      "summary": "Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it."
     },
     {
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK."
-    },
-    {
-      "title": "Does Andy Burnham's 10-year plan add up?",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Verify shows the government has laid out how will pay for parts of the plan - but major gaps remain."
+      "title": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
+      "link": "https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss",
+      "summary": "How much attention did you pay to what happened in the world over the past seven days?"
     },
     {
       "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
@@ -309,6 +233,21 @@
     }
   ],
   "TechCrunch": [
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+    },
+    {
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area."
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+    },
     {
       "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
       "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
@@ -368,21 +307,6 @@
       "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
       "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
       "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback."
-    },
-    {
-      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-      "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-      "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library."
-    },
-    {
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
-    },
-    {
-      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-      "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools."
     }
   ],
   "Nature": [

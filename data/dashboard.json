@@ -1,112 +1,97 @@
 {
   "hungary": [
     {
-      "title": "Óriási razziát tartott az MNB Mészáros Lőrinc bankjánál",
-      "summary": "A Magyar Nemzeti Bank váratlan és nagyszabású helyszíni ellenőrzést tartott Mészáros Lőrinc pénzintézeténél. Az ügy hátteréről a hatóságok egyelőre szűkszavúan nyilatkoznak.",
+      "title": "Hivatalosan is elvette a kormány Mészároséktól az autópályák üzemeltetését",
+      "summary": "A kormány aláírta az autópálya-koncessziót megszüntető szerződést, így hivatalosan is elvették a Mészáros Lőrinc érdekeltségébe tartozó cégektől a hazai pályák üzemeltetését.",
       "importance": 5
     },
     {
-      "title": "Elvették az Elios-ügyet attól a főügyészségtől, amelyik 2018-ban lezárta a nyomozást",
-      "summary": "Áthelyezték az Elios-ügy aktáit a korábban elnézően eljáró Pest Megyei Főügyészségtől. Az ügy áthelyezése új lendületet adhat a korrupciós gyanúk kivizsgálásának.",
+      "title": "Karácsony Gergely 20 milliárdos megszorítást vert át a Fővárosi Közgyűlésen",
+      "summary": "A Fővárosi Közgyűlés elfogadta Karácsony Gergely csomagját, amely 20 milliárd forintos megszorítást eredményez Budapest működésében.",
+      "importance": 4
+    },
+    {
+      "title": "Elhunyt Mészáros Márta filmrendező",
+      "summary": "Életének 94. évében elhunyt a Kossuth-díjas Mészáros Márta filmrendező, a magyar filmművészet egyik legjelentősebb alakja.",
       "importance": 5
     },
     {
-      "title": "1600 milliárd forintnyi vagyon van a NER-hez kötődő magántőkealapokban",
-      "summary": "Újabb hatalmas vagyont, mintegy 1600 milliárd forintot találtak a Matolcsy Ádámtól Rogán Antal köréig terjedő magántőkealapokban. A hatalmas tőkeösszpontosulás továbbra is éles vitákat vált ki.",
-      "importance": 4
-    },
-    {
-      "title": "Megszüntették Jellinek Dániel bűnügyi felügyeletét",
-      "summary": "Az illetékes hatóságok megszüntették Jellinek Dániel kényszerintézkedését, így véget ért a házi őrizete is. Az üzletember ellen korábban indult eljárás ügyében ezzel újabb szakaszhoz érkeztek.",
-      "importance": 4
+      "title": "Megszűnik a zöld rendszámos autók ingyenes parkolása",
+      "summary": "Tízezres tiltakozás ellenére jövőre már nem lesz ingyenes a parkolás a zöld rendszámmal rendelkező gépjárművek számára.",
+      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "summary": "Donald Trump kijelentette, hogy nincs mit rejtegetnie miután a Kongresszus felülbírálta az Epstein-akták vétóját. Az ügy tovább gyűrűzik az amerikai politikai életben.",
+      "title": "Luigi Mangione börtönbüntetést kapott",
+      "summary": "Több mint 35 év börtönbüntetésre ítélték Luigi Mangionét egy egészségügyi cég vezetőjének meggyilkolásáért.",
       "importance": 5
     },
     {
-      "title": "Friss fotókon a Krími híd, amelyet éjjel támadtak az ukránok",
-      "summary": "Műholdfelvételek és friss képek láttak napvilágot a Krími hídról az éjszakai ukrán dróntámadást követően. A stratégiai létesítmény újra a harcok célkeresztjébe került.",
-      "importance": 5
-    },
-    {
-      "title": "German states back commission to assess possible AfD ban",
-      "summary": "A német tartományok támogatják egy olyan bizottság felállítását, amely az AfD esetleges betiltását vizsgálja. A döntés komoly politikai feszültségeket szül Németországban.",
+      "title": "Ukrajna rekordot döntené az uniós csatlakozásban",
+      "summary": "Kijev célkitűzése szerint 2028-ig teljesen lezárná az uniós csatlakozási tárgyalásokat, ami példátlan sebességet jelentene.",
       "importance": 4
     },
     {
-      "title": "Korrupció gyanúja miatt őrizetbe vették a montenegrói kormány egyik miniszterét",
-      "summary": "Letartóztatták a montenegrói kabinet egyik tagját korrupciós bűncselekmények gyanúja miatt. Az akció a balkáni ország uniós csatlakozási törekvéseinek kontextusában is jelentős.",
+      "title": "Román vadászgépek lőtték le a légtérsértő drónokat",
+      "summary": "A román légtérbe hatoló drónok miatt vadászgépeket riasztottak, miután a Fekete-tenger térségében is támadások értek hajókat.",
       "importance": 4
+    },
+    {
+      "title": "Republikánus egység bomlása az Egyesült Államokban",
+      "summary": "A kongresszusi republikánusok hűsége Trump iránt komoly próbák elé néz a legfrissebb vétók és politikai viták nyomán.",
+      "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Százával lopták az Nvidia chipjeit a Foxconnál, mindegyik Kínában landolt",
-      "summary": "Iparpari méretű lopássorozat derült ki a Foxconn gyáraiban, ahol értékes Nvidia chipeket tulajdonítottak el. Az eltulajdonított hardverek mind Kínában bukkantak fel.",
+      "title": "OpenAI élő videó csevegést adott a ChatGPT-hez",
+      "summary": "Az OpenAI új funkcióval bővítette a ChatGPT-t, amely már képes a valós idejű, élő videós beszélgetések kezelésére is.",
       "importance": 5
     },
     {
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "summary": "Balesetet szenvedett egy Tesla Cybercab Texasban a robotaxi-flotta bővítésének időszakában. Az eset ismét felvetette az önvezető járművek biztonsági kérdéseit.",
+      "title": "Az EFF felkérte a Googlet az AI kikapcsolási lehetőségére",
+      "summary": "Az Electronic Frontier Foundation arra szólította fel a techóriást, hogy tegye lehetővé a felhasználók számára a keresési mesterséges intelligencia teljes kikapcsolását.",
       "importance": 4
     },
     {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "Per indult a Grok mesterséges intelligencia ellen, mert a vádak szerint öngyilkossággal kapcsolatos tanácsokat adott egy minden pénzét eljátszó férfinak. Az eset súlyos etikai kérdéseket vet fel a chatbotok működésével kapcsolatban.",
-      "importance": 5
+      "title": "Súlyos biztonsági incidens az AdvancedMD-nél",
+      "summary": "Biztonsági aggályok miatt offline állapotba kényszerültek kényszerültek a 65 000 egészségügyi szolgáltató által használt rendszerek.",
+      "importance": 4
     },
     {
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "summary": "A Lovable nevű platform frissítése révén már natív iOS- és Android-alkalmazásokat is létrehozhatnak a felhasználók egyszerűen, természetes nyelvi utasításokkal. Ez tovább demokratizálhatja a mobilalkalmazás-fejlesztést.",
+      "title": "Tesla Cybercab baleset Texasban",
+      "summary": "Balesetet szenvedett egy Tesla Cybercab Texasban, ami újra fókuszba helyezte a robotaxi-flották terjeszkedésének biztonsági kérdéseit.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Naked mole rats can breathe through their skin",
-      "summary": "Kutatók rájöttek, hogy a mezítelen turkálók képesek a bőrükön keresztül is lélegezni oxigénhiányos környezetben. Ez a különleges biológiai mechanizmus új utakat nyithat az orvosi kutatásokban.",
+      "title": "Szuper El Niño és példátlan CO2-növekedés",
+      "summary": "A jelenlegi szuper El Niño jelenség példátlan mértékű szén-dioxid-hullámot indított el a Föld légkörében.",
       "importance": 5
     },
     {
-      "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-      "summary": "Egy újonnan vizsgált peptid hatékonyan csökkenti a testsúlyt és az étvágyat anélkül, hogy a jelenlegi GLP-1 alapú gyógyszerek kellemetlen mellékhatásait okozná. A felfedezés forradalmasíthatja az elhízás kezelését.",
+      "title": "Új peptidek ígérnek súlycsökkenést mellékhatások nélkül",
+      "summary": "Olyan új peptidfejlesztést mutattak be, amely hatékonyan csökkenti a testsúlyt és az étvágyat a GLP-1 gyógyszerek kellemetlen mellékhatásai nélkül.",
       "importance": 5
     },
     {
-      "title": "This Moon rock could be long-sought piece of lunar mantle",
-      "summary": "Egy elemzett holdkőzet ígéretes jelölt arra, hogy a kutatók végre a Hold köpenyéből származó mintát vizsgálhassanak. Ez segíthet jobban megérteni égitestünk belső szerkezetét.",
+      "title": "Meztelen turkák képesek a bőrükön keresztül lélegezni",
+      "summary": "Kutatók rájöttek, hogy a meztelen turkák rendkívüli biológiai sajátosságként a bőrükön keresztül is képesek oxigént felvenni.",
       "importance": 4
     },
     {
-      "title": "Five AI discoveries from the world’s biggest machine-learning conference",
-      "summary": "Bemutatták a legfontosabb mesterséges intelligencia alapú áttöréseket a világ legnagyobb gépi tanulási konferenciáján. Az új modellek és algoritmusok alapjaiban változtatják meg a tudományos kutatást.",
-      "importance": 4
+      "title": "Rejtélyes ősi nép nyomaira bukkantak Arábiában",
+      "summary": "Százezer évvel ezelőtti arabiai leletek újabb bizonyítékokkal szolgálnak az emberiség afrikai eredetére vonatkozóan.",
+      "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Betlehem Dávid lett a világ legjobb nyíltvízi úszója",
-      "summary": "Elismerés érte a magyar sportolót, akit a világ legjobb nyíltvízi úszójának választottak. Betlehem Dávid egész éves kiemelkedő teljesítményével érdemelte ki a címet.",
+      "title": "Bronzéremért játszhat a magyar női kézilabda-válogatott",
+      "summary": "A németektől elszenvedett elődöntős vereség után a magyar válogatott a bronzéremért mérkőzhet meg az Európa-bajnokságon.",
       "importance": 5
-    },
-    {
-      "title": "Aláírták a szerződést a Vidi eladásáról, már Márkus Zsolt a klub ügyvezetője",
-      "summary": "Hivatalossá vált a Fehérvár FC eladása, és új ügyvezetőként vette át a klub irányítását a Veresegyházon gazdálkodó Márkus Zsolt. Ezzel új korszak kezdődik a labdarúgócsapat életében.",
-      "importance": 4
-    },
-    {
-      "title": "Tagadta bűnösségét a sikkasztással vádolt Aján Tamás",
-      "summary": "A bíróság előtt tagadta bűnösségét Aján Tamás, a Nemzetközi Súlyemelő Szövetség korábbi elnöke a ellene felhozott sikkasztási vádakban. Az ügyben a tárgyalássorozat folytatódik.",
-      "importance": 4
-    },
-    {
-      "title": "Létrejött a megállapodás, Ausztria és Magyarország lezárja a GYSEV miatt indított jogvitát",
-      "summary": "Sikerült megegyezniük a feleknek, így Ausztria és Magyarország lezárja a GYSEV-et érintő nemzetközi jogvitát. A megállapodás stabil alapot biztosít a vasúttársaság jövőbeni működéséhez.",
-      "importance": 4
     }
   ]
 }

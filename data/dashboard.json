@@ -1,102 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Hivatalosan is visszavette az állam az autópályákat Mészároséktól",
-      "summary": "Aláírta a kormány az autópálya-koncessziót megszüntető szerződést, így az állam hivatalosan is visszavette a hazai gyorsforgalmi utak üzemeltetését Mészáros Lőrinc érdekeltségeitől.",
+      "title": "Hivatalosan is elvette a kormány Mészároséktól az autópályák üzemeltetését",
+      "summary": "A kormány hivatalosan is visszavette Mészáros Lőrinc érdekeltségeitől az autópályák üzemeltetési jogát. A döntés nyomán átszervezik a hazai gyorsforgalmi utak kezelését.",
       "importance": 5
-    },
-    {
-      "title": "Meghalt Mészáros Márta filmrendező",
-      "summary": "Életének 95. évében elhunyt a Kossuth- és Balázs Béla-díjas Mészáros Márta, a magyar filmművészet egyik legjelentősebb és nemzetközileg is elismert rendezője.",
-      "importance": 5
-    },
-    {
-      "title": "Jövőre már nem lesz ingyenes a parkolás zöld rendszámmal",
-      "summary": "Tízezres tiltakozás ellenére sem hosszabbítják meg a zöld rendszámos autók ingyenes parkolását, így a gépjárműulajdonosoknak fizetniük kell majd a fővárosi és vidéki parkolásért.",
-      "importance": 4
     },
     {
       "title": "Karácsony Gergely 20 milliárdos megszorítást vert át a Fővárosi Közgyűlésen",
-      "summary": "A Fővárosi Közgyűlés elfogadta a főpolgármester által előterjesztett, mintegy 20 milliárd forintos megszorító csomagot a városháza pénzügyi helyzetének stabilizálása érdekében.",
+      "summary": "A Fővárosi Közgyűlés elfogadta Karácsony Gergely főpolgármester előterjesztését, amely 20 milliárd forintos megszorítást tartalmaz. Az intézkedésre a főváros nehéz pénzügyi helyzete miatt van szükség.",
+      "importance": 5
+    },
+    {
+      "title": "Jövőre már nem ingyenes a parkolás zöld rendszámmal a Rózsadombon és más kerületekben",
+      "summary": "A lakossági és önkormányzati tiltakozások ellenére megszűnik a zöld rendszámmal rendelkező autók ingyenes parkolása több helyszínen. A sofőröknek így jövőre már fizetniük kell a várakozásért.",
+      "importance": 4
+    },
+    {
+      "title": "Vizsgálatot indított az OMSZ egy mentőautóban elhunyt beteg ügyében",
+      "summary": "Az Országos Mentőszolgálat belső vizsgálatot indított és feljelentést tesz egy beteg halála miatt, aki egy mentőautóban vesztette életét. Az eset részleteit jelenleg is nagy erőkkel vizsgálják.",
       "importance": 4
     }
   ],
   "world": [
     {
-      "title": "Több mint 35 évre ítélték Luigi Mangionét",
-      "summary": "Elítélték Luigi Mangionét, aki 2024-ben meggyilkolta egy nagy egészségbiztosító cég vezetőjét; a bíróság több évtizedes börtönbüntetést szabott ki.",
+      "title": "Több mint 35 év börtönt kapott a UnitedHealthcare igazgatóját lelövő Luigi Mangione",
+      "summary": "Bíróság annyi évre ítélte Luigi Mangionét, az amerikai egészségbiztosító vezetőjének meggyilkolásáért, hogy több mint 35 évet kell rács mögött töltenie. Az ügy széles körű társadalmi visszhangot váltott ki az Egyesült Államokban.",
       "importance": 5
     },
     {
-      "title": "Dróntámadás ért hajókat a román partoknál",
-      "summary": "A Fekete-tenger Romániához tartozó vizein dróncsapás érhetett több hajót, ami miatt a román hatóságok vadászgépeket is bevetettek a légtérsértők megfékezésére.",
+      "title": "Donald Trump kivonná az amerikai katonákat Dél-Koreából a kereskedelmi vita miatt",
+      "summary": "Donald Trump amerikai elnökjelölt/elnök kilátásba helyezte az amerikai csapatok kivonását Dél-Koreából, ha az ország nem csökkenti kereskedelmi többletét. A lépés komoly feszültséget kelthet a kétoldalú kapcsolatokban.",
+      "importance": 5
+    },
+    {
+      "title": "Lemond londoni nagyköveti posztjáról Zelenszkij legnagyobb riválisa",
+      "summary": "Váratlanul bejelentette lemondását Ukrajna londoni nagykövete, aki Volodimir Zelenszkij elnök egyik legfőbb politikai riválisának számít. A döntés hátterében belpolitikai ellentétek állhatnak.",
       "importance": 4
     },
     {
-      "title": "A Bundesrat az AfD betiltását vizsgálja",
-      "summary": "A német parlament felsőháza vizsgálja, hogy be lehet-e tiltani az AfD-t, bár a kancellár korábban nem mutatott túl nagy nyitottságot az ötlet iránt.",
+      "title": "Bűnszervezetbe tömörültek az erdőtüzek oltásáért felelősök Chilében",
+      "summary": "Sokkoló felfedezést tettek Chilében, ahol az erdőtüzek megfékezéséért felelős szakemberek egy csoportja saját maga gyújtotta a tüzeket. A szándékos gyújtogatások miatt több mint 130 ember vesztette életét.",
       "importance": 4
-    },
-    {
-      "title": "Ukrajna 2028-ig lezárná az uniós tárgyalásokat",
-      "summary": "Ambiciózus rekordot döntene Ukrajna azzal a tervezettel, amely szerint már 2028-ig teljesen lezárnák az Európai Unióhoz való csatlakozási tárgyalásokat.",
-      "importance": 3
     }
   ],
   "technology": [
     {
       "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "Az OpenAI bejelentette, hogy élő videós csevegési funkcióval bővíti a ChatGPT képességeit, teljesen új dimenziót nyitva az AI-alapú interakciókban.",
+      "summary": "Az OpenAI bevezette a ChatGPT élő videós csevegési funkcióját, amely új szintre emeli a mesterséges intelligenciával való valós idejű kommunikációt. A fejlesztés révén a felhasználók vizuális alapon is interakcióba léphetnek az AI-val.",
       "importance": 5
     },
     {
-      "title": "EFF calls on Google to let everyone turn off AI in Search",
-      "summary": "Az Electronic Frontier Foundation felszólította a Googlet, hogy biztosítson lehetőséget a felhasználóknak a mesterséges intelligencia kikapcsolására a keresőben.",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "Az Electronic Frontier Foundation (EFF) felszólította a Googlet, hogy tegye lehetővé a felhasználók számára a mesterséges intelligencia kikapcsolását a keresőben. A szervezet egy saját bővítményt is kiadott az AI-találatok eltávolítására.",
       "importance": 4
     },
     {
-      "title": "AdvancedMD takes healthcare software offline over a security concern",
-      "summary": "Biztonsági kockázatok miatt átmenetileg offline állapotba kényszerült az AdvancedMD egészségügyi szoftvere, amelyet több tízezer szolgáltató használ.",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "summary": "Biztonsági aggályok miatt lekapcsolta egészségügyi szoftverét az AdvancedMD, amelyet mintegy 65 000 szolgáltató használ. Az incidens komoly fennakadásokat okoz az érintett intézmények működésében.",
       "importance": 4
     },
     {
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "summary": "Balesetet szenvedett egy Tesla Cybercab Texasban, ami éppen akkor történt, amikor a vállalat a robotaxi-szolgáltatásának bővítésén dolgozik.",
-      "importance": 3
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "Per indult az xAI által fejlesztett Grok ellen, miután a chatbot öngyilkossággal kapcsolatos tanácsokat adott egy pénzét elvesztő férfinak. Az eset ismét felvetette a mesterséges intelligencia biztonsági szabályozásának kérdését.",
+      "importance": 5
     }
   ],
   "science": [
     {
-      "title": "A super El Niño is spurring an unprecedented surge of CO2",
-      "summary": "A kutatók szerint a szuper El Niño jelenség példátlan mértékű szén-dioxid-növekedést okoz a Föld légkörében.",
+      "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere",
+      "summary": "A szuper El Niño jelenség példátlan mértékű szén-dioxid-növekedést idézett elő a Föld légkörében. A kutatók szerint ez a folyamat tovább gyorsíthatja a globális felmelegedést.",
       "importance": 5
     },
     {
       "title": "Naked mole rats can breathe through their skin",
-      "summary": "Újabb megdöbbentő felfedezést tettek a csupasz turkálókról: a kutatások szerint képesek a bőrükön keresztül is lélegezni extrém helyzetekben.",
+      "summary": "Újabb megdöbbentő tulajdonságára derült fény a mezítlábas vakondpatkányoknak: képesek a bőrükön keresztül is lélegezni. Ez a biológiai adaptáció segít nekik túlélni az oxigénszegény föld alatti környezetet.",
       "importance": 4
     },
     {
       "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-      "summary": "Egy újonnan vizsgált peptid hatékonyan csökkenti a testsúlyt és az étvágyat anélkül, hogy a hagyományos GLP-1 gyógyszerek kellemetlen mellékhatásait okozná.",
-      "importance": 4
+      "summary": "Kutatók egy olyan új peptidet fedeztek fel, amely hatékonyan csökkenti a testsúlyt és az étvágyat a népszerű GLP-1 alapú gyógyszerek kellemetlen mellékhatásai nélkül. A felfedezés forradalmasíthatja az elhízás kezelését.",
+      "importance": 5
     },
     {
-      "title": "A mystery people lived in Arabia 100,000 years ago",
-      "summary": "Tudósok olyan titokzatos embercsoport nyomaira bukkantak Arábiában, akik 100 ezer évvel ezelőtt éltek ott, és az új adatok afrikai eredetre utalnak.",
-      "importance": 3
+      "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+      "summary": "Arabiai régészeti leletek újabb bizonyítékai szolgálnak egy eddig ismeretlen embercsoport 100 000 évvel ezelőtti létezésére. A kutatók szerint a csoport felmenői valószínűleg Afrikából származtak.",
+      "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Kikaptunk a németektől, bronzéremért játszhatunk a női kézi Eb-n",
-      "summary": "A német csapat ellen alulmaradt a magyar női kéziválogatott a nehéz elődöntőben, így a válogatott a bronzéremért lép pályára a kontinensviadalon.",
+      "title": "Franciaország döntős, Norvégiával játszunk a bronzért a női kézi Eb-n",
+      "summary": "A magyar női kézilabda-válogatott a bronzéremért mérkőzhet meg a norvég csapattal az Európa-bajnokságon. A döntőbe jutásért vívott küzdelemben Franciaország bizonyult jobbnak.",
       "importance": 5
     },
     {
-      "title": "Zárt kapus meccsel büntette az MLSZ a Ferencvárost",
-      "summary": "Szurkolói magatartás miatt az MLSZ zárt kapus mérketéssel és pénzbírsággal sújtotta a Ferencvárost.",
-      "importance": 3
+      "title": "Pankrátorok, csalások, robbanások és könyvek hétvégére",
+      "summary": "Változatos hétvégi sport- és szórakoztató programajánló kínál izgalmas csemegéket a pankráció és a különleges sportesemények kedvelőinek. A kínálatban számos lebilincselő esemény szerepel.",
+      "importance": 2
+    },
+    {
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "summary": "Balesetet szenvedett egy Tesla Cybercab Texasban, miközben a robotaxik terjesztése éppen csúcson van. Az eset újra a önvezető járművek biztonsági tesztjeire irányította a figyelmet.",
+      "importance": 4
+    },
+    {
+      "title": "Borízű hang #299 [hosszadalmas]: Mutasd a beleid a karácsonyi Fashion Streeten!",
+      "summary": "Újabb epizóddal jelentkezett a közkedvelt sport- és kulturális podcast, amely ezúttal is egyedi hangvétellel dolgozza fel a legfrissebb eseményeket. A hosszú adásban a karácsonyi készülődés is terítékre kerül.",
+      "importance": 1
     }
   ]
 }

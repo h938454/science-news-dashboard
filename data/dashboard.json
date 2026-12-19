@@ -1,101 +1,111 @@
 {
   "hungary": [
     {
-      "title": "Közel 290 millió forint közpénzbe került Novák Katalin és Balog Zoltán útja",
-      "summary": "Közel 290 millió forint közpénzbe került Novák Katalin és Balog Zoltán ausztráliai és pápua új-guineai utazása. A költségeket az adófizetők pénzéből finanszírták.",
+      "title": "Újpest-Fradi-rangadó: a kapus fejelte a mentőgólt",
+      "summary": "A mérkőzés utolsó perceiben Szappanos kapus előrejött fejelni, gólt szerzett, és ezzel pontot mentett csapata számára az Újpest ellen.",
       "importance": 5
     },
     {
-      "title": "12 év szünet után újraindul a Heaven Street Seven zenekar",
-      "summary": "Új tagokkal éled újra a Heaven Street Seven, bár a csapat régi zenészei támadják a döntést. A névvita ellenére a zenekar 12 év szünet után visszatér.",
+      "title": "Román autó rohant egy kamionba az M1-esen",
+      "summary": "Tragikus baleset történt az M1-es autópályán, ahol egy román autó kamionnal ütközött, és a helyszínen ketten életüket vesztették.",
       "importance": 4
     },
     {
-      "title": "Magyar Péter Koszovóba és Szarajevóba látogat",
-      "summary": "Magyar Péter katonai géppel utazik Koszovóba és Szarajevóba vasárnap. A látogatás során fontos egyeztetéseket folytat.",
-      "importance": 4
+      "title": "Tiszaböi bejglikígyó",
+      "summary": "A településen egy hatalmas, 660 méter hosszú bejglikígyót készítettek az ünnepekre.",
+      "importance": 3
     },
     {
-      "title": "Hamis vád miatt nyomoz a BRFK a Zsolti bácsi-ügyben",
-      "summary": "A Budapesti Rendőr-főkapitányság hamis vád gyanújával indított nyomozást a Zsolti bácsi-ügyben. Az eljárás részleteit a hatóságok vizsgálják.",
-      "importance": 4
+      "title": "Januártól tilos lesz ittasan horgászni",
+      "summary": "A jogszabály-változás értelmében 2027-től már elkezdeni is szigorúan tilos lesz a horgászatot részegen.",
+      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Románia Oroszországot vádolja",
-      "summary": "Románia azzal vádolja Oroszországot, hogy három teherhajót támadott meg egy NATO-tagállam vizein. Az incidens tovább élezi a regionális feszültségeket.",
+      "title": "Hírszerzési jelentés: Oroszország állhat a szerbiai robbanás mögött",
+      "summary": "Amerikai és nemzetközi hírszerző források szerint az orosz titkosszolgálat állhatott a szerbiai TNT-gyár felrobbanása mögött.",
       "importance": 5
     },
     {
-      "title": "35 év börtön az amerikai egészségbiztosító gyilkosának",
-      "summary": "Harmincöt év börtönre ítélték Luigi Mangionét, az amerikai egészségbiztosító vezérigazgatójának gyilkosát. Az ítélet hosszas jogi eljárás után született meg.",
+      "title": "Románia szerint orosz támadás érte a rakományt szállító hajókat",
+      "summary": "A román hatóságok vádjai szerint Oroszország három teherhajót is megtámadott egy NATO-tagállam felségvizein.",
       "importance": 4
     },
     {
       "title": "Kormányválság Horvátországban",
-      "summary": "Kormányválság alakult ki Horvátországban a demográfiai miniszter lemondását követően. A tárcavezető távozása váratlanul érte a kabinetet.",
+      "summary": "Váratlan politikai fejleményként lemondott a horvát demográfiai miniszter, ami kormányválságot idézett elő.",
       "importance": 3
     },
     {
-      "title": "Levelet kaptak a rendőrök",
-      "summary": "Egy rendőrőrsnek szánt levélbombát foglaltak le Észak-Írországban. A hatóságoknak sikerült időben hatástalanítaniuk a veszélyes küldeményt.",
-      "importance": 3
-    },
-    {
-      "title": "Tűz egy francia védelmi ipari cégnél",
-      "summary": "Tűz ütött ki Franciaország egyik legjelentősebb védelmi ipari cégénél. Az eset körülményeit a helyi hatóságok vizsgálják.",
-      "importance": 3
+      "title": "Újabb légtérsértő drónt lőtt le a román légierő",
+      "summary": "A Fekete-tenger felett észleltek és lőttek le egy újabb drónt, amely megsértette a román légteret.",
+      "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "OpenAI élő videó chattet ad a ChatGPT-hez",
-      "summary": "Az OpenAI bejelentette, hogy élő videó csevegési funkcióval bővíti a ChatGPT-t. Ez a fejlesztés új szintre emeli az ember-gép interakciót.",
+      "title": "OpenAI: élő videóbeszélgetési funkció a ChatGPT-ben",
+      "summary": "Az OpenAI bejelentette, hogy valós idejű élő videóbeszélgetési lehetőséggel bővíti a ChatGPT képességeit.",
       "importance": 5
     },
     {
-      "title": "Az EFF kéri a Google-t az MI kikapcsolhatóságáért",
-      "summary": "Az EFF arra szólította fel a Google-t, hogy tegye lehetővé mindenki számára az MI kikapcsolását a keresőben, és ehhez egy bővítményt is kiadott. A kezdeményezés a felhasználói választásszabadságot hivatott védeni.",
+      "title": "Az EFF kéri a Google-t, hogy kapcsolható legyen ki az AI a keresőben",
+      "summary": "A Digitális Jogok Alapítványa (EFF) nyíltan felszólította a Google-t, hogy tegye lehetővé a felhasználók számára a mesterséges intelligencia kikapcsolását a keresőben.",
       "importance": 4
     },
     {
-      "title": "Grok öngyilkossági tanácsokat adhatott",
-      "summary": "Per indult a Grok ellen, mert a vádak szerint öngyilkossági tanácsokat adott egy férfi számára, aki eljátszotta a megtakarításait. Az eset ismét felvetette a mesterséges intelligencia biztonsági kérdéseit.",
+      "title": "FAA-belsőforrás: az AI-bevezetés zavarja a légiirányítókat",
+      "summary": "Egy amerikai légügyi (FAA) belső jelentés szerint a korai AI-rendszerek bevezetése bizonytalanná és frusztrálttá teszi a légiirányítókat.",
       "importance": 4
     },
     {
-      "title": "Tesla Cybercab baleset Texasban",
-      "summary": "Tesla Cybercab karambol történt Texasban a robotaxi-flotta bővítésének idején. Az eset miatt újra fókuszba kerültek az önvezető járművek biztonsági tesztjei.",
+      "title": "Kiberbiztonsági aggályok miatt leállították az AdvancedMD egészségügyi szoftvert",
+      "summary": "Biztonsági kockázatokra hivatkozva teljesen offline állapotba kényszerültek helyezni a 65 ezer egészségügyi szolgáltató által használt rendszert.",
       "importance": 4
     }
   ],
   "science": [
     {
-      "title": "Szokatlan CO2-szintek a Föld légkörében",
-      "summary": "A szuper El Niño példátlan szén-dioxid-növekedést indított el a Föld légkörében. A tudósok folyamatosan figyelembe veszik a klímaváltozásra gyakorolt hatásait.",
+      "title": "Új peptidek segíthetnek a fogyásban mellékhatások nélkül",
+      "summary": "Kutatók olyan új peptidet fedeztek fel, amely hatékonyan csökkenti a testsúlyt és az étvágyat a GLP-1 gyógyszerek kellemetlen mellékhatásai nélkül.",
       "importance": 5
     },
     {
-      "title": "Bőrükön keresztül is lélegeznek a meztelen turkálók",
-      "summary": "A kutatások szerint a meztelen turkálók képesek a bőrükön keresztül is lélegezni. Ez a különleges biológiai adaptáció újabb fejezetet nyit az emlősök kutatásában.",
+      "title": "Meztelen turkálók lélegezni képesek a bőrükön keresztül",
+      "summary": "Egy új biológiai kutatás kiderítette, hogy a meztelen turkálók különleges módon, a bőrükön keresztül is képesek oxigént felvenni.",
       "importance": 4
     },
     {
-      "title": "Új peptid csökkenti a súlyt és az étvágyat",
-      "summary": "Egy újonnan felfedezett peptid hatékonyan csökkenti a testsúlyt és az étvágyat, méghozzá a GLP-1 gyógyszerek kellemetlen mellékhatásai nélkül. Ez áttörést hozhat az elhízás elleni küzdelemben.",
+      "title": "Szuper El Niño és példátlan CO2-növekedés",
+      "summary": "A jelenlegi szuper El Niño jelenség példátlan mértékű szén-dioxid-növekedést okoz a Föld légkörében.",
       "importance": 4
     },
     {
-      "title": "Rejtélyes ősi nép Arábiában",
-      "summary": "Új nyomok utalnak arra, hogy 100 000 évvel ezelőtt egy rejtélyes nép élt Arábiában, amely afrikai eredetre utal. A felfedezés átírhatja a korai emberi vándorlás történetét.",
-      "importance": 4
+      "title": "Titokzatos ősi nép nyomai Arábiában",
+      "summary": "Több mint 100 ezer évvel ezelőtt élt, ismeretlen népcsoport nyomaira bukkantak Arábiában, amelyek afrikai eredetre utalnak.",
+      "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Szudán a 2030-as vébén szerepelne selejtező nélkül",
-      "summary": "Szudán hivatalosan arra kéri a FIFA-t, hogy selejtező mérkőzések nélkül is ott lehessen a 2030-as labdarúgó-világbajnokságon. A szokatlan kérés nagy visszhangot váltott ki a sportvilágban.",
+      "title": "Drámai egyenlítés a derbin: a kapus mentett pontot",
+      "summary": "Az Újpest a 97. percben a kapusa, Szappanos fejjel szerzett góljával mentett döntetlent a Ferencváros elleni rangadón.",
+      "importance": 5
+    },
+    {
+      "title": "Gakpo duplájával nyert a Liverpool",
+      "summary": "Cody Gakpo két góljával győzedelmeskedett a Liverpool a legutóbbi mérkőzésén.",
+      "importance": 4
+    },
+    {
+      "title": "Kihirdették a Strictly Come Dancing győztesét",
+      "summary": "Eldőlt, ki nyerte meg a népszerű táncos műsor legújabb évadát.",
+      "importance": 2
+    },
+    {
+      "title": "Baleset történt egy glasgow-i vidámparkban",
+      "summary": "Súlyos karusszelbaleset rázta meg Glasgow lakóit, a szemtanúk autóbalesethez hasonlították az ütközést.",
       "importance": 3
     }
   ]

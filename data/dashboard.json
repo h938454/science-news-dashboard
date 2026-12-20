@@ -1,111 +1,111 @@
 {
   "hungary": [
     {
-      "title": "Tragikus baleset az M1-esen",
-      "summary": "Román autó rohant bele egy kamionba az M1-es autópályán, a baleset következtében ketten életüket vesztették.",
+      "title": "Drámai meccsen bronzérmes a magyar női kézilabda-válogatott",
+      "summary": "A magyar női kézilabda-válogatott drámai mérkőzésen legyőzte Norvégiát, így megszerezte az Európa-bajnoki bronzérmet. A norvégok azonban a találkozó után óvást nyújtottak be.",
       "importance": 5
     },
     {
-      "title": "Drámai döntetlen az Újpest-Fradi rangadón",
-      "summary": "A 97. percben Szappanos kapus feljött fejelni, gólt szerzett, így pontot mentett az Újpest a Ferencváros elleni mérkőzésen.",
-      "importance": 5
-    },
-    {
-      "title": "Közpénzből finanszírozott út",
-      "summary": "Közel 290 millió forintba került az adófizetőknek Novák Katalin és Balog Zoltán ausztráliai és pápua új-guineai kiruccanása.",
+      "title": "Megosztja a magyarokat Paks II. jövője",
+      "summary": "A tiszások felmondanák a Paksi Atomerőmű bővítéséről szóló orosz szerződést, míg a fideszesek továbbra is kitartanak mellette. A kérdés erősen megosztja a hazai közvéleményt.",
       "importance": 4
     },
     {
-      "title": "Környezetszennyezés a Sajóban",
-      "summary": "Szennyezést észleltek a Sajó folyóban, a hatóságok vizsgálják az eset körülményeit.",
+      "title": "Kétnapos sztrájkot hirdettek a fogorvosok",
+      "summary": "December 29-re és 30-ra kétnapos sztrájkot hirdettek a fogorvosok Magyarországon. A megmozdulás hátterében az ellátórendszer problémái állnak.",
+      "importance": 3
+    },
+    {
+      "title": "Leégett a frissen felújított művelődési ház könyvtára Rudabányán",
+      "summary": "Életének legszomorúbb pillanatainak nevezte a történteket a polgármester, miután tüzet fogott és leégett a frissen felújított rudabányai könyvtár. A tűzoltók megfékezték a lángokat, de a kár jelentős.",
       "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Amerikai vádak a szerbiai robbanás ügyében",
-      "summary": "Az amerikai hírszerzés szerint az oroszok állhatnak a szerbiai TNT-gyár felrobbantása mögött.",
+      "title": "Több tízezren tüntettek a Hezbollah mellett Bejrútban",
+      "summary": "Több tízezres tömeg gyűlt össze Bejrút központjában, hogy kifejezze támogatását a Hezbollah mellett. A megmozdulást feszült biztonsági légkör kísérte.",
       "importance": 5
     },
     {
-      "title": "Eszkalálódó tüntetések Izraelben",
-      "summary": "Tucatnyian megsérültek Izraelben, miután a kormányellenes tüntetések erőszakba torkollottak.",
-      "importance": 4
-    },
-    {
-      "title": "Kifütyülték J. D. Vance alelnököt",
-      "summary": "Baráti terepen, egy konzervatív rendezvényen fütyülték ki J. D. Vance alelnököt a részvevők.",
-      "importance": 4
-    },
-    {
-      "title": "Orosz támadás teherszállítási hajók ellen",
-      "summary": "Románia azzal vádolja Oroszországot, hogy három teherszállító hajóra mért csapást egy NATO-tagállam vizein.",
+      "title": "Erőszakos zavargásokba torkolltak a Netanjahu-párti tüntetések Izraelben",
+      "summary": "Izraelben erőszakossá váltak a miniszterelnököt támogató demonstrációk, miután a tiltakozások összecsapásokba torkollottak. Az izraeli vezetés ígéretet tett a rend helyreállítására.",
       "importance": 5
+    },
+    {
+      "title": "Újabb ukrán csapások érte a Krími hidat",
+      "summary": "Friss ukrán támadások érték Vlagyimir Putyin krími hídját, ami miatt a vasúti közlekedés is leállt. Az események tovább élezik a konfliktust.",
+      "importance": 4
+    },
+    {
+      "title": "Irán betiltotta a GTA 6 értékesítését",
+      "summary": "Az iráni hatóságok tiltólistára tették a Grand Theft Auto 6 című videojátékot a benne található erőszak és meztelenség miatt. Az ország szigorúan szabályozza a nyugati kulturális termékeket.",
+      "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Élő videócsevegés a ChatGPT-ben",
-      "summary": "Az OpenAI új funkcióként élő videócsevegési lehetőséget adott hozzá a ChatGPT-hez.",
+      "title": "Az EFF azt követeli, hogy mindenki kikapcsolhassa az MI-t a Google Keresőben",
+      "summary": "Az Electronic Frontier Foundation (EFF) új bővítést indított, és arra szólítja fel a Google-t, hogy tegye lehetővé a felhasználók számára a mesterséges intelligencia funkciók teljes kikapcsolását a keresőben.",
       "importance": 5
     },
     {
-      "title": "Kiberbiztonsági aggályok az egészségügyben",
-      "summary": "Az AdvancedMD biztonsági aggályok miatt offline állapotba kényszerült kényszeríteni 65 000 egészségügyi szolgáltató által használt szoftverét.",
+      "title": "Szövetségi független jelentés: az MI bevezetése zavarja a légifolyányítókat",
+      "summary": "Egy FAA-jelentést tevő whistleblower szerint a hirtelen bevezetett mesterséges intelligencia rendszerek összezavarják és frusztrálják a légiforgalmi irányítókat. A technológia korai alkalmazása biztonsági aggályokat vet fel.",
       "importance": 4
     },
     {
-      "title": "Mesterséges intelligencia kikapcsolása a Google-ben",
-      "summary": "Az EFF felszólította a Google-t, hogy tegye lehetővé mindenki számára az MI kikapcsolását a keresőben.",
-      "importance": 3
+      "title": "Az Anthropic a biztonságra hivatkozva korlátozná az MI-kutatásokat",
+      "summary": "Az Anthropic vezetésének álláspontja szerint a mesterséges intelligencia fejlesztését le kell lassítani a biztonság érdekében, míg a Wall Street továbbra is a gyorsítást szorgalmazza. A vita alapja, hogy óvatosságról vagy versenytársaik visszafogásáról van-e szó.",
+      "importance": 4
     },
     {
-      "title": "Zsebre vágható Windows PC",
-      "summary": "Olyan teljes értékű windowsos PC jelent meg a piacon, amelyet valóban zsebre lehet vágni.",
-      "importance": 3
+      "title": "Szigorítana az amerikai szenátus az Nvidia kínai csipeladásain",
+      "summary": "Az amerikai szenátus törvényhozói szigorúbb korlátozásokat vezetnének be az Nvidia csúcskategóriás mesterségesintelligencia-csipjeinek kínai exportjára vonatkozóan. A lépés célja az amerikai technológiai fölény védelme.",
+      "importance": 4
     }
   ],
   "science": [
     {
-      "title": "Bőrszöveten keresztül is lélegző állatok",
-      "summary": "Kutatások szerint a meztelen turkálók képesek a bőrükön keresztül is oxigént felvenni.",
+      "title": "Új peptidek csökkentik a testsúlyt és az étvágyat a GLP-1 gyógyszerek mellékhatásai nélkül",
+      "summary": "Kutatók olyan új peptideket fejlesztettek ki, amelyek hatékonyan csökkentik a testsúlyt és az étvágyat anélkül, hogy a népszerű GLP-1 gyógyszerek kellemetlen mellékhatásait okoznák. Ez áttörést jelenthet az elhízás elleni küzdelemben.",
+      "importance": 5
+    },
+    {
+      "title": "A szuper El Niño példátlan CO2-növekedést okoz a Föld légkörében",
+      "summary": "A jelenlegi szuper El Niño jelenség példátlan mértékű szén-dioxid-hullámzást indított el a Föld atmoszférájában. A tudósok szerint ez komoly kihívást jelent a globális klímamodellek számára.",
+      "importance": 5
+    },
+    {
+      "title": "Rejtélyes nép élhetett Arábiában 100 000 évvel ezelőtt",
+      "summary": "Új régészeti nyomok arra utalnak, hogy egy eddig ismeretlen emberi populáció élt az Arab-félszigeten százezer évvel ezelőtt. A leletek afrikai eredetre utaló jeleket mutatnak.",
       "importance": 4
     },
     {
-      "title": "Új peptid a testsúlycsökkentésben",
-      "summary": "Egy újonnan felfedezett peptid csökkenti a súlyt és az étvágyat, ráadásul a GLP-1 gyógyszerek mellékhatásai nélkül.",
-      "importance": 5
-    },
-    {
-      "title": "Történelmi CO2-növekedés a légkörben",
-      "summary": "A szuper El Niño jelenség példátlan mértékű szén-dioxid-növekedést idézett elő a Föld légkörében.",
-      "importance": 5
-    },
-    {
-      "title": "Titokzatos népcsoport Arábiában",
-      "summary": "Új nyomok utalnak arra, hogy 100 000 évvel ezelőtt egy eddig ismeretlen, afrikai eredetű népcsoport élt az Arábiai-félszigeten.",
+      "title": "A mezítelen turkák a bőrükön keresztül is képesek lélegezni",
+      "summary": "Egy új biológiai kutatás szerint a mezítelen turkák rendkívüli alkalmazkodóképességük részeként képesek a bőrükön keresztül is oxigént felvenni. Ez a felfedezés újszerű megvilágításba helyezi az emlősök légzését.",
       "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Hosszabbításos dráma a Fradi ellen",
-      "summary": "A kapus utolsó pillanatban fejelt góljának köszönhetően mentett pontot az Újpest a Ferencváros ellen.",
+      "title": "A norvégok megóvták a magyarok elleni bronzmérkőzést",
+      "summary": "Hivatalosan megóvta a magyar női kézilabda-válogatott elleni Európa-bajnoki bronzmérkőzést a norvég csapat. A döntés hátterében egy vitatott játékvezetői szituáció állhat.",
       "importance": 5
     },
     {
-      "title": "Tiltott lesz a részegen horgászat",
-      "summary": "Jogszabályi változások értelmében 2027-től szigorúan tilos lesz még elkezdeni is a horgászatot ittasan.",
+      "title": "Joe Root vezette győzelemre Angliát Dél-Afrikában",
+      "summary": "Joe Root kiváló teljesítményével határozott győzelemre segítette az angol krikettszerszámot Dél-Afrikában. A mérkőzésen az angolok domináltak.",
       "importance": 3
     },
     {
-      "title": "Új győztes a Strictly Come Dancingben",
-      "summary": "Kihirdették a népszerű műsor legfrissebb évadának győztesét a tévénézők nagy örömére.",
-      "importance": 2
+      "title": "Elhunyt Antti Niemi finn jégkorong-legenda",
+      "summary": "43 éves korában elhunyt Antti Niemi egykori finn jégkorongozó legenda. Halála mély gyászt hagyott a sportág hazai és nemzetközi közösségében.",
+      "importance": 3
     },
     {
-      "title": "Glasgow-i vidámpark-baleset",
-      "summary": "Súlyos vidámparki baleset történt Glasgow-ban, a szemtanúk beszámolója szerint olyan volt, mint egy autóbaleset.",
+      "title": "Dulakodás és betört buszüveg az Újpest-Fradi mérkőzésen",
+      "summary": "Rendbontások és dulakodás árnyékolta be a hazai rangadót: a lelátón és a pályán is feszültség alakult ki, ráadásul a Fradi buszának üvege is betört.",
       "importance": 4
     }
   ]

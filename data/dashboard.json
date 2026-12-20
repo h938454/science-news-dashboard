@@ -1,111 +1,111 @@
 {
   "hungary": [
     {
-      "title": "Újpest-Fradi-rangadó: a kapus fejelte a mentőgólt",
-      "summary": "A mérkőzés utolsó perceiben Szappanos kapus előrejött fejelni, gólt szerzett, és ezzel pontot mentett csapata számára az Újpest ellen.",
+      "title": "Román autó rohant egy kamionba az M1-esen, ketten meghaltak",
+      "summary": "Tragikus kimenetelű közlekedési baleset történt az M1-es autópályán, amikor egy román rendszámú autó behajtott egy kamionba.",
       "importance": 5
     },
     {
-      "title": "Román autó rohant egy kamionba az M1-esen",
-      "summary": "Tragikus baleset történt az M1-es autópályán, ahol egy román autó kamionnal ütközött, és a helyszínen ketten életüket vesztették.",
+      "title": "Szappanos kapus feljött fejelni, gólt szerzett, pontot mentett az Újpest-Fradi-rangadón",
+      "summary": "Drámai végjátékot hozott a fővárosi rangadó, ahol a 97. percben a kapus fejelt góllal mentett pontot csapatának.",
       "importance": 4
     },
     {
-      "title": "Tiszaböi bejglikígyó",
-      "summary": "A településen egy hatalmas, 660 méter hosszú bejglikígyót készítettek az ünnepekre.",
+      "title": "Januártól nem lehet ittasan horgászni",
+      "summary": "Új jogszabály értelmében 2027-től szigorúan tilos lesz a horgászat megkezdése is ittasan.",
       "importance": 3
     },
     {
-      "title": "Januártól tilos lesz ittasan horgászni",
-      "summary": "A jogszabály-változás értelmében 2027-től már elkezdeni is szigorúan tilos lesz a horgászatot részegen.",
-      "importance": 3
+      "title": "Közel 290 millió forintba került az adófizetőknek Novák Katalin és Balog Zoltán útja",
+      "summary": "Közérdekű adatokból derült ki a volt tisztségviselők ausztráliai és pápua új-guineai látogatásának hatalmas költsége.",
+      "importance": 4
     }
   ],
   "world": [
     {
-      "title": "Hírszerzési jelentés: Oroszország állhat a szerbiai robbanás mögött",
-      "summary": "Amerikai és nemzetközi hírszerző források szerint az orosz titkosszolgálat állhatott a szerbiai TNT-gyár felrobbanása mögött.",
+      "title": "Az amerikai hírszerzők az oroszokat sejtik a szerbiai gyárrobbanás mögött",
+      "summary": "A New York Times értesülései szerint orosz titkosszolgálati szálak vezethetnek a szerbiai TNT-gyár robbanásához.",
       "importance": 5
     },
     {
-      "title": "Románia szerint orosz támadás érte a rakományt szállító hajókat",
-      "summary": "A román hatóságok vádjai szerint Oroszország három teherhajót is megtámadott egy NATO-tagállam felségvizein.",
+      "title": "Újabb drónt lőtt le a román légierő a Fekete-tenger felett",
+      "summary": "A román hatóságok ismételten légtérsértő drónt semmisítettek meg a tengeri határvidéken.",
       "importance": 4
     },
     {
-      "title": "Kormányválság Horvátországban",
-      "summary": "Váratlan politikai fejleményként lemondott a horvát demográfiai miniszter, ami kormányválságot idézett elő.",
+      "title": "Kormányválság Horvátországban: lemondott a demográfiai miniszter",
+      "summary": "Váratlan politikai fejleményként távozott posztjáról a horvát demográfiai miniszter.",
       "importance": 3
     },
     {
-      "title": "Újabb légtérsértő drónt lőtt le a román légierő",
-      "summary": "A Fekete-tenger felett észleltek és lőttek le egy újabb drónt, amely megsértette a román légteret.",
+      "title": "Tíz éve egy iszlamista teherautóval hajtott a berlini karácsonyi vásárba",
+      "summary": "Németország a tragikus terrortámadás évfordulóján emlékezik meg az áldozatokról és értékeli az azóta tett biztonsági lépéseket.",
       "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "OpenAI: élő videóbeszélgetési funkció a ChatGPT-ben",
-      "summary": "Az OpenAI bejelentette, hogy valós idejű élő videóbeszélgetési lehetőséggel bővíti a ChatGPT képességeit.",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "Az OpenAI új funkcióval bővítette a ChatGPT-t, amely már élő videós csevegést is támogat.",
       "importance": 5
     },
     {
-      "title": "Az EFF kéri a Google-t, hogy kapcsolható legyen ki az AI a keresőben",
-      "summary": "A Digitális Jogok Alapítványa (EFF) nyíltan felszólította a Google-t, hogy tegye lehetővé a felhasználók számára a mesterséges intelligencia kikapcsolását a keresőben.",
+      "title": "AdvancedMD takes healthcare software offline over a ‘security concern’",
+      "summary": "Biztonsági kockázat miatt lekapcsolta 65 000 egészségügyi szolgáltató által használt szoftverét az AdvancedMD.",
       "importance": 4
     },
     {
-      "title": "FAA-belsőforrás: az AI-bevezetés zavarja a légiirányítókat",
-      "summary": "Egy amerikai légügyi (FAA) belső jelentés szerint a korai AI-rendszerek bevezetése bizonytalanná és frusztrálttá teszi a légiirányítókat.",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "Egy amerikai légügyi whistleblower szerint a mesterséges intelligencia elhamarkodott bevezetése bizonytalanságot szül a légiirányítók körében.",
       "importance": 4
     },
     {
-      "title": "Kiberbiztonsági aggályok miatt leállították az AdvancedMD egészségügyi szoftvert",
-      "summary": "Biztonsági kockázatokra hivatkozva teljesen offline állapotba kényszerültek helyezni a 65 ezer egészségügyi szolgáltató által használt rendszert.",
-      "importance": 4
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "Az Electronic Frontier Foundation böngészőbővítést adott ki, és követeli Google-től az MI kikapcsolhatóságát a keresőben.",
+      "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Új peptidek segíthetnek a fogyásban mellékhatások nélkül",
-      "summary": "Kutatók olyan új peptidet fedeztek fel, amely hatékonyan csökkenti a testsúlyt és az étvágyat a GLP-1 gyógyszerek kellemetlen mellékhatásai nélkül.",
+      "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+      "summary": "Új peptid mutatott be ígéretes eredményeket a súlycsökkentésben a népszerű gyógyszerek mellékhatásai nélkül.",
       "importance": 5
     },
     {
-      "title": "Meztelen turkálók lélegezni képesek a bőrükön keresztül",
-      "summary": "Egy új biológiai kutatás kiderítette, hogy a meztelen turkálók különleges módon, a bőrükön keresztül is képesek oxigént felvenni.",
+      "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere",
+      "summary": "A szuper El Niño jelenség példátlan mértékű szén-dioxid-növekedést okoz a Föld légkörében.",
+      "importance": 5
+    },
+    {
+      "title": "Naked mole rats can breathe through their skin",
+      "summary": "Kutatók rájöttek, hogy a mezítelen turkálók képesek a bőrükön keresztül is lélegezni extrém helyzetekben.",
       "importance": 4
     },
     {
-      "title": "Szuper El Niño és példátlan CO2-növekedés",
-      "summary": "A jelenlegi szuper El Niño jelenség példátlan mértékű szén-dioxid-növekedést okoz a Föld légkörében.",
-      "importance": 4
-    },
-    {
-      "title": "Titokzatos ősi nép nyomai Arábiában",
-      "summary": "Több mint 100 ezer évvel ezelőtt élt, ismeretlen népcsoport nyomaira bukkantak Arábiában, amelyek afrikai eredetre utalnak.",
+      "title": "Prózai megfejtésre jutott egy amerikai kutató a betlehemi csillagról",
+      "summary": "Egy csillagászati kutató racionális magyarázattal szolgált a történelmi betlehemi csillag jelenségére.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Drámai egyenlítés a derbin: a kapus mentett pontot",
-      "summary": "Az Újpest a 97. percben a kapusa, Szappanos fejjel szerzett góljával mentett döntetlent a Ferencváros elleni rangadón.",
-      "importance": 5
-    },
-    {
-      "title": "Gakpo duplájával nyert a Liverpool",
-      "summary": "Cody Gakpo két góljával győzedelmeskedett a Liverpool a legutóbbi mérkőzésén.",
+      "title": "Gakpo jött egyszer, Gakpo jött kétszer, a Liverpool nyert eggyel",
+      "summary": "Cody Gakpo duplájával győzedelmeskedett a Liverpool a legutóbbi mérkőzésén.",
       "importance": 4
     },
     {
-      "title": "Kihirdették a Strictly Come Dancing győztesét",
-      "summary": "Eldőlt, ki nyerte meg a népszerű táncos műsor legújabb évadát.",
+      "title": "Strictly Come Dancing crowns its latest winner",
+      "summary": "Idén is véget ért a népszerű táncos műsor, kihirdették a Strictly Come Dancing győztesét.",
       "importance": 2
     },
     {
-      "title": "Baleset történt egy glasgow-i vidámparkban",
-      "summary": "Súlyos karusszelbaleset rázta meg Glasgow lakóit, a szemtanúk autóbalesethez hasonlították az ütközést.",
+      "title": "Japán felgyorsítja a haderőfejlesztési programját",
+      "summary": "Stratégiai védelmi változtatásokról és a katonai büdzsé növeléséről döntött Japán.",
+      "importance": 1
+    },
+    {
+      "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+      "summary": "Súlyos vidámparki baleset történt Glasgowban, a szemtanúk autóbalesethez hasonlították a látottakat.",
       "importance": 3
     }
   ]

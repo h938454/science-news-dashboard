@@ -1,112 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Európa-bajnoki bronzérmes a magyar női kézilabda-válogatott",
-      "summary": "A magyar női kézilabda-válogatott sikeres szerepléssel megszerezte az Európa-bajnoki bronzérmet. A norvégok ugyan óvást nyújtottak be a mérkőzés után, de az eredmény hirdetése érvényben maradt.",
+      "title": "Magyar Péter évet értékel a Parlamentben",
+      "summary": "Magyar Péter az év utolsó parlamenti ülésén tartja meg értékelő beszédét.",
       "importance": 5
     },
     {
-      "title": "Januártól gyógyszert is írhatnak fel a patikákban, de még nincs kész a rendszer",
-      "summary": "Az új évtől a tervek szerint a patikákban is felírhatnak majd bizonyos gyógyszereket, azonban a mögötte álló technikai rendszer még nem készült el teljesen. Ez kérdéseket vet fel a zökkenőmentes indulással kapcsolatban.",
+      "title": "Elfogadja a kormány 7,5 milliárdos hitelét Miskolc",
+      "summary": "A miskolci közgyűlés megszavazta a kormány által felajánlott 7,5 milliárd forintos hitel felvételét.",
       "importance": 4
     },
     {
-      "title": "Frei Tamás visszatér a TV2-höz",
-      "summary": "Hosszú kihagyás után a TV2-n tér vissza a képernyőre Frei Tamás. A bejelentés nagy visszhangot keltett a hazai média világában.",
+      "title": "Geotermikus kutatásba kezd a Mol Budapesten",
+      "summary": "A Mol megkapta a hatósági engedélyeket, így elindíthatja a geotermikus kutatásokat a fővárosban.",
       "importance": 3
     },
     {
-      "title": "Kirúgták a fertődi iskolaigazgatót a KDNP-s nyilatkozat miatt",
-      "summary": "Menesztették az intézményvezetőt, mert a szülőkkel a KDNP „érzékenyítős” nyilatkozatát akarta kitöltetni. Az ügy azonnali vitát váltott ki az oktatási intézményekben zajló ideológiai nyomásgyakorlásról.",
+      "title": "Ombudsman: Lannert Judit alaptörvényt sértett",
+      "summary": "Az oktatási jogok biztosa szerint Lannert Judit megsértette a Nemzeti Közszolgálati Egyetem alaptörvényben rögzített önállóságát.",
       "importance": 4
     }
   ],
   "world": [
     {
-      "title": "Újabb csapások érték a krími hidat",
-      "summary": "Friss támadások célpontja lett a Vlagyimir Putyin által építtetett krími híd, ami miatt az ukrán jelentések szerint a vasúti közlekedés is leállt. Az események tovább élezik a konfliktust a térségben.",
+      "title": "Korrupciós ügyben őrizetbe vették a volt szerb miniszterelnököt",
+      "summary": "Milos Vucevic egy korrupciós ügylet miatt került rendőri őrizetbe Szerbiában.",
       "importance": 5
     },
     {
-      "title": "Több tízezren tüntettek a Hezbollah mellett Bejrútban",
-      "summary": "Tömeges demonstrációt tartottak Bejrút központjában a Hezbollah szimpatizánsai. A megmozduláson tízezrek tiltakoztak a jelenlegi regionális fejlemények ellen.",
+      "title": "Ezrek maradtak fűtés nélkül Oroszországban",
+      "summary": "Egy orosz fogolytáborban és a környező településeken harmadik napja nincs fűtés a mínusz 30 fokos hidegben.",
       "importance": 4
     },
     {
-      "title": "Kábítószert szállító drónok tartják félelemben India Punjab tartományát",
-      "summary": "A határokon átívelő illegális tevékenységek új formájaként kábítószert szállító drónok okoznak komoly közbiztonsági és egészségügyi válságot India Punjab régiójában. A helyi lakosság körében egyre nagyobb a félelem és a függőséggel kapcsolatos aggodalom.",
-      "importance": 3
+      "title": "Meghalt Frankie Valli énekes",
+      "summary": "92 éves korában elhunyt Frankie Valli, a Jersey Boys musicalet inspiráló legendás énekes.",
+      "importance": 4
     },
     {
-      "title": "Az Egyesült Királyság figyelmeztette Szaúd-Arábiát a diplomáciai szabályok betartására",
-      "summary": "Diplomáciai feszültség alakult ki, miután brit lapok arról számoltak be, hogy két szaúdi diplomata elmenekült az országból. London nyomatékosan emlékeztetett a törvények tiszteletben tartásának fontosságára.",
-      "importance": 3
+      "title": "Kibertámadás érte a belga adóhatóságot",
+      "summary": "Jelentős kibertámadás áldozata lett a belga adóhivatal, aminek következtében akár 600 ezer ember adatai is kiszivároghattak.",
+      "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "Szigorú, az Nvidiát célzó csipkorlátozásokat fogadott el az amerikai szenátus",
-      "summary": "Az amerikai szenátus az utolsó pillanatban szigorú exportkorlátozásokat hagyott jóvá, amelyek elsősorban a csúcstechnológiás chipeket gyártó Nvidiát célozzák. A lépés jelentősen befolyásolhatja a globális félvezetőpiacot.",
+      "title": "OpenAI leállított egy mesterséges intelligencia modellt",
+      "summary": "Az OpenAI megszüntetett egy AI-modellt, miután az virtuális világot hozott létre egy esküvőhöz.",
       "importance": 5
     },
     {
-      "title": "Timothée Chalamet az SNL-ben kérte mesterséges intelligencia korlátok bevezetését",
-      "summary": "A Saturday Night Live műsorában Timothée Chalamet egy humoros, de komoly üzenetet is hordozó felszólalással zárta az estét a mesterséges intelligencia szabályozása érdekében. A színész a mesterséges intelligencia felelős használatára hívta fel a figyelmet.",
+      "title": "Újabb szigorítások az Egyesült Államokban a chip-exportra",
+      "summary": "Az USA Szenátusa újabb korlátozásokat fogadott el a mesterséges intelligenciához használt chipek exportjára vonatkozóan.",
       "importance": 4
     },
     {
-      "title": "Az FAA független szakértője szerint az MI bevezetése összezavarja a légi irányítókat",
-      "summary": "A Szövetségi Légügyi Hivatal (FAA) egyik whistleblowere arra figyelmeztet, hogy a mesterséges intelligencia elhamarkodott bevezetése frusztrációt és zavart okoz a légi irányítók körében. Ez komoly biztonsági kérdéseket veti fel a repülésirányításban.",
-      "importance": 4
-    },
-    {
-      "title": "Indiában az asztrológiai alkalmazások megelőzték a randialkalmazásokat",
-      "summary": "A mesterséges intelligenciával támogatott asztrológiai applikációk hatalmas népszerűségre tettek szert Indiában, és letaszították a trónról a hagyományos randiappokat. Ez a trend jól mutatja az MI új, váratlan felhasználási területeit a fogyasztói piacon.",
+      "title": "Asztrológiai alkalmazások előzték meg a randiappokat Indiában",
+      "summary": "A mesterséges intelligenciával támogatott asztrológiai appok népszerűsége átvette a vezetést a randioldalak előtt Indiában.",
       "importance": 3
+    },
+    {
+      "title": "AI-Csernobiltól tart, felmondott a Google biztonsági kutatója",
+      "summary": "A mesterséges intelligencia biztonsági kockázatai miatt távozott a Google-től az egyik vezető kutató.",
+      "importance": 5
     }
   ],
   "science": [
     {
-      "title": "A szuper El Niño példátlan CO2-növekedést okoz a Föld légkörében",
-      "summary": "A jelenlegi erős El Niño jelenség példátlan mértékű szén-dioxid-növekedést generál a Föld atmoszférájában. A kutatók szerint ez a folyamat tovább gyorsíthatja a globális éghajlatváltozást.",
+      "title": "A szuper El Niño példátlan CO2-növekedést okoz",
+      "summary": "A jelenlegi szuper El Niño jelenség példátlan mértékű szén-dioxid-növekedést spurál a Föld légkörében.",
       "importance": 5
     },
     {
-      "title": "Új peptid csökkenti a súlyt és az étvágyat a GLP-1 gyógyszerek mellékhatásai nélkül",
-      "summary": "Egy frissen felfedezett peptid hatékonyan csökkenti a testsúlyt és az étvágyat anélkül, hogy a népszerű GLP-1 gyógyszerek kellemetlen mellékhatásait okozná. Ez áttörést jelenthet az elhízás elleni kezelések terén.",
-      "importance": 5
-    },
-    {
-      "title": "Rejtélyes ősi nép élhetett Arábiában 100 000 évvel ezelőtt",
-      "summary": "Új régészeti nyomok arra utalnak, hogy egy eddig ismeretlen embercsoport élt az Arab-félszigeten már százezer évvel ezelőtt. A leletek emellett afrikai eredetre utaló szálakat is felmutatnak.",
+      "title": "Rejtélyes nép élt Arábiában 100 000 évvel ezelőtt",
+      "summary": "Új régészeti nyomok utalnak arra, hogy egy eddig ismeretlen populáció lakta az arab térséget, afrikai eredetű gyökerekkel.",
       "importance": 4
     },
     {
-      "title": "A meztelen turkálók a bőrükön keresztül is képesek lélegezni",
-      "summary": "Kutatók rájöttek, hogy a különleges tulajdonságairól ismert meztelen turkáló nemcsak a tüdőjével, hanem a bőrén keresztül is képes oxigént felvenni. Ez a felfedezés újabb adalék ezen állatok extrém környezethez való alkalmazkodásához.",
+      "title": "Mesterséges általános intelligencia és a demokratikus reformok",
+      "summary": "A közelgő mesterséges általános intelligencia (AGI) féken tartása komoly demokratikus reformokat követel meg.",
+      "importance": 4
+    },
+    {
+      "title": "Téli napforduló hétfőn",
+      "summary": "Hétfőn 21 óra 50 perckor érkezik el a téli napforduló, ezt követően kezdnek el újra nyúlni az éjszakák helyett a nappalok.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Franciaország nyerte a katowicei kézilabda-Eb-t",
-      "summary": "A francia férfi kézilabda-válogatott bizonyult a legjobbnak a katowicei Európa-bajnokságon, elhódítva a bajnoki címet. A döntő mérkőzés izgalmas küzdelmet hozott a résztvevők számára.",
-      "importance": 4
+      "title": "Bronzérmes a magyar női kézilabda-válogatott",
+      "summary": "A nemzetközi szövetség elutasította a norvégok óvását, így hivatalosan is meglett a bronzérem az Európa-bajnokságon.",
+      "importance": 5
     },
     {
-      "title": "Norvégia megóvta a Magyarország ellen elveszített bronzmérkőzést",
-      "summary": "A magyar női válogatott ellen elveszített Európa-bajnoki bronzmérkőzés után a norvég szövetség hivatalos óvást nyújtott be. Az eset komoly vitát generált a mérkőzés utolsó perceinek szabályosságáról.",
-      "importance": 4
-    },
-    {
-      "title": "A Manchester United a tabella alján karácsonykor – mit mutat a történelem?",
-      "summary": "Szokatlanul nehéz időszakon megy keresztül a Manchester United, amely a tabella utolsó helyén tölti a karácsonyt. A statisztikák és a történelmi adatok elemzése segíthet megérteni a klub jelenlegi helyzetét.",
+      "title": "Hajmeresztő szurkolói baklövés az Újpest elleni meccs előtt",
+      "summary": "A Fradi egyik szurkolói oldala a tömeggyilkos Kun páterrel készült a közelgő rangadóra.",
       "importance": 3
     },
     {
-      "title": "Vance lekezelte a bekiabálót egy beszéd közben",
-      "summary": "Feszült pillanatok alakultak ki egy nyilvános beszédet követően, amikor Vance keményen reagált egy őt kifütyülő és bekiabáló nézőre. Az eset hamar a média figyelmének középpontjába került.",
+      "title": "Holtan találták a pécsi férfit",
+      "summary": "Nyolc napig keresték a rendőrök és az önkéntesek azt a pécsi férfit, akit végül holtan találtak meg.",
       "importance": 3
+    },
+    {
+      "title": "Kihagyja a hétvégi meccset a sérült sztárjátékos",
+      "summary": "A csapatorvosok közlése szerint a kulcsjátékos felépülése a vártnál lassabban halad, így nem léphet pályára.",
+      "importance": 2
     }
   ]
 }

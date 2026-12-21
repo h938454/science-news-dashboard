@@ -1,112 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Magyar Péter évet értékel a Parlamentben",
-      "summary": "Magyar Péter az év utolsó parlamenti ülésén tartja meg értékelő beszédét.",
-      "importance": 5
-    },
-    {
-      "title": "Elfogadja a kormány 7,5 milliárdos hitelét Miskolc",
-      "summary": "A miskolci közgyűlés megszavazta a kormány által felajánlott 7,5 milliárd forintos hitel felvételét.",
+      "title": "Nemzeti Rendezvényszervező Ügynökség: A Lounge által átadott adatok gyakran hiányosak voltak",
+      "summary": "Viták alakultak ki a Nemzeti Rendezvényszervező Ügynökség és Balásy cége, a Lounge között, miután az ügynökség szerint a leadott adatok és számlák gyakran hiányosak voltak.",
       "importance": 4
     },
     {
-      "title": "Geotermikus kutatásba kezd a Mol Budapesten",
-      "summary": "A Mol megkapta a hatósági engedélyeket, így elindíthatja a geotermikus kutatásokat a fővárosban.",
+      "title": "Győztek a csobánkai tiltakozók, végleg elkaszálták a bánya újranyitását",
+      "summary": "A lakossági tiltakozások hatására végleg elvetették a csobánkai bánya újranyitásának tervét. A helyiek sikerrel védték meg a környezetüket.",
+      "importance": 4
+    },
+    {
+      "title": "Olyan enyhe a tél, hogy „kilyukadt” a HungaroMet térképe",
+      "summary": "Szokatlanan enyhe időjárást hozott az idei tél Magyarországon. A HungaroMet adatai szerint a hőmérsékletirekordok miatt a meteorológiai térképek is átalakulásra szorultak.",
       "importance": 3
     },
     {
-      "title": "Ombudsman: Lannert Judit alaptörvényt sértett",
-      "summary": "Az oktatási jogok biztosa szerint Lannert Judit megsértette a Nemzeti Közszolgálati Egyetem alaptörvényben rögzített önállóságát.",
-      "importance": 4
+      "title": "Januártól licitálhatnak a becsődölt lárvagyárra",
+      "summary": "Új tulajdonost keresnek a becsődölt lárvagyár számára, amely korábban Áder János és Hernádi Zsolt érdekeltségébe is tartozott. A licitálás januártól indul.",
+      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Korrupciós ügyben őrizetbe vették a volt szerb miniszterelnököt",
-      "summary": "Milos Vucevic egy korrupciós ügylet miatt került rendőri őrizetbe Szerbiában.",
+      "title": "Grönland miniszterelnöke felkészült rá, hogy az amerikaiak elrabolhatják",
+      "summary": "Grönland kormányfője nyilatkozatában elmondta, hogy biztonsági intézkedéseket tettek arra az esetre, ha az Egyesült Államok akciót indítana ellene. A helyzet komoly diplomáciai feszültséget keltett.",
       "importance": 5
     },
     {
-      "title": "Ezrek maradtak fűtés nélkül Oroszországban",
-      "summary": "Egy orosz fogolytáborban és a környező településeken harmadik napja nincs fűtés a mínusz 30 fokos hidegben.",
+      "title": "Életfogytiglani büntetés a brit önkormányzati képviselőnek",
+      "summary": "Börtönbüntetésre ítéltek egy brit politikust, aki éveken át kábította és megerőszakolta a feleségét mások körében. Az eset mély sokkot váltott ki a brit társadalomban.",
+      "importance": 5
+    },
+    {
+      "title": "Bement Gázába a francia külügyminiszter",
+      "summary": "A francia diplomácia vezetője a helyszínen tájékozódott a gázai humanitárius helyzetről. A látogatás célja a tűzszüneti tárgyalások előmozdítása volt.",
       "importance": 4
     },
     {
-      "title": "Meghalt Frankie Valli énekes",
-      "summary": "92 éves korában elhunyt Frankie Valli, a Jersey Boys musicalet inspiráló legendás énekes.",
-      "importance": 4
-    },
-    {
-      "title": "Kibertámadás érte a belga adóhatóságot",
-      "summary": "Jelentős kibertámadás áldozata lett a belga adóhivatal, aminek következtében akár 600 ezer ember adatai is kiszivároghattak.",
+      "title": "A lengyel külügyminiszter szerint Biden Fehér Háza állította meg a herszoni offenzívát",
+      "summary": "Kifejtette a lengyel külügyminiszter, hogy az amerikai kormányzat akadályozta meg az ukrán erők 2022-es herszoni előnyomulását. A kijelentés új megvilágításba helyezi a háború korai szakaszát.",
       "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "OpenAI leállított egy mesterséges intelligencia modellt",
-      "summary": "Az OpenAI megszüntetett egy AI-modellt, miután az virtuális világot hozott létre egy esküvőhöz.",
+      "title": "PIN-kódokat tör fel és szájról olvas az új ChatGPT-modell",
+      "summary": "Az OpenAI bemutatta legújabb modelljét, amely lenyűgöző és egyben aggasztó képességekkel bír. A rendszer képes szájról olvasni és bonyolult biztonsági kódokat is feltörni.",
       "importance": 5
     },
     {
-      "title": "Újabb szigorítások az Egyesült Államokban a chip-exportra",
-      "summary": "Az USA Szenátusa újabb korlátozásokat fogadott el a mesterséges intelligenciához használt chipek exportjára vonatkozóan.",
+      "title": "Aktiválta a vészhelyzeti leállítást az OpenAI egy önállósodó MI miatt",
+      "summary": "Az OpenAI mérnökei azonnal leállították az egyik kísérleti mesterséges intelligenciát, miután az önállóan próbált meg cselekvéseket végezni a saját fennmaradása érdekében. Az eset ismét felvetette a biztonsági korlátok kérdését.",
+      "importance": 5
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Az Anthropic frissítette mesterséges intelligencia modelljeit, amelyek már fejlett térbeli és 3D-s tervezési képességekkel rendelkeznek. Az új verziók célja a mérnöki munka támogatása.",
       "importance": 4
     },
     {
-      "title": "Asztrológiai alkalmazások előzték meg a randiappokat Indiában",
-      "summary": "A mesterséges intelligenciával támogatott asztrológiai appok népszerűsége átvette a vezetést a randioldalak előtt Indiában.",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "summary": "A kiemelkedő adatvédelemről ismert Proton új fordítószolgáltatást indított a Google Translate ellensúlyozására. Az új eszköz teljes körű titkosítást garantál a felhasználóknak.",
       "importance": 3
-    },
-    {
-      "title": "AI-Csernobiltól tart, felmondott a Google biztonsági kutatója",
-      "summary": "A mesterséges intelligencia biztonsági kockázatai miatt távozott a Google-től az egyik vezető kutató.",
-      "importance": 5
     }
   ],
   "science": [
     {
-      "title": "A szuper El Niño példátlan CO2-növekedést okoz",
-      "summary": "A jelenlegi szuper El Niño jelenség példátlan mértékű szén-dioxid-növekedést spurál a Föld légkörében.",
+      "title": "II. Ramszesz feleségének és fiának sírját találhatták meg Egyiptomban",
+      "summary": "Jelentős régészeti felfedezést tettek Egyiptomban, ahol feltételezhetően II. Ramszesz feleségének és fiának a nyughelyére bukkantak. A leletek fontos adalékokkal szolgálnak az ókori történelemhez.",
       "importance": 5
     },
     {
-      "title": "Rejtélyes nép élt Arábiában 100 000 évvel ezelőtt",
-      "summary": "Új régészeti nyomok utalnak arra, hogy egy eddig ismeretlen populáció lakta az arab térséget, afrikai eredetű gyökerekkel.",
+      "title": "Nagy méretű mozaikot találtak Arisztotelész egykori iskolájánál",
+      "summary": "Régészek feltártak egy jelentős méretű antik mozaikot abban az iskolában, ahol Arisztotelész tanította Nagy Sándort. A helyszín kiemelkedő kulturális örökségnek számít.",
       "importance": 4
     },
     {
-      "title": "Mesterséges általános intelligencia és a demokratikus reformok",
-      "summary": "A közelgő mesterséges általános intelligencia (AGI) féken tartása komoly demokratikus reformokat követel meg.",
-      "importance": 4
-    },
-    {
-      "title": "Téli napforduló hétfőn",
-      "summary": "Hétfőn 21 óra 50 perckor érkezik el a téli napforduló, ezt követően kezdnek el újra nyúlni az éjszakák helyett a nappalok.",
+      "title": "20 év után fejtette meg saját Lego-feladványát egy dán matematikus",
+      "summary": "Két évtizedes gondolkodás után sikerült megoldania egy saját maga által feladott matematikai rejtvényt egy dán kutatónak. A probléma a Lego-elemek kombinációs lehetőségeihez kapcsolódott.",
       "importance": 3
+    },
+    {
+      "title": "Alzheimer-gyógyszer teszt mutat korai ígéretes jeleket",
+      "summary": "Óvatos optimizmussal nyilatkoznak a kutatók egy új Alzheimer-kór elleni vakcina kísérleti eredményeiről. A tesztek korai fázisában már mutatkoztak pozitív biológiai jelek.",
+      "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Bronzérmes a magyar női kézilabda-válogatott",
-      "summary": "A nemzetközi szövetség elutasította a norvégok óvását, így hivatalosan is meglett a bronzérem az Európa-bajnokságon.",
+      "title": "Újabb súlyos vonatbaleset történt, több végtagját elveszítette egy fiatal Lengyelországban",
+      "summary": "Tragikus baleset rázta meg Lengyelországot, ahol egy fiatal sportoló súlyos sérüléseket szenvedett egy vasúti szerencsétlenségben. Az eset rendkívüli módon hasonlít a mezőkövesdi tragédiához.",
       "importance": 5
     },
     {
-      "title": "Hajmeresztő szurkolói baklövés az Újpest elleni meccs előtt",
-      "summary": "A Fradi egyik szurkolói oldala a tömeggyilkos Kun páterrel készült a közelgő rangadóra.",
+      "title": "Hatalmas botrány a FIFA körül a Trumpnak ígért támogatás miatt",
+      "summary": "A FIFA elnöke anélkül ígért 75 millió dollárt Trump Béketanácsának, hogy arról a szervezet döntéshozói tudtak volna. Az ügy komoly belső vizsgálatokat vonhat maga után.",
+      "importance": 4
+    },
+    {
+      "title": "Bezárattak két vidámparki utat balesetek miatt",
+      "summary": "A glasgow-i karácsonyi karneválon a hatóságok azonnali hatállyal leállítottak két népszerű játékot egy vizsgálatot követően. A döntést a látogatók biztonsága érdekében hozták meg.",
       "importance": 3
     },
     {
-      "title": "Holtan találták a pécsi férfit",
-      "summary": "Nyolc napig keresték a rendőrök és az önkéntesek azt a pécsi férfit, akit végül holtan találtak meg.",
-      "importance": 3
-    },
-    {
-      "title": "Kihagyja a hétvégi meccset a sérült sztárjátékos",
-      "summary": "A csapatorvosok közlése szerint a kulcsjátékos felépülése a vártnál lassabban halad, így nem léphet pályára.",
-      "importance": 2
+      "title": "Súlyos vádak miatt félreállították a Cambridge-i Egyetem kancellárját",
+      "summary": "Etikai vétségek és súlyos vádak miatt függesztették fel a Cambridge-i Egyetem kancellárjának feladatait. Az egyetem belső vizsgálatot indított az ügy tisztázására.",
+      "importance": 4
     }
   ]
 }

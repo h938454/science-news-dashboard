@@ -1,83 +1,12 @@
 {
-  "Telex": [
-    {
-      "title": "PIN-kódokat tör fel, ledarált dokumentumokat rak össze és szájról is tud olvasni az új ChatGPT-modell",
-      "link": "https://telex.hu/techtud/2026/12/21/openai-chatgpt-astra-mesterseges-intelligencia-pin-kodok-szajrol-olvasas-keziras-iratmegsemmisito",
-      "summary": "Mi is kipróbáltuk, mi igaz a közösségi médiában terjedő videókból. Kiderült, hogy a GPT-6.3 Astra sok mindenben tényleg ijesztően ügyes, a magyar nyelvet viszont még elég erősen töri. De az már most látszik, hogy a képességei komoly adatvédelmi és személyiségi jogi kockázatokat rejtenek."
-    },
-    {
-      "title": "Nemzeti Rendezvényszervező Ügynökség: A Lounge által átadott adatok gyakran hiányosak voltak",
-      "link": "https://telex.hu/gazdasag/2026/12/21/nru-reakcio-lounge-csoport-tartozasok",
-      "summary": "Az állami cég szerint a Balásyhoz tartozó cégcsoport egyoldalú képet adott a helyzetről."
-    },
-    {
-      "title": "Olyan enyhe a tél, hogy „kilyukadt” a HungaroMet térképe",
-      "link": "https://telex.hu/belfold/2026/12/21/hungaromet-hoingadozas-tel-idojaras-terkep",
-      "summary": "A két éve módosított színskála sem volt felkészülve."
-    },
-    {
-      "title": "Magyar Péter: A fideszes-KDNP-s grincsek elrabolják a karácsonyt",
-      "link": "https://telex.hu/video/2026/12/21/parlament-vizsgalobizottsagok-karacsony-grincs",
-      "summary": "Magyar Péter szerint Toroczkai László vagy totálisan alkalmatlan egy vizsgálóbizottság vezetésére, vagy szándékosan könnyíti meg a meghallgatottak dolgát. A Mi Hazánk frakcióvezetője megkérte a miniszterelnököt, hogy karácsony alkalmából, legalább ilyenkor ne hazudozzon. Parlamenti összefoglaló."
-    },
-    {
-      "title": "Szabó Andrea szerint abnormális állapot, hogy a Tiszának 70 százalékos a támogatottsága",
-      "link": "https://telex.hu/belfold/2026/12/21/szabo-andrea-elemzes-2026-evertekelo",
-      "summary": "A szociológus Vízió című műsorunkban azt mondta, hogy a magyar társadalom 2026-ban önmagát is meglepte, megjelent az új iránti vágy. A Tisza sikere mögött egyelőre inkább az elmúlt 16 év lecsengetése látszik, és nem a kormányzati teljesítménye."
-    },
-    {
-      "title": "Milliárdos állami támogatás, 19 milliós jegybevétel: felszámolják a tatárjárásos film gyártócégét",
-      "link": "https://telex.hu/gazdasag/2026/12/21/nyugat-kapujaban-tatarjaras-magyar-film-felszamolas",
-      "summary": "Anyagilag nem lett nagy siker A Nyugat kapujában és a kritikák sem lelkendeztek annyira. Mutatjuk, hogy mennyibe került és mennyit hozott a „magyar szuperprodukció”."
-    },
-    {
-      "title": "Lannert Judit: Akkreditált képzésben folytathatják tanulmányaikat az NKE pedagógushallgatói",
-      "link": "https://telex.hu/belfold/2026/12/21/lannert-judit-oktatasi-miniszter-nemzeti-kozszolgalati-egyetem-nke-tanarkepzo-kar-megszuntetes-400-hallgato",
-      "summary": "A Nemeskürty István Tanárképző Kar megszüntetése több mint 400 hallgatót érint."
-    },
-    {
-      "title": "A lengyel külügyminiszter szerint Biden Fehér Háza állította meg Ukrajna 2022-es herszoni offenzíváját",
-      "link": "https://telex.hu/kulfold/2026/12/21/radoslaw-sikorski-lengyelorszag-kulugyminiszter-joe-biden-elon-musk-herszon",
-      "summary": "Radosław Sikorski szerint Amerika is felelős azért, hogy Ukrajna eddig nem nyerte meg a háborút."
-    },
-    {
-      "title": "Miért bukott el a végrehajtói vizsgálóbizottság?",
-      "link": "https://telex.hu/belfold/2026/12/21/vegrehajtoi-vissszaeleseket-vizsgalo-bizottsag-rogan-meghallgatas-kudarc",
-      "summary": "A Schadl–Völner-ügyről csak apróságokat sikerült kiderítenie a parlament vizsgálóbizottságának. Miközben Magyar Péter két éve „Tóni, Barbara és Ádám” történetével robbant be a közéletbe, és nyáron „Völner főnökének” megtalálását tűzte ki célul, Rogán érintettségét most semmivel nem sikerült bizonyítani."
-    },
-    {
-      "title": "Fact-check: Tényleg a Fidesz alatt kezdődtek az ellenzék által felhozott leépítések, ahogy azt Magyar Péter állította?",
-      "link": "https://telex.hu/ellenorzo/2026/12/21/magyar-peter-paloc-andre-leepitesek-parlament",
-      "summary": "A miniszterelnök azzal vágott vissza egy fideszes képviselőnek a parlamentben, hogy az általa kifogásolt leépítéseket a gyárak még az előző kormány alatt indították."
-    },
-    {
-      "title": "Egy ötfős cég is elindult Mészárosékkal szemben az év egyik legnagyobb közbeszerzésén",
-      "link": "https://telex.hu/g7/kozelet/2026/12/21/kozbeszerzes-szeged-kiskunfelegyhaza-baross-gabor-program-vasutfejlesztes-v-hid-system-bau-trade",
-      "summary": "A 160 milliárdos vasútfejlesztési közbeszerzést a Swietelsky és Belfry alkotta konzorcium nyerte, Mészárosékat kizárták, a harmadik ajánlattevő viszont úgy tűnik, mintha eltévesztette volna a ligát."
-    },
-    {
-      "title": "A grönlandi miniszterelnök felkészült rá, hogy az amerikaiak Maduro után őt is elrabolhatják",
-      "link": "https://telex.hu/kulfold/2026/12/21/a-gronlandi-miniszterelnok-felkeszult-ra-hogy-az-amerikaiak-ugy-elraboljak-mint-madurot-gronland-dania-usa-konfliktus-donald-trump",
-      "summary": "Jens-Frederik Nielsen arról beszélt, hogyan élte meg azokat a napokat, amikor Donald Trump a sziget elfoglalásával fenyegetőzött."
-    },
-    {
-      "title": "11 év után ismét közel-keleti légúti koronavírusos fertőzötteket jelentettek Kínából, egy ember meghalt",
-      "link": "https://telex.hu/techtud/2026/12/21/kina-mers-kozel-keleti-leguti-szindroma-halaleset",
-      "summary": "A WHO a januárban publikált értékelésében „mérsékeltnek” tartotta a Mers-CoV globális kockázatát."
-    },
-    {
-      "title": "Januártól licitálhatnak a becsődölt lárvagyárra, amiben Áder János és Hernádi Zsolt is fantáziát látott",
-      "link": "https://telex.hu/gazdasag/2026/12/21/agroloop-csod-licitalas-ader-janos-hernadi-zsolt",
-      "summary": "Az Agroloop ellen februárban indult csődeljárás."
-    },
-    {
-      "title": "Mit tanultunk 2026-ból? – Évértékelő Szabó Andreával, Zsiday Viktorral, Sz. Bíró Zoltánnal és Tábor Áronnal",
-      "link": "https://telex.hu/video/2026/12/21/evzaro-adas-szabo-andrea-tabor-aron-sz-biro-andras-zsiday-viktor-elo-kozvetites-vizio",
-      "summary": "Meddig tarthat ki a Tisza lendülete? Mi a baj a vagyonadóval és a vagyonvisszaszerzéssel? Hol mérte el az évet Donald Trump? Kiben bízhat Vlagyimir Putyin? Hétfő este évzáró adás élőben Szabó Andreával, Zsiday Viktorral, Sz. Bíró Zoltánnal és Tábor Áronnal."
-    }
-  ],
+  "Telex": [],
   "Portfolio": [],
   "444": [
+    {
+      "title": "Soha senki ne szálljon katonai szállítógépre!",
+      "link": "https://444.hu/2026/12/22/soha-senki-ne-szalljon-katonai-szallitogepre?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Mennyből a parlament, balkáni turbulenciák, Kun páter a Fradi-táborban és éves összeomlás-elemzés a 444 napindító hírlevelében."
+    },
     {
       "title": "Balásy cége szerint túl lassan fizet az állam, az NRÜ szerint olyan számlákat is küldtek, amik nem hozzá tartoznak",
       "link": "https://444.hu/2026/12/21/balasy-cege-szerint-tul-lassan-fizet-az-allam-az-nru-szerint-olyan-szamlakat-is-kuldtek-amik-nem-hozza-tartoznak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -147,11 +76,6 @@
       "title": "„A szalámi majd megy haza a családnak. Mit csinálok én itt két nagy rúd szalámival?”",
       "link": "https://444.hu/2026/12/21/a-szalami-majd-megy-haza-a-csaladnak-mit-csinalok-en-itt-ket-nagy-rud-szalamival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
       "summary": "Soha senki ne szálljon katonai szállítógépre. Riport Magyar Péter balkáni körútjáról."
-    },
-    {
-      "title": "Túlárazott és életszerűtlen tervek, többszörösen támogatott üzleti körök – megválaszolta a kamara Kapitány István 17 milliárdos kérdéseit",
-      "link": "https://444.hu/2026/12/21/tularazott-es-eletszerutlen-tervek-tobbszorosen-tamogatott-uzleti-korok-megvalaszolta-a-kamara-kapitany-istvan-17-milliardos-kerdeseit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A Nagy Elek vezette MKIK azt üzeni: vigyáznak, hogy a pénz ne tűnjön el, ne lopják el."
     }
   ],
   "HVG": [
@@ -243,24 +167,19 @@
       "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her."
     },
     {
-      "title": "PM vows to take action after anonymous briefings against the King",
-      "link": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-      "summary": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords."
+      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+      "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found."
+    },
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
     },
     {
       "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
       "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
       "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him."
-    },
-    {
-      "title": "Listen: Andrew heard in background of 'hostile threat' 999 call",
-      "link": "https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo?at_medium=RSS&at_campaign=rss",
-      "summary": "A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk."
-    },
-    {
-      "title": "Two rides shut down by inspectors day before Glasgow carnival accident",
-      "link": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Health and Safety Executive took enforcement action after \"concerns were identified\" with the Lifting Cyclone Twist and XS Miami rides."
     },
     {
       "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
@@ -278,9 +197,19 @@
       "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
     },
     {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
+    },
+    {
+      "title": "Man City appeal hearing concludes with outcome expected in January",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January."
+    },
+    {
+      "title": "Two rides shut down by inspectors day before Glasgow carnival accident",
+      "link": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Health and Safety Executive took enforcement action after \"concerns were identified\" with the Lifting Cyclone Twist and XS Miami rides."
     },
     {
       "title": "Greenland's PM says plan made in case he was seized by US",
@@ -288,27 +217,47 @@
       "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation."
     },
     {
-      "title": "Tina Daheley named as new BBC Breakfast host",
-      "link": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty."
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate."
+    },
+    {
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action."
     },
     {
       "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
       "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
       "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
-    },
-    {
-      "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
-      "link": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&at_campaign=rss",
-      "summary": "There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards."
-    },
-    {
-      "title": "Alzheimer's jab trial shows early signs of promise - but experts are cautious",
-      "link": "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients."
     }
   ],
   "TechCrunch": [
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+    },
+    {
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel."
+    },
+    {
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune."
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+    },
+    {
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles."
+    },
     {
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
@@ -337,7 +286,7 @@
     {
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
     },
     {
       "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
@@ -358,31 +307,6 @@
       "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
       "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
-    },
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "summary": "\"If it replaces human creativity, then there's a problem.\""
-    },
-    {
-      "title": "US Senate passes new chip export controls",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "summary": "The House could take up the bill on Monday."
-    },
-    {
-      "title": "The underrated pleasures of an internet radio",
-      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide"
-    },
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
     }
   ],
   "Nature": [
@@ -415,6 +339,11 @@
       "title": "Artifical general intelligence is coming: taming it will require democratic reforms",
       "link": "https://www.nature.com/articles/d41586-026-04045-4",
       "summary": "<p>Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04045-4\">doi:10.1038/d41586-026-04045-4</a></p>AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions."
+    },
+    {
+      "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+      "link": "https://www.nature.com/articles/d41586-026-04177-7",
+      "summary": "<p>Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04177-7\">doi:10.1038/d41586-026-04177-7</a></p>The company has already filed patent applications related to some of its early findings from the initiative."
     },
     {
       "title": "Microbe mug shots: what drawing cartoons taught me about communicating science",
@@ -455,11 +384,6 @@
       "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
       "link": "https://www.nature.com/articles/d41586-026-04162-0",
       "summary": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04162-0\">doi:10.1038/d41586-026-04162-0</a></p>Stone tools indicate that a population lived in Arabia for a time — researchers are debating whether they migrated from Africa."
-    },
-    {
-      "title": "The nostalgia trap",
-      "link": "https://www.nature.com/articles/d41586-026-04091-y",
-      "summary": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04091-y\">doi:10.1038/d41586-026-04091-y</a></p>Better by design."
     }
   ]
 }

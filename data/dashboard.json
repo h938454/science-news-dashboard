@@ -1,102 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Egymásnak esett Hadházy és Vitézy az új vasúti tender miatt",
-      "summary": "Vitába szállt egymással Hadházy Ákos és Vitézy Dávid az ország legújabb, nagy értékű vasúti beszerzési pályázata miatt. A vita jól mutatja a hazai közlekedési és politikai elit ellentétait.",
+      "title": "Januárban indul a személyszállítás a Budapest–Belgrád vasútvonal magyar szakaszán",
+      "summary": "Vitézy Dávid bejelentése szerint január 9-től elindul a személyszállítás a Budapest–Belgrád vasútvonal magyarországi szakaszán.",
       "importance": 5
     },
     {
-      "title": "Újra leült tárgyalni a magyar kormány Iványi Gáborékkal",
-      "summary": "Hosszú idő után ismét hivatalos egyeztetést tartott a kabinet Iványi Gábor egyházával. A találkozó új fejezetet nyithat a vitatott státuszú intézmények finanszírozásában.",
+      "title": "Leáll a gyártás a BYD szegedi üzemében",
+      "summary": "A dolgozók fűtetlen csarnokra és elégtelen higiéniai körülményekre panaszkodnak a BYD szegedi gyárában, ahol leállt a termelés.",
+      "importance": 5
+    },
+    {
+      "title": "Stroke-ot kapott Zalatnay Sarolta",
+      "summary": "Agyvérzéssel került kórházba Zalatnay Sarolta, ahol jelenleg is ápolják az énekesnőt.",
       "importance": 4
     },
     {
-      "title": "Feljelentés született az Operaház Fidesz-es rendezvénye miatt",
-      "summary": "Hivatalos feljelentést tettek a hatóságoknál a kormánypárti patrióta rendezvény miatt, amelyet erősen kedvezményes áron, negyedáron kaptak meg az Operaházban. Az ügyben hivatali visszahajtások gépét is vizsgálhatják.",
-      "importance": 4
-    },
-    {
-      "title": "Fizetési haladékot kapott a csődeljárás alá vont NER-óriáscég",
-      "summary": "Jövő őszig halasztást kapott a nehéz helyzetbe került, korábban kitüntetett építőipari nagyvállalat. Ezzel időt nyertek a hitelezőkkel való konszolidációs tárgyalásokra.",
+      "title": "Folytatódhat az eljárás Rogán volt kabinetfőnökével szemben",
+      "summary": "Hiába zárták le kétszer is a nyomozást, a legfőbb ügyész szerint folytatódhat az eljárás Rogán Antal volt kabinetfőnökével szemben.",
       "importance": 4
     }
   ],
   "world": [
     {
-      "title": "Trump veje ultimátumot adott az EU-nak az ukrajnai garanciákról",
-      "summary": "Donald Trump veje szerint csak akkor kaphat biztonsági garanciákat Ukrajna, ha Európa közvetlenül megegyezik Oroszországgal. A kijelentés komoly hullámokat vetett a nyugati diplomáciában.",
+      "title": "Meghalt Clint Eastwood",
+      "summary": "96 éves korában elhunyt Clint Eastwood, a hollywoodi filmgyártás legendás alakja.",
       "importance": 5
     },
     {
-      "title": "Több százezer háztartás maradt áram nélkül az USA-ban téli vihar miatt",
-      "summary": "Brutális téli vihar bénította meg az Egyesült Államok egyes részeit, aminek következtében többszázezer otthon áramellátása szűnt meg a karácsonyi utazási csúcs előtt. A hatóságok rendkívüli óvatosságra intenek.",
-      "importance": 5
-    },
-    {
-      "title": "Milliók adatai szivároghattak ki egy IKEA-partnert ért hackertámadás miatt",
-      "summary": "Kiberbiztonsági incidens áldozata lett az IKEA egyik fontos partnere, ami miatt vásárlók és partnerek adatai is illetéktelen kezekbe kerülhettek. Az érintettek értesítése és a károk felmérése folyamatban van.",
+      "title": "Kuba közelében tart hadgyakorlatot az Egyesült Államok",
+      "summary": "Az amerikai hadsereg katonai gyakorlatot kezdett a Karib-tengeren, Kuba közvetlen közelében.",
       "importance": 4
     },
     {
-      "title": "Irániak számoltak be fokozódó kínzásokról és kivégzésekről",
-      "summary": "Döbbenetes beszámolók érkeztek Iránból a rezsim által elkövetett fokozott emberijogi sérelmekről, köztük a kínzások és kivégzések drasztikus növekedéséről. A nemzetközi közösség egyre nagyobb nyomást gyakorol a hatóságokra.",
+      "title": "Orosz légicsapások Ukrajnában karácsony előtt",
+      "summary": "Legkevesebb hét ember vesztette életét az ukrajnai orosz légicsapások következtében a tervezett tűzszünet előestéjén.",
+      "importance": 4
+    },
+    {
+      "title": "Tíz év börtönre ítélték Diego Maradona orvosát",
+      "summary": "Bírósági ítélet született a legendás labdarúgó halálügyében, személyes orvosát tíz év börtönbüntetésre ítélték.",
       "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "Lazít a kiberbiztonsági korlátozásokon az OpenAI",
-      "summary": "Az OpenAI bejelentése szerint enyhítenek a modelljeik használatára vonatkozó korlátozásokon a kiberbiztonsági szakemberek számára. A lépés célja, hogy a kutatók hatékonyabban küzdhessenek meg a rosszindulatú támadásokkal.",
+      "title": "Történelmi duplakapás a SpaceX-től",
+      "summary": "A SpaceX először hajtotta végre a Starship rakéta és a gyorsító fokozat együttes, sikeres visszahozatalát.",
       "importance": 5
     },
     {
-      "title": "Microsoft-vezér: a fejlődésért felelős AI-laborok okozzák a kiberbiztonsági válságot",
-      "summary": "A Microsoft vezérigazgatója keményen bírálta a mesterséges intelligenciával foglalkozó laborokat, amiért szerinte veszélyes helyzetet teremtenek, miközben hatalmas profitot realizálnak. A kritika középpontjában a kontrollálatlan fejlesztési ütem áll.",
-      "importance": 5
-    },
-    {
-      "title": "Anthropic: Új Sonnet és Opus modellek fejlett 3D képességekkel",
-      "summary": "Az Anthropic bemutatta legújabb MI-modelljeit, amelyek már fejlett térbeli és 3D-s feladatok megoldására is képesek. Ezzel újabb mérföldkőhöz érkezett a generatív mesterséges intelligencia piaca.",
+      "title": "Az OpenAI lazít a kiberbiztonsági korlátozásokon",
+      "summary": "Az OpenAI bejelentette, hogy enyhít a modelljeire vonatkozó korlátozásokon a kiberbiztonsági szakemberek számára.",
       "importance": 4
     },
     {
-      "title": "Az Egyesült Államok korlátozta az AI-chipek exportját",
-      "summary": "Az amerikai kongresszus szigorú törvényt fogadott el a mesterséges intelligenciához használt chipek kivitelének korlátozásáról. A lépés a Nvidia körül kibontakozott botrány és a nemzetbiztonsági aggályok miatt vált szükségessé.",
-      "importance": 4
+      "title": "Robotaxi partnerséget bővít az Uber és a WeRide Londonban",
+      "summary": "Az Uber és a WeRide kiterjeszti önvezető járművekre vonatkozó együttműködését, amely hamarosan Londonban is elindul.",
+      "importance": 3
+    },
+    {
+      "title": "FTC-per a Roblox ellen",
+      "summary": "Az amerikai kereskedelmi bizottság (FTC) perbe fogta a Robloxot a szülők gyermekbiztonsággal kapcsolatos félrevezetése miatt.",
+      "importance": 3
     }
   ],
   "science": [
     {
-      "title": "A tudatosság funkciója: a válasz átformálhatja a mesterséges intelligenciát",
-      "summary": "A Nature folyóiratban megjelent elemzés szerint a biológiai tudatosság valódi funkciójának megértése kulcsfontosságú lehet a jövőbeli AGI (mesterséges általános intelligencia) rendszerek kialakításában. A kutatók új elméleteket vizsgálnak.",
+      "title": "A mesterséges intelligencia és a tudatosság kérdései",
+      "summary": "A legfrissebb kutatások és a Nature elemzései szerint a tudatosság funkciójának megértése alapvető hatással lesz a jövőbeli mesterséges intelligenciákra.",
       "importance": 5
     },
     {
-      "title": "Genetikai hibákból fakadó tragikus halálesetek rántották le a leplet a kínai szabályozásról",
-      "summary": "Gyermekek halálához vezető génszerkesztési kísérletek hozták felszínre a kínai etikai irányítás súlyos hiányosságait. Az eset miatt nemzetközi szinten is szigorúbb kontrollt követelnek a kutatóktól.",
-      "importance": 5
-    },
-    {
-      "title": "Az ösztöndíjak gyorsítása: az amerikai NSF felgyorsítaná a PhD-képzéseket",
-      "summary": "Az amerikai Nemzeti Tudományos Alapítvány (NSF) új programot indít a természettudományos hallgatók PhD-képzésének lerövidítésére. A cél a fiatal kutatók gyorsabb bevonása a munkaerőpiacra.",
+      "title": "Genetikai hasonlóságok kutyák és emberek között",
+      "summary": "Tudósok feltárták, hogy a kutyáknak és az embereknek több közös génje is van, ami új megvilágításba helyezi a betegségek kutatását.",
       "importance": 4
     },
     {
-      "title": "A folyóiratok ne büntessék az AI-alapú nyelvi támogatást használó szerzőket",
-      "summary": "Tudósok csoportja emelt szót az ellen, hogy a kutatókat hátrányos megkülönböztetés érje amiatt, ha mesterséges intelligenciát használnak a szövegeik nyelvi csiszolására. A szerkesztőségeket nyitottabb szemléletre szólítják fel.",
+      "title": "Gombákból készült, világító fa az ünnepekre",
+      "summary": "Kutatók és dizájnerek izzók helyett gombák segítségével hoztak létre biológiailag világító fát.",
+      "importance": 3
+    },
+    {
+      "title": "Demokratikus reformok szükségesek az AGI szabályozásához",
+      "summary": "Szakértők arra figyelmeztetnek, hogy az általános mesterséges intelligencia (AGI) féken tartásához demokratikus reformokra lesz szükség a tudományban.",
       "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Ismét meg kell műteni Czifra Bettina Lili olimpikont",
-      "summary": "Újabb sebészi beavatkozás vár a magyar tornászkiválóságra, Czifra Bettina Lilire. Az olimpiai szereplés után így a rehabilitációra és a teljes gyógyulásra kell fókuszálnia.",
+      "title": "Elviszik Budapestről a párbajtőr Grand Prix-t és a kard világkupát",
+      "summary": "Az uniós szankciók miatt elköltöztetik Budapestről a rangos vívóversenyeket.",
       "importance": 5
     },
     {
-      "title": "Az UFC-harcos, aki mentősként is dolgozik",
-      "summary": "Nem mindennapi kettős életet él egy népszerű MMA-harcos, aki a ketrecben nyújtott teljesítménye mellett mentősként is aktívan szolgálja a közösséget. Története inspirálóan hat a rajongókra.",
+      "title": "Erőszakos cselekmények a Villa Parknál",
+      "summary": "Három év nyomozás után sikerült feltárni a Villa Park stadionon kívül történt futballhuliganizmus részleteit.",
+      "importance": 3
+    },
+    {
+      "title": "Meghalt Diego Maradona",
+      "summary": "Bár a haláleset körülményei miatt az orvosi pert most zárták le, a sportvilág továbbra is gyászolja az isteni Diegót.",
       "importance": 4
+    },
+    {
+      "title": "Változások a nemzetközi sportszövetségekben",
+      "summary": "Újabb nemzetközi sportszövetségi döntések befolyásolják a magyarországi világversenyek sorsát.",
+      "importance": 3
     }
   ]
 }

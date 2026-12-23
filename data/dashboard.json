@@ -1,112 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Januárban indul a személyszállítás a Budapest–Belgrád vasútvonal magyar szakaszán",
-      "summary": "Vitézy Dávid bejelentése szerint január 9-től elindul a személyszállítás a Budapest–Belgrád vasútvonal magyarországi szakaszán.",
+      "title": "Több milliárd eurós uniós támogatás érkezett Magyarországra",
+      "summary": "Az Európai Bizottság milliárdokat folyósított Magyarországnak az uniós helyreállítási alapból. A jelentős összeg megérkezéséről több hírportál is beszámolt.",
       "importance": 5
     },
     {
-      "title": "Leáll a gyártás a BYD szegedi üzemében",
-      "summary": "A dolgozók fűtetlen csarnokra és elégtelen higiéniai körülményekre panaszkodnak a BYD szegedi gyárában, ahol leállt a termelés.",
+      "title": "Elhunyt Papp Lajos szívsebész",
+      "summary": "Életének 77. évében elhunyt a neves magyar szívsebész, professzor. Halálhírét a Telex és a 444 is megerősítette.",
       "importance": 5
     },
     {
-      "title": "Stroke-ot kapott Zalatnay Sarolta",
-      "summary": "Agyvérzéssel került kórházba Zalatnay Sarolta, ahol jelenleg is ápolják az énekesnőt.",
+      "title": "Állami és fővárosi irányítással indul a közös közlekedésszervezés",
+      "summary": "Januártól új alapokra helyezik Budapest és az agglomeráció közlekedését. A rendszer átalakításáról állami és fővárosi szinten egyeztek meg.",
       "importance": 4
     },
     {
-      "title": "Folytatódhat az eljárás Rogán volt kabinetfőnökével szemben",
-      "summary": "Hiába zárták le kétszer is a nyomozást, a legfőbb ügyész szerint folytatódhat az eljárás Rogán Antal volt kabinetfőnökével szemben.",
-      "importance": 4
+      "title": "Felújítják a Planetáriumot",
+      "summary": "Közel 700 millió forintból újítják meg a fővárosi intézményt. A tervek szerint jövő nyáron nyithat újra a Planetárium.",
+      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Meghalt Clint Eastwood",
-      "summary": "96 éves korában elhunyt Clint Eastwood, a hollywoodi filmgyártás legendás alakja.",
+      "title": "Elhunyt Clint Eastwood, a hollywoodi filmgyártás legendája",
+      "summary": "Nyolcvan év felett elhunyt az amerikai filmtörténet egyik legikonikusabb alakja, akit színészként és rendezőként is a világ minden táján gyászolnak. Pályafutása során számtalan emlékezetes klasszikust hagyott az utókorra.",
       "importance": 5
     },
     {
-      "title": "Kuba közelében tart hadgyakorlatot az Egyesült Államok",
-      "summary": "Az amerikai hadsereg katonai gyakorlatot kezdett a Karib-tengeren, Kuba közvetlen közelében.",
+      "title": "Orosz légicsapások tizedelték Ukrajnát karácsony előtt",
+      "summary": "Orosz támadások következtében legalább tízen meghaltak Ukrajnában közvetlenül a bejelentett tűzszünet előtt. A tragikus események nemzetközi felháborodást keltettek.",
+      "importance": 5
+    },
+    {
+      "title": "Javier Milei gúnyolódása váltott ki botrányt az argentin parlamentben",
+      "summary": "Az argentin elnök sírást imitálva gúnyolódott az ellenzéki képviselőkön. Az eset azután történt, hogy a törvényhozás elfogadta az ország új költségvetését.",
       "importance": 4
     },
     {
-      "title": "Orosz légicsapások Ukrajnában karácsony előtt",
-      "summary": "Legkevesebb hét ember vesztette életét az ukrajnai orosz légicsapások következtében a tervezett tűzszünet előestéjén.",
-      "importance": 4
-    },
-    {
-      "title": "Tíz év börtönre ítélték Diego Maradona orvosát",
-      "summary": "Bírósági ítélet született a legendás labdarúgó halálügyében, személyes orvosát tíz év börtönbüntetésre ítélték.",
-      "importance": 4
+      "title": "Elhagyatott területen bukkantak elő a civilizációval nem érintkező törzs tagjai",
+      "summary": "Brazília esőerdőiben a külvilággal eddig kapcsolatot nem tartó törzs jelent meg. A helyi hatóságok most azon tanakodnak, mi legyen a megfelelő lépés a védelmükben.",
+      "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Történelmi duplakapás a SpaceX-től",
-      "summary": "A SpaceX először hajtotta végre a Starship rakéta és a gyorsító fokozat együttes, sikeres visszahozatalát.",
+      "title": "Történelmi sikert ért el a SpaceX: elkapta a Starship rakétáját",
+      "summary": "A SpaceX mérnökeinek ismét sikerült végrehajtaniuk a bravúrt, és a levegőben kapták el a Starship hatalmas rakétáját és gyorsító fokozatát. Az eseményről készült videó hatalmas sikert aratott a technológiai körökben.",
       "importance": 5
     },
     {
-      "title": "Az OpenAI lazít a kiberbiztonsági korlátozásokon",
-      "summary": "Az OpenAI bejelentette, hogy enyhít a modelljeire vonatkozó korlátozásokon a kiberbiztonsági szakemberek számára.",
+      "title": "Az FTC bezárással fenyegeti a Robloxot gyermekbiztonsági aggályok miatt",
+      "summary": "Az amerikai szövetségi kereskedelmi bizottság beperelte a Robloxot. A vád szerint a platform félrevezette a szülőket a gyermekek online biztonságával kapcsolatban.",
       "importance": 4
     },
     {
-      "title": "Robotaxi partnerséget bővít az Uber és a WeRide Londonban",
-      "summary": "Az Uber és a WeRide kiterjeszti önvezető járművekre vonatkozó együttműködését, amely hamarosan Londonban is elindul.",
-      "importance": 3
+      "title": "Kiterjeszti önvezető szolgáltatását az Uber és a WeRide Londonban",
+      "summary": "Újabb mérföldkőhöz érkezett a két vállalat együttműködése az autonóm járművek fejlesztésében. A tesztek és a szolgáltatás bővítése most London utcáira is kiterjed.",
+      "importance": 4
     },
     {
-      "title": "FTC-per a Roblox ellen",
-      "summary": "Az amerikai kereskedelmi bizottság (FTC) perbe fogta a Robloxot a szülők gyermekbiztonsággal kapcsolatos félrevezetése miatt.",
+      "title": "Az OpenAI lazít a kiberbiztonsági szabályokon",
+      "summary": "A vállalat engedékenyebbé teszi modelljeinek használatát a hivatásos kiberbiztonsági szakemberek számára. A lépés célja a hatékonyabb védekezés a digitális fenyegetésekkel szemben.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "A mesterséges intelligencia és a tudatosság kérdései",
-      "summary": "A legfrissebb kutatások és a Nature elemzései szerint a tudatosság funkciójának megértése alapvető hatással lesz a jövőbeli mesterséges intelligenciákra.",
+      "title": "A mesterséges intelligencia átformálja a tudományos kutatásokat",
+      "summary": "A Google kutatási vezetője szerint az MI fejlődésével bárkiből válhat élvonalbeli kutató. Az új eszközök alapjaiban változtatják meg a tudományos felfedezések ütemét.",
       "importance": 5
     },
     {
-      "title": "Genetikai hasonlóságok kutyák és emberek között",
-      "summary": "Tudósok feltárták, hogy a kutyáknak és az embereknek több közös génje is van, ami új megvilágításba helyezi a betegségek kutatását.",
+      "title": "Rekordméretű genommal büszkélkedhet a fagyöngy",
+      "summary": "A tudósok feltárták a fagyöngy rendkívül összetett genetikai állományát. A növény szuperméretű genomja újabb kérdéseket vetett fel a biológusok számára.",
       "importance": 4
     },
     {
-      "title": "Gombákból készült, világító fa az ünnepekre",
-      "summary": "Kutatók és dizájnerek izzók helyett gombák segítségével hoztak létre biológiailag világító fát.",
+      "title": "Gondot okoz a Nemzetközi Űrállomás hűtőrendszere",
+      "summary": "Meghibásodott az ISS egyik hűtőegysége, ami miatt űrsétára is szükség lehet a hiba elhárításához. Az űrhajósok folyamatosan dolgoznak a helyzet megoldásán.",
+      "importance": 4
+    },
+    {
+      "title": "Kutatják a tudatosság biológiai és mesterséges hátterét",
+      "summary": "A tudósok egyre komolyabban vizsgálják a tudat funkcióját, ami a jövőben a mesterséges intelligencia szabályozására is hatással lesz. A kérdés megválaszolása kulcsfontosságú az AGI korában.",
       "importance": 3
-    },
-    {
-      "title": "Demokratikus reformok szükségesek az AGI szabályozásához",
-      "summary": "Szakértők arra figyelmeztetnek, hogy az általános mesterséges intelligencia (AGI) féken tartásához demokratikus reformokra lesz szükség a tudományban.",
-      "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Elviszik Budapestről a párbajtőr Grand Prix-t és a kard világkupát",
-      "summary": "Az uniós szankciók miatt elköltöztetik Budapestről a rangos vívóversenyeket.",
-      "importance": 5
-    },
-    {
-      "title": "Erőszakos cselekmények a Villa Parknál",
-      "summary": "Három év nyomozás után sikerült feltárni a Villa Park stadionon kívül történt futballhuliganizmus részleteit.",
-      "importance": 3
-    },
-    {
-      "title": "Meghalt Diego Maradona",
-      "summary": "Bár a haláleset körülményei miatt az orvosi pert most zárták le, a sportvilág továbbra is gyászolja az isteni Diegót.",
+      "title": "Kirabolták Cole Palmer chelsea-i labdarúgó kastélyát",
+      "summary": "Betörők hatoltak be a válogatott futballista otthonába egy fontos mérkőzés alatt. Az ügyben a rendőrség már megkezdte a nyomozást.",
       "importance": 4
     },
     {
-      "title": "Változások a nemzetközi sportszövetségekben",
-      "summary": "Újabb nemzetközi sportszövetségi döntések befolyásolják a magyarországi világversenyek sorsát.",
+      "title": "Már a chicagói tőzsdén is lehet fogadni az NBA-re",
+      "summary": "Új pénzügyi platformokon nyílt lehetőség fogadások kötésére a kosárlabda-mérkőzésekre. Ez a lépés tovább növeli a sportág gazdasági jelenlétét a piacokon.",
       "importance": 3
+    },
+    {
+      "title": "Harminckét év után kapott kegyelmet 50 Cent régi ügyében",
+      "summary": "A híres előadó évtizedekkel ezelőtti kábítószeres ügyében hoztak felmentő döntést. A hatóságok jóváhagyták a kegyelmi kérelmet.",
+      "importance": 2
+    },
+    {
+      "title": "Változások a sportkommentátori világban",
+      "summary": "Népszerű rádiós műsorvezetők köszöntek el a hallgatóktól az éveken átívelő reggeli adások után. A rajongók sajnálattal vették tudomásul a távozásukat.",
+      "importance": 2
     }
   ]
 }

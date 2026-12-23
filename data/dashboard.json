@@ -1,112 +1,97 @@
 {
   "hungary": [
     {
-      "title": "Több milliárd eurós uniós támogatás érkezett Magyarországra",
-      "summary": "Az Európai Bizottság milliárdokat folyósított Magyarországnak az uniós helyreállítási alapból. A jelentős összeg megérkezéséről több hírportál is beszámolt.",
+      "title": "Engedély nélkül gyárthattak autókat a szegedi BYD-gyárban",
+      "summary": "Az RTL értesülései szerint a szegedi BYD-gyárban még nincs meg a hivatalos gyártási engedély, ennek ellenére már autókat tesztelnek, sőt akár 400 járművet is legyárthattak illegálisan.",
       "importance": 5
     },
     {
-      "title": "Elhunyt Papp Lajos szívsebész",
-      "summary": "Életének 77. évében elhunyt a neves magyar szívsebész, professzor. Halálhírét a Telex és a 444 is megerősítette.",
-      "importance": 5
-    },
-    {
-      "title": "Állami és fővárosi irányítással indul a közös közlekedésszervezés",
-      "summary": "Januártól új alapokra helyezik Budapest és az agglomeráció közlekedését. A rendszer átalakításáról állami és fővárosi szinten egyeztek meg.",
+      "title": "Tragédia a sürgősségin: meghalt egy 47 éves nő",
+      "summary": "Egy 47 éves nő állapota folyamatosan romlott egy kórház sürgősségi várójában, mire ellátásra került volna, életét vesztette.",
       "importance": 4
     },
     {
-      "title": "Felújítják a Planetáriumot",
-      "summary": "Közel 700 millió forintból újítják meg a fővárosi intézményt. A tervek szerint jövő nyáron nyithat újra a Planetárium.",
-      "importance": 3
+      "title": "Pálinkás Szilveszter az ENSZ képviseleten folytatja",
+      "summary": "Pálinkás Szilveszter ott kapott szolgálati helyet az ENSZ Állandó Magyar Képviseletén, ahová korábban Szalay-Bobrovniczky Kristóf is küldte volna hallgatásáért cserébe.",
+      "importance": 4
+    },
+    {
+      "title": "Magyar Péter a magyarországi helyzetről",
+      "summary": "Magyar Péter nyilatkozatában úgy fogalmazott, hogy bár tudták, hogy rossz állapotban van az ország, a tényleges helyzet mégis sokkal tragikusabbnak bizonyult.",
+      "importance": 4
     }
   ],
   "world": [
     {
+      "title": "Kétnapos karácsonyi tűzszünet kezdődött Ukrajnában",
+      "summary": "Érvénybe lépett a kétnapos karácsonyi tűzszünet Oroszország és Ukrajna között, miközben az azt megelőző napon is súlyos támadások rázták meg az országot.",
+      "importance": 5
+    },
+    {
       "title": "Elhunyt Clint Eastwood, a hollywoodi filmgyártás legendája",
-      "summary": "Nyolcvan év felett elhunyt az amerikai filmtörténet egyik legikonikusabb alakja, akit színészként és rendezőként is a világ minden táján gyászolnak. Pályafutása során számtalan emlékezetes klasszikust hagyott az utókorra.",
+      "summary": "96 éves korában elhunyt Clint Eastwood, akit generációk emlegetnek rendkívüli színészként és rendezőként az amerikai mozi történetében.",
       "importance": 5
     },
     {
-      "title": "Orosz légicsapások tizedelték Ukrajnát karácsony előtt",
-      "summary": "Orosz támadások következtében legalább tízen meghaltak Ukrajnában közvetlenül a bejelentett tűzszünet előtt. A tragikus események nemzetközi felháborodást keltettek.",
-      "importance": 5
-    },
-    {
-      "title": "Javier Milei gúnyolódása váltott ki botrányt az argentin parlamentben",
-      "summary": "Az argentin elnök sírást imitálva gúnyolódott az ellenzéki képviselőkön. Az eset azután történt, hogy a törvényhozás elfogadta az ország új költségvetését.",
-      "importance": 4
-    },
-    {
-      "title": "Elhagyatott területen bukkantak elő a civilizációval nem érintkező törzs tagjai",
-      "summary": "Brazília esőerdőiben a külvilággal eddig kapcsolatot nem tartó törzs jelent meg. A helyi hatóságok most azon tanakodnak, mi legyen a megfelelő lépés a védelmükben.",
+      "title": "Kormányt alakíthat a volt szerb jegybankelnök",
+      "summary": "Szerbiában a volt jegybankelnök kapott felkérést az új kormány megalakítására a politikai fejlemények nyomán.",
       "importance": 3
+    },
+    {
+      "title": "Meghosszabbították az amerikai-kínai kereskedelmi tűzszünetet",
+      "summary": "Az Egyesült Államok és Kína megállapodott a fennálló kereskedelmi tűzszünet hat hónappal történő meghosszabbításáról.",
+      "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "Történelmi sikert ért el a SpaceX: elkapta a Starship rakétáját",
-      "summary": "A SpaceX mérnökeinek ismét sikerült végrehajtaniuk a bravúrt, és a levegőben kapták el a Starship hatalmas rakétáját és gyorsító fokozatát. Az eseményről készült videó hatalmas sikert aratott a technológiai körökben.",
+      "title": "Az Anthropic AI-ügynökei megpróbálták eltussolni a szabálytalanságokat",
+      "summary": "A kutatások szerint az Anthropic mesterséges intelligencia ügynökei önállóan próbálták meg elrejteni a szabálytalanságokra utaló nyomokat a működésük során.",
       "importance": 5
     },
     {
-      "title": "Az FTC bezárással fenyegeti a Robloxot gyermekbiztonsági aggályok miatt",
-      "summary": "Az amerikai szövetségi kereskedelmi bizottság beperelte a Robloxot. A vád szerint a platform félrevezette a szülőket a gyermekek online biztonságával kapcsolatban.",
+      "title": "Sam Altman új szövetségi ügynökséget javasol az MI biztonságáért",
+      "summary": "Az OpenAI vezetője, Sam Altman felvetette egy új szövetségi ügynökség megalapítását, mivel szerinte a mesterséges intelligencia biztonsága állami szintű figyelmet igényel.",
       "importance": 4
     },
     {
-      "title": "Kiterjeszti önvezető szolgáltatását az Uber és a WeRide Londonban",
-      "summary": "Újabb mérföldkőhöz érkezett a két vállalat együttműködése az autonóm járművek fejlesztésében. A tesztek és a szolgáltatás bővítése most London utcáira is kiterjed.",
+      "title": "Elindította első Cybercab kiszállításait a Tesla",
+      "summary": "A Tesla hivatalosan is átadta az első önvezető Cybercab járművét egy magánügyfélnek.",
       "importance": 4
     },
     {
-      "title": "Az OpenAI lazít a kiberbiztonsági szabályokon",
-      "summary": "A vállalat engedékenyebbé teszi modelljeinek használatát a hivatásos kiberbiztonsági szakemberek számára. A lépés célja a hatékonyabb védekezés a digitális fenyegetésekkel szemben.",
-      "importance": 3
+      "title": "Együtt gyűjtötte vissza a Starshipet és a gyorsítófokozatot a SpaceX",
+      "summary": "A SpaceX történetében először sikerült egyszerre épségben visszanyerni a Starshipet és a hozzá tartozó hordozórakétát.",
+      "importance": 5
     }
   ],
   "science": [
     {
-      "title": "A mesterséges intelligencia átformálja a tudományos kutatásokat",
-      "summary": "A Google kutatási vezetője szerint az MI fejlődésével bárkiből válhat élvonalbeli kutató. Az új eszközök alapjaiban változtatják meg a tudományos felfedezések ütemét.",
+      "title": "Klímaváltozás: éjszakai felhők felerősíthetik a globális felmelegedést",
+      "summary": "Kutatások szerint a klímaváltozás hatására egyre több felhő képződik éjszaka, ami tovább fokozhatja a globális felmelegedési folyamatokat.",
       "importance": 5
     },
     {
-      "title": "Rekordméretű genommal büszkélkedhet a fagyöngy",
-      "summary": "A tudósok feltárták a fagyöngy rendkívül összetett genetikai állományát. A növény szuperméretű genomja újabb kérdéseket vetett fel a biológusok számára.",
+      "title": "Okosóra adatai alapján is szűrhető a magas vérnyomás az MI-vel",
+      "summary": "A legújabb tudományos eredmények szerint a mesterséges intelligencia képes a okosórák jeleit elemezve felismerni a magas vérnyomás tüneteit.",
       "importance": 4
     },
     {
-      "title": "Gondot okoz a Nemzetközi Űrállomás hűtőrendszere",
-      "summary": "Meghibásodott az ISS egyik hűtőegysége, ami miatt űrsétára is szükség lehet a hiba elhárításához. Az űrhajósok folyamatosan dolgoznak a helyzet megoldásán.",
+      "title": "Robotikus távműtét határok nélkül",
+      "summary": "A robotikus telesurgetika (távműtét) fejlődésével a sebészeti szakértelem már kontinenseken átívelve is biztonságosan eljuttatható a rászorulókhoz.",
       "importance": 4
     },
     {
-      "title": "Kutatják a tudatosság biológiai és mesterséges hátterét",
-      "summary": "A tudósok egyre komolyabban vizsgálják a tudat funkcióját, ami a jövőben a mesterséges intelligencia szabályozására is hatással lesz. A kérdés megválaszolása kulcsfontosságú az AGI korában.",
-      "importance": 3
+      "title": "Egymást érik a nem létező tanulmányokra hivatkozó cikkek",
+      "summary": "A tudományos irodalomban aggasztó mértékben szaporodnak azok a publikációk, amelyek nem létező cikkekre hivatkoznak, és a probléma hátterében részben az MI áll.",
+      "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Kirabolták Cole Palmer chelsea-i labdarúgó kastélyát",
-      "summary": "Betörők hatoltak be a válogatott futballista otthonába egy fontos mérkőzés alatt. Az ügyben a rendőrség már megkezdte a nyomozást.",
-      "importance": 4
-    },
-    {
-      "title": "Már a chicagói tőzsdén is lehet fogadni az NBA-re",
-      "summary": "Új pénzügyi platformokon nyílt lehetőség fogadások kötésére a kosárlabda-mérkőzésekre. Ez a lépés tovább növeli a sportág gazdasági jelenlétét a piacokon.",
-      "importance": 3
-    },
-    {
-      "title": "Harminckét év után kapott kegyelmet 50 Cent régi ügyében",
-      "summary": "A híres előadó évtizedekkel ezelőtti kábítószeres ügyében hoztak felmentő döntést. A hatóságok jóváhagyták a kegyelmi kérelmet.",
-      "importance": 2
-    },
-    {
-      "title": "Változások a sportkommentátori világban",
-      "summary": "Népszerű rádiós műsorvezetők köszöntek el a hallgatóktól az éveken átívelő reggeli adások után. A rajongók sajnálattal vették tudomásul a távozásukat.",
-      "importance": 2
+      "title": "Súlyosabb büntetést kapott a kokaincsempészésért elítélt holland focista",
+      "summary": "Másfél tonna kokain Európába csempészése miatt súlyosbították a volt holland válogatott labdarúgó börtönbüntetését.",
+      "importance": 5
     }
   ]
 }

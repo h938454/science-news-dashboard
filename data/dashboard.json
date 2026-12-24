@@ -1,102 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Vizsgálat indult a Bajcsy-Zsilinszky Kórházban történt tragikus haláleset ügyében",
-      "summary": "A miniszter vizsgálatot rendelt el egy 47 éves nő elhunyta miatt, miközben a Magyar Orvosi Kamara szerint a kimerültség rendszerszintű probléma.",
+      "title": "Gondatlan veszélyeztetés miatt nyomoznak a Bajcsy-Zsilinszky Kórházban meghalt nő ügyében",
+      "summary": "Vizsgálat indult a tragikus haláleset ügyében, miután kiderült, hogy egyértelműen voltak egyéni szakmai hibák és mulasztások. Az Orvosi kamara szerint a kimerültség és a figyelemhiány a rendszerbe kódolt jelenséggé vált.",
       "importance": 5
     },
     {
-      "title": "Megjelent a januári nyugdíjemelésről szóló kormányrendelet",
-      "summary": "Hivatalossá váltak a következő év eleji nyugdíjemeléssel kapcsolatos részletek a megjelent rendelet alapján.",
+      "title": "A Roszatom szerint határidő előtt teljesítették a 2026-ra tervezett paksi munkálatokat",
+      "summary": "A Roszatom vezérigazgatója szerint a Paks II. építése jelentősen hozzájárul a magyar gazdaság növekedéséhez. A munkálatok a tervek szerint, sőt részben azok előtt haladnak.",
       "importance": 4
     },
     {
-      "title": "Kiemelt beruházás lett a Közlekedési Múzeum",
-      "summary": "Kiemelt jelentőségű üggyé nyilvánították a Közlekedési Múzeum megvalósítását, ami felgyorsíthatja a projektet.",
+      "title": "Megjelent a januári nyugdíjemelésről szóló kormányrendelet",
+      "summary": "Hivatalossá váltak a jövő évi nyugdíjemelés részletei a frissen megjelent kormányrendelet alapján. Az intézkedés a nyugdíjasok széles körét érinti.",
       "importance": 3
     },
     {
-      "title": "Havasi Bertalan megkapta elmaradt fizetését",
-      "summary": "Helyt adtak a Miniszterelnökség dolgozójának illetménye iránti panaszának, így kifizetik a tartozást.",
-      "importance": 2
+      "title": "Kényszerleszállást hajtott végre egy Budapestre tartó Wizz Air-gép",
+      "summary": "Nem tervezett leszállásra kényszerült a légitársaság Budapesterekülő járata. Az eset körülményeit még vizsgálják.",
+      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Megszakítás nélküli tűzszünetet javasol Zelenszkij",
-      "summary": "Ukrajna és európai szövetségesei kéthetes tűzszünetet szorgalmaznak, Oroszország azonban a megállapodások megsértésével vádolja Kijevet.",
+      "title": "Oroszország és Ukrajna egymást vádolja a karácsonyi tűzszünet megsértésével",
+      "summary": "Bár a felek közt korábban megállapodás született, a tűzszünetet többször is megsértették a frontvonal közelében. Volodimir Zelenszkij és Vlagyimir Putyin egyaránt nyilatkoztak a helyzetről.",
       "importance": 5
     },
     {
-      "title": "A SpaceX szerint engedély nélküli drónműveletek miatt korlátozták a Starlinket",
-      "summary": "Elon Musk cége az ukrajnai fronton jelentette be, hogy az engedély nélküli dróntevékenység miatt voltak kénytelenek szorítani a rendszeren.",
+      "title": "Trump kijelentette, hogy a következő hetekben dönt a Kuba elleni katonai beavatkozásról",
+      "summary": "Donald Trump bejelentése szerint hamarosan határozatot hoznak a Kuba elleni lehetséges katonai lépésekről. A nemzetközi közösség aggodsarral figyeli a fejleményeket.",
       "importance": 4
     },
     {
-      "title": "Fél évvel meghosszabbította kereskedelmi tűzszünetét az USA és Kína",
-      "summary": "A két nagyhatalom ideiglenes megállapodással simítja el a gazdasági feszültségeket a következő hónapokra.",
-      "importance": 3
+      "title": "Legkevesebb 19 ember halt meg egy öngyilkos merényletben egy pakisztáni temetésen",
+      "summary": "Brutális robbantás rázta meg a gyászoló tömeget Pakisztánban. A terrortámadásnak számos áldozata van.",
+      "importance": 4
     },
     {
-      "title": "Las Vegasnak is lesz NBA-csapata",
-      "summary": "Hivatalossá vált, hogy a kosárlabda-bajnokság új franchise-zal bővül a szerencsejáték fővárosában.",
-      "importance": 2
+      "title": "Súlyos viharok okoztak kaotikus állapotokat és áradásokat az Egyesült Államokban",
+      "summary": "A rendkívüli időjárás miatt tömeges járatkésések és törlések nehezítik a közlekedést. Több régióban árvízre figyelmeztetnek a hatóságok.",
+      "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Sam Altman új szövetségi ügynökség felállítását javasolja",
-      "summary": "Az OpenAI vezetője szerint az MI-biztonság garantálása állami szintű, kiemelt figyelmet és intézményt követel.",
+      "title": "Betiltják a Meta okosszemüvegeinek eladását Hollandiában a rejtett kamerák miatt",
+      "summary": "Egy holland bíróság határozata alapján a magánsziget megsértése miatt nem árusíthatók tovább a Meta eszközei. A tiltás a nyilvános adatvédelem védelmét célozza.",
       "importance": 5
     },
     {
-      "title": "Hatalmas ugrás a kibertámadásokban a felhőszolgáltatóknál",
-      "summary": "A Cloudflare 3000%-os növekedésről számolt be a decemberi incidensekben az elszabaduló mesterséges intelligenciás hackelés miatt.",
+      "title": "A SpaceX sikeresen visszagyűjtötte a Starshipet és a gyorsítófokozatot",
+      "summary": "Történelmi mérföldkőhöz érkezett a SpaceX, miután először sikerült egyszerre épségben visszahozni mindkét egységet. Ez a fejlesztés hatalmas lépés a teljesen újrahasznosítható rakéták felé.",
+      "importance": 5
+    },
+    {
+      "title": "A Roblox 75 millió dollárt fizet egy texasi gyermekbiztonsági per rendezésére",
+      "summary": "A népszerű platform komoly pénzügyi megállapodásra kényszerült a kiskorúak biztonságát érintő vádak miatt. Az eset ismét rávilágított az online terek szabályozásának fontosságára.",
       "importance": 4
     },
     {
-      "title": "A SpaceX első alkalommal kapta el együtt a Starshipet és az égőt",
-      "summary": "Történelmi mérföldkőhöz érkezett a űrvállalat a rakétakilövések újrahasznosításában.",
+      "title": "A Tesla kiszállította az első Cybercaböt egy magánügyfélnek",
+      "summary": "Megkezdődött a Tesla önvezető robotaxijainak piaci bevezetése az első hivatalos átadással. Az autonóm járművek új korszaka nyílhat meg ezzel a lépéssel.",
       "importance": 4
-    },
-    {
-      "title": "Fogyasztóvédelmi per indul a Roblox ellen",
-      "summary": "Az FTC amiatt perli a céget, mert állítólag félrevezették a szülőket a platform gyermekbiztonsági intézkedéseivel kapcsolatban.",
-      "importance": 3
-    },
-    {
-      "title": "Tesla kiszállította az első Cybercabeket",
-      "summary": "Egy magánügyfélhez is megérkezett a teljesen önvezető, kormány és pedálok nélküli jármű első példánya.",
-      "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Robotikus távműtét hidal át kontinenseket",
-      "summary": "A Nature beszámolója szerint a technológia lehetővé teszi, hogy sebészek hatalmas távolságokból hajtsanak végre beavatkozásokat.",
+      "title": "Az AI által generált, nem létező hivatkozások szaporodnak a tudományos cikkekben",
+      "summary": "Egyre több kutatás hivatkozik olyan tanulmányokra, amelyek a valóságban nem is léteznek. A szakértők szerint a mesterséges intelligencia felelős ezért a kibontakozó problémáért.",
       "importance": 5
     },
     {
-      "title": "Mesterséges intelligencia mutatja ki a magas vérnyomást okosórák alapján",
-      "summary": "Új módszert fejlesztettek ki, amely az okosórák jeleiből képes következtetni a szív- és érrendszeri problémákra.",
+      "title": "A klímaváltozás miatt egyre több felhő képződik éjszaka, ami fokozza a globális felmelegedést",
+      "summary": "Kutatók rámutattak, hogy az éjszakai felhőzet növekedése visszatartja a hőt a Föld légkörében. Ez a folyamat tovább gyorsíthatja a klímaváltozást.",
       "importance": 4
     },
     {
-      "title": "Klíímaváltozás: több felhő képződik éjszaka",
-      "summary": "A jelenség tovább erősíti és gyorsítja a globális felmelegedési folyamatokat a kutatók legfrissebb mérései szerint.",
-      "importance": 3
+      "title": "Az okosóra jelei alapján is képes az AI kiszűrni a magas vérnyomást",
+      "summary": "Újabb áttörést értek el az egészségügyi diagnosztikában a viselhető eszközök és a mesterséges intelligencia ötvözésével. A technológia korai felismerést tehet lehetővé.",
+      "importance": 4
     },
     {
-      "title": "Nem létező cikkekre hivatkoznak a kutatók az MI miatt",
-      "summary": "Aggasztó tendencia terjed a tudományos életben, mivel a mesterséges intelligencia által generált hallucinációk bekerülnek a hivatkozásokba.",
+      "title": "Dél-kínai barlangokban talált ősi fogak egy eddig ismeretlen hominid vonalhoz tartoznak",
+      "summary": "Az antropológiai felfedezés tovább árnyalja az emberi evolúció történetét. A leletek olyan ősi populációra utalnak, amelyet eddig nem sikerült besorolni.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Hivatalos: Las Vegas NBA-csapatot kap",
-      "summary": "A ligabővítés keretében a jövőben új csapattal gazdagodik az észak-amerikai profi kosárlabda-bajnokság.",
+      "title": "Las Vegasnak is lesz hivatalos NBA-csapata",
+      "summary": "Hosszú tervezés után eldőlt, hogy Las Vegas új kosárlabdacsapatot kap a ligában. A döntés tovább növeli a város sportéletének jelentőségét.",
       "importance": 4
+    },
+    {
+      "title": "Tagadja az UEFA, hogy negyedik európai kupasorozat elindítására készülne",
+      "summary": "A szövetség hivatalos közleményben cáfolta a sajtóban megjelent híreket egy újabb nemzetközi sorozatról. Jelenleg nem tervezik a versenynaptár további bővítését.",
+      "importance": 3
+    },
+    {
+      "title": "Elhunyt sportolókra és emlékezetes pillanatokra emlékeznek az év végén",
+      "summary": "A sportvilág a 2026-os esztendő legfontosabb eseményeit és távozó legendáit búcsúztatja. Az év végi összefoglalók a leginkább megható pillanatokat idézik fel.",
+      "importance": 2
+    },
+    {
+      "title": "Izgalmas karácsonyi rejtvényekkel és kihívásokkal várja a szurkolókat a BBC Sport",
+      "summary": "Ünnepi sportkvízekkel és keresztrejtvényekkel szórakoztatják a rajongókat az ünnepek alatt. A tartalmak népszerű időtöltést biztosítanak a sportkedvelőknek.",
+      "importance": 1
     }
   ]
 }

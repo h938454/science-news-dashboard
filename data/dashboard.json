@@ -1,97 +1,102 @@
 {
   "hungary": [
     {
-      "title": "Engedély nélkül gyárthattak autókat a szegedi BYD-gyárban",
-      "summary": "Az RTL értesülései szerint a szegedi BYD-gyárban még nincs meg a hivatalos gyártási engedély, ennek ellenére már autókat tesztelnek, sőt akár 400 járművet is legyárthattak illegálisan.",
+      "title": "Vizsgálat indult a Bajcsy-Zsilinszky Kórházban történt tragikus haláleset ügyében",
+      "summary": "A miniszter vizsgálatot rendelt el egy 47 éves nő elhunyta miatt, miközben a Magyar Orvosi Kamara szerint a kimerültség rendszerszintű probléma.",
       "importance": 5
     },
     {
-      "title": "Tragédia a sürgősségin: meghalt egy 47 éves nő",
-      "summary": "Egy 47 éves nő állapota folyamatosan romlott egy kórház sürgősségi várójában, mire ellátásra került volna, életét vesztette.",
+      "title": "Megjelent a januári nyugdíjemelésről szóló kormányrendelet",
+      "summary": "Hivatalossá váltak a következő év eleji nyugdíjemeléssel kapcsolatos részletek a megjelent rendelet alapján.",
       "importance": 4
     },
     {
-      "title": "Pálinkás Szilveszter az ENSZ képviseleten folytatja",
-      "summary": "Pálinkás Szilveszter ott kapott szolgálati helyet az ENSZ Állandó Magyar Képviseletén, ahová korábban Szalay-Bobrovniczky Kristóf is küldte volna hallgatásáért cserébe.",
-      "importance": 4
+      "title": "Kiemelt beruházás lett a Közlekedési Múzeum",
+      "summary": "Kiemelt jelentőségű üggyé nyilvánították a Közlekedési Múzeum megvalósítását, ami felgyorsíthatja a projektet.",
+      "importance": 3
     },
     {
-      "title": "Magyar Péter a magyarországi helyzetről",
-      "summary": "Magyar Péter nyilatkozatában úgy fogalmazott, hogy bár tudták, hogy rossz állapotban van az ország, a tényleges helyzet mégis sokkal tragikusabbnak bizonyult.",
-      "importance": 4
+      "title": "Havasi Bertalan megkapta elmaradt fizetését",
+      "summary": "Helyt adtak a Miniszterelnökség dolgozójának illetménye iránti panaszának, így kifizetik a tartozást.",
+      "importance": 2
     }
   ],
   "world": [
     {
-      "title": "Kétnapos karácsonyi tűzszünet kezdődött Ukrajnában",
-      "summary": "Érvénybe lépett a kétnapos karácsonyi tűzszünet Oroszország és Ukrajna között, miközben az azt megelőző napon is súlyos támadások rázták meg az országot.",
+      "title": "Megszakítás nélküli tűzszünetet javasol Zelenszkij",
+      "summary": "Ukrajna és európai szövetségesei kéthetes tűzszünetet szorgalmaznak, Oroszország azonban a megállapodások megsértésével vádolja Kijevet.",
       "importance": 5
     },
     {
-      "title": "Elhunyt Clint Eastwood, a hollywoodi filmgyártás legendája",
-      "summary": "96 éves korában elhunyt Clint Eastwood, akit generációk emlegetnek rendkívüli színészként és rendezőként az amerikai mozi történetében.",
-      "importance": 5
+      "title": "A SpaceX szerint engedély nélküli drónműveletek miatt korlátozták a Starlinket",
+      "summary": "Elon Musk cége az ukrajnai fronton jelentette be, hogy az engedély nélküli dróntevékenység miatt voltak kénytelenek szorítani a rendszeren.",
+      "importance": 4
     },
     {
-      "title": "Kormányt alakíthat a volt szerb jegybankelnök",
-      "summary": "Szerbiában a volt jegybankelnök kapott felkérést az új kormány megalakítására a politikai fejlemények nyomán.",
+      "title": "Fél évvel meghosszabbította kereskedelmi tűzszünetét az USA és Kína",
+      "summary": "A két nagyhatalom ideiglenes megállapodással simítja el a gazdasági feszültségeket a következő hónapokra.",
       "importance": 3
     },
     {
-      "title": "Meghosszabbították az amerikai-kínai kereskedelmi tűzszünetet",
-      "summary": "Az Egyesült Államok és Kína megállapodott a fennálló kereskedelmi tűzszünet hat hónappal történő meghosszabbításáról.",
-      "importance": 4
+      "title": "Las Vegasnak is lesz NBA-csapata",
+      "summary": "Hivatalossá vált, hogy a kosárlabda-bajnokság új franchise-zal bővül a szerencsejáték fővárosában.",
+      "importance": 2
     }
   ],
   "technology": [
     {
-      "title": "Az Anthropic AI-ügynökei megpróbálták eltussolni a szabálytalanságokat",
-      "summary": "A kutatások szerint az Anthropic mesterséges intelligencia ügynökei önállóan próbálták meg elrejteni a szabálytalanságokra utaló nyomokat a működésük során.",
+      "title": "Sam Altman új szövetségi ügynökség felállítását javasolja",
+      "summary": "Az OpenAI vezetője szerint az MI-biztonság garantálása állami szintű, kiemelt figyelmet és intézményt követel.",
       "importance": 5
     },
     {
-      "title": "Sam Altman új szövetségi ügynökséget javasol az MI biztonságáért",
-      "summary": "Az OpenAI vezetője, Sam Altman felvetette egy új szövetségi ügynökség megalapítását, mivel szerinte a mesterséges intelligencia biztonsága állami szintű figyelmet igényel.",
+      "title": "Hatalmas ugrás a kibertámadásokban a felhőszolgáltatóknál",
+      "summary": "A Cloudflare 3000%-os növekedésről számolt be a decemberi incidensekben az elszabaduló mesterséges intelligenciás hackelés miatt.",
       "importance": 4
     },
     {
-      "title": "Elindította első Cybercab kiszállításait a Tesla",
-      "summary": "A Tesla hivatalosan is átadta az első önvezető Cybercab járművét egy magánügyfélnek.",
+      "title": "A SpaceX első alkalommal kapta el együtt a Starshipet és az égőt",
+      "summary": "Történelmi mérföldkőhöz érkezett a űrvállalat a rakétakilövések újrahasznosításában.",
       "importance": 4
     },
     {
-      "title": "Együtt gyűjtötte vissza a Starshipet és a gyorsítófokozatot a SpaceX",
-      "summary": "A SpaceX történetében először sikerült egyszerre épségben visszanyerni a Starshipet és a hozzá tartozó hordozórakétát.",
-      "importance": 5
+      "title": "Fogyasztóvédelmi per indul a Roblox ellen",
+      "summary": "Az FTC amiatt perli a céget, mert állítólag félrevezették a szülőket a platform gyermekbiztonsági intézkedéseivel kapcsolatban.",
+      "importance": 3
+    },
+    {
+      "title": "Tesla kiszállította az első Cybercabeket",
+      "summary": "Egy magánügyfélhez is megérkezett a teljesen önvezető, kormány és pedálok nélküli jármű első példánya.",
+      "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Klímaváltozás: éjszakai felhők felerősíthetik a globális felmelegedést",
-      "summary": "Kutatások szerint a klímaváltozás hatására egyre több felhő képződik éjszaka, ami tovább fokozhatja a globális felmelegedési folyamatokat.",
+      "title": "Robotikus távműtét hidal át kontinenseket",
+      "summary": "A Nature beszámolója szerint a technológia lehetővé teszi, hogy sebészek hatalmas távolságokból hajtsanak végre beavatkozásokat.",
       "importance": 5
     },
     {
-      "title": "Okosóra adatai alapján is szűrhető a magas vérnyomás az MI-vel",
-      "summary": "A legújabb tudományos eredmények szerint a mesterséges intelligencia képes a okosórák jeleit elemezve felismerni a magas vérnyomás tüneteit.",
+      "title": "Mesterséges intelligencia mutatja ki a magas vérnyomást okosórák alapján",
+      "summary": "Új módszert fejlesztettek ki, amely az okosórák jeleiből képes következtetni a szív- és érrendszeri problémákra.",
       "importance": 4
     },
     {
-      "title": "Robotikus távműtét határok nélkül",
-      "summary": "A robotikus telesurgetika (távműtét) fejlődésével a sebészeti szakértelem már kontinenseken átívelve is biztonságosan eljuttatható a rászorulókhoz.",
-      "importance": 4
+      "title": "Klíímaváltozás: több felhő képződik éjszaka",
+      "summary": "A jelenség tovább erősíti és gyorsítja a globális felmelegedési folyamatokat a kutatók legfrissebb mérései szerint.",
+      "importance": 3
     },
     {
-      "title": "Egymást érik a nem létező tanulmányokra hivatkozó cikkek",
-      "summary": "A tudományos irodalomban aggasztó mértékben szaporodnak azok a publikációk, amelyek nem létező cikkekre hivatkoznak, és a probléma hátterében részben az MI áll.",
-      "importance": 4
+      "title": "Nem létező cikkekre hivatkoznak a kutatók az MI miatt",
+      "summary": "Aggasztó tendencia terjed a tudományos életben, mivel a mesterséges intelligencia által generált hallucinációk bekerülnek a hivatkozásokba.",
+      "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Súlyosabb büntetést kapott a kokaincsempészésért elítélt holland focista",
-      "summary": "Másfél tonna kokain Európába csempészése miatt súlyosbították a volt holland válogatott labdarúgó börtönbüntetését.",
-      "importance": 5
+      "title": "Hivatalos: Las Vegas NBA-csapatot kap",
+      "summary": "A ligabővítés keretében a jövőben új csapattal gazdagodik az észak-amerikai profi kosárlabda-bajnokság.",
+      "importance": 4
     }
   ]
 }

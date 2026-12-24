@@ -1,235 +1,311 @@
 {
-  "Telex": [],
+  "Telex": [
+    {
+      "title": "Hegedűs D. Géza: Ennek a műnek maga a Teremtő diktálta le a vázlatát",
+      "link": "https://telex.hu/karakter/konyvespolc/2026/12/24/hegedus-d-geza-eletem-konyve-thomas-mann",
+      "summary": "Thomas Mann az emberiség felnövéstörténetét mesélte el a József és testvéreiben. A nemzet színésze számára ez a tetralógia példátlan erővel mutatja meg, hogy menedék, szellemi és érzéki örömforrás az olvasás."
+    },
+    {
+      "title": "Van, ami nem változik – Gulyás Gergely posztolta A karácsonyi fotót",
+      "link": "https://telex.hu/zacc/2026/12/24/van-ami-nem-valtozik-gulyas-gergely-es-a-karacsonyfaja",
+      "summary": "Ismét díszítésre váró fenyőfa mellett kívánt áldott karácsonyt a Fidesz volt frakcióvezetője."
+    },
+    {
+      "title": "Helyt adtak Havasi Bertalan illetménye iránti panaszának",
+      "link": "https://telex.hu/belfold/2026/12/24/helyt-adtak-havasi-bertalan-panaszanak",
+      "summary": "De elutasították a jogviszonya érdemtelenség miatti megszüntetése ellen benyújtott panaszát. A Miniszterelnökség szerint egyik döntés sem jogerős."
+    },
+    {
+      "title": "Két Budapestre tartó Wizz Air géppel is probléma volt éjjel",
+      "link": "https://telex.hu/belfold/2026/12/24/wizzair-jaratok-tenerife-lisszabon-technikai-problema",
+      "summary": "A légitársaság cseregépet küldött Malagába, így mindenki hazaérhet karácsonyra."
+    },
+    {
+      "title": "A World of Warcraft most már tényleg örök",
+      "link": "https://telex.hu/after/2026/12/24/microsoft-activision-blizzard-world-of-warcraft-forever-videojatek-teszt-mmorpg",
+      "summary": "A Blizzard a sok rajongói kísérlet után hivatalosan is újragondolta a World of Warcraftot, és megnézte, milyen lett volna, ha 2004-ben másmerre indulnak el vele. Ez a Forever, ami úgy is teljesen beszippantott, hogy 200 óra után sem vagyok benne biztos, hogy nekem készült."
+    },
+    {
+      "title": "Kiemelt jelentőségű üggyé nyilvánították a Közlekedési Múzeum megvalósítását",
+      "link": "https://telex.hu/gazdasag/2026/12/24/kiemelt-beruhazassa-nyilvanitottak-a-kozlekedesi-muzeumot",
+      "summary": "Megjelent a Magyar Közlönyben az erről szóló kormányrendelet."
+    },
+    {
+      "title": "Megszakítás nélküli, kéthetes tűzszünetet javasol Zelenszkij",
+      "link": "https://telex.hu/kulfold/2026/12/24/volodimir-zelenszkij-ukrajna-haboru-oroszorszag-kethetes-tuzszunet",
+      "summary": "Szerinte jobb lenne, ha a tűzszünet után nem térnénk vissza a háborúhoz, de Moszkva máris a fegyverszünet megsértésével vádolja az ukránokat."
+    },
+    {
+      "title": "A SpaceX azt állítja, hogy engedély nélküli dróntevékenység miatt korlátozta a Starlinket Ukrajnában",
+      "link": "https://telex.hu/kulfold/2026/12/24/a-spacex-azt-allitja-hogy-engedely-nelkuli-drontevekenyseg-miatt-korlatozta-a-starlinket-ukrajnaban",
+      "summary": "Ukrajna a sebességkorlátozások bevezetése előtt nem kapott semmilyen jelzést arról, hogy a rendszereket nem megfelelően használják."
+    },
+    {
+      "title": "Hogyan adakozzunk online, hogy a pénzünk ne a csalókhoz kerüljön? (x)",
+      "link": "https://telex.hu/g7/pr-cikk/2026/12/24/par-kattintas-es-mar-segitettunk-is-igy-adakozhatunk-online-ugy-hogy-a-penz-ne-a-csalokhoz-keruljon-x",
+      "summary": "Egyre kevesebben hordanak készpénzt, ezért egyre többen kártyával vagy telefonnal adakoznak."
+    },
+    {
+      "title": "A közös étkezések boldoggá és egészségesebbé tesznek minket, ha közben békén hagyjuk egymást",
+      "link": "https://telex.hu/techtud/2026/12/24/a-kozos-etkezesek-pszichologiaja",
+      "summary": "Egyre többet eszünk egyedül, a családok egyre ritkábban gyűlnek össze esténként közösen vacsorázni, alig találkoznak és keveset tudnak egymásról. Miért fontosak a közös étkezések és hogyan válhatnak mégis stresszforrássá?"
+    },
+    {
+      "title": "Megjelent a nyugdíjemelésről szóló rendelet",
+      "link": "https://telex.hu/gazdasag/2026/12/24/nyugdijemeles-rendelet-magyar-kozlony-2027",
+      "summary": "Azt is rögzítették, hogy a rokkantsági járadék havi összege január 1-jétől 65 835 forint."
+    },
+    {
+      "title": "Arte: Is 2027 the year Europe abandons Ukraine?",
+      "link": "https://telex.hu/english/2026/12/24/arte-ukraine-war-eu-support",
+      "summary": "EU member states can’t agree on what financial aid to give the country, and this disunity is playing into Moscow’s hands."
+    },
+    {
+      "title": "Arte: Ki fogja jövőre támogatni Ukrajnát?",
+      "link": "https://telex.hu/kulfold/2026/12/24/arte-ukrajna-tamogatas-eu-orosz-ukran-haboru",
+      "summary": "2027-ben Európa-szerte választások jönnek, és a jobboldali, szélsőjobboldali pártok erősödése csökkentheti a segélycsomagot."
+    },
+    {
+      "title": "Magyar Orvosi Kamara: A kimerültség és a figyelemhiány nem egyéni hiba, hanem a rendszerbe kódolt alapvető jelenség",
+      "link": "https://telex.hu/belfold/2026/12/24/magyar-orvosi-kamara-reakcio-bajcsy-zsilinszky-korhazban-tortent-tragedia",
+      "summary": "A MOK szerint az egyéni felelősség mellett konkrét, számon kérhető megoldásokat is meg kell nevezni a Bajcsy-Zsilinszky Kórházban történt tragédia ügyében."
+    },
+    {
+      "title": "Egy nő több mint harminc éven át minden télen szinte hibernált állapota került",
+      "link": "https://telex.hu/techtud/2026/12/24/egy-no-tobb-mint-harminc-even-at-minden-telen-szinte-hibernalt-allapota-kerult",
+      "summary": "Egy az agyában jelen lévő vegyület miatt olyan alacsonyra süllyedt a testhőmérséklete, hogy abba a legtöbben belehalnának."
+    }
+  ],
   "Portfolio": [],
   "444": [
     {
-      "title": "Ruff Bálint: Én vagyok Bohár Dani minisztere is, úgy is, hogy ha gyűlöl",
-      "link": "https://444.hu/2026/12/23/ruff-balint-en-vagyok-bohar-dani-minisztere-is-ugy-is-hogy-ha-gyulol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Arról is beszélt egy interjúban, hogy Orbán „telibe röhögte” a globális felmelegedés gondolatát és ő döntötte el, hogy minden hatéves gyerek iskolaérett."
+      "title": "Gulyás Gergely idén is hálós fenyőfás szelfivel kíván boldog karácsonyt",
+      "link": "https://444.hu/2026/12/24/gulyas-gergely-iden-is-halos-fenyofas-szelfivel-kivan-boldog-karacsonyt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "„Van, ami nem változik.”"
     },
     {
-      "title": "Akár 400 autót is gyárthattak engedély nélkül a szegedi BYD-gyárban",
-      "link": "https://444.hu/2026/12/23/akar-400-autot-is-gyarthattak-engedely-nelkul-a-szegedi-byd-gyarbaj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Látványos munka folyik a félkész gyárban, de a kormányhivatal szerint nincs engedélyük ilyesmire."
+      "title": "Karácsonyi ételosztás a város szívében",
+      "link": "https://444.hu/2026/12/24/karacsonyi-etelosztas-a-varos-sziveben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "A Krisna-hívők idén már 38. alkalommal szerveznek karácsonyi ételosztást, ezúttal a Merlin épületében várják a rászorulókat december 24. és 26. között. Naponta mintegy ezer embernek jut meleg ebéd és ünnepi élelmiszercsomag."
     },
     {
-      "title": "A sürgősségi várójában lett egyre rosszabbul, majd meghalt egy 47 éves nő",
-      "link": "https://444.hu/2026/12/23/a-surgossegi-varojaban-lett-egyre-rosszabbul-majd-meghalt-egy-47-eves-no?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Az RTL szerint a rendőrség is vizsgálja, mi történt a nővel a budapesti Bajcsy-Zsilinszky Kórházban."
+      "title": "Kötelezték a Miniszterelnökséget, hogy fizesse ki Havasi Bertalan elmaradt fizetését",
+      "link": "https://444.hu/2026/12/24/koteleztek-a-miniszterelnokseget-hogy-fizesse-ki-havasi-bertalan-elmaradt-fizeteset?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "A Fidesz szerint a Közszolgálati Döntőbizottság háromhavi pénzt és késedelmi kamatot ítélt meg a májusban kirúgott helyettes államtitkárnak."
     },
     {
-      "title": "„Ez a te műsorod, nem az enyém” – így interjúztatják Magyar Pétert Magyar Péter testvérének stúdiójában",
-      "link": "https://444.hu/2026/12/23/ez-a-te-musorod-nem-az-enyem-igy-interjuztatjak-magyar-petert-magyar-peter-testverenek-studiojaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A feltűnően barátságos Kéri Lászlónál értékelt évet Magyar Péter, aki „lehet, hogy szeretne ember maradni”, és „rohadt sok munka” neki ennyit facebookozni."
+      "title": "Megjelent a januári nyugdíjemelésről szóló kormányrendelet",
+      "link": "https://444.hu/2026/12/24/megjelent-a-januari-nyugdijemelesrol-szolo-kormanyrendelet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "A kormány szigorította a harmadik országbeli munkavállalók foglalkoztatásának feltételeit is."
     },
     {
-      "title": "19-en haltak meg orosz támadásokban Ukrajnában egy nappal a karácsonyi tűzszünet előtt",
-      "link": "https://444.hu/2026/12/23/19-en-haltak-meg-orosz-tamadasokban-ukrajnaban-egy-nappal-a-karacsonyi-tuzszunet-elott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A Nemzetközi Vöröskereszt kijevi központját is eltalálták."
+      "title": "Harry Potter visszatér, minden korábbinál részletesebben mesélik el a varázsvilág történetét",
+      "link": "https://444.hu/jo/2026/12/24/harry-potter-visszater-minden-korabbinal-reszletesebben-meselik-el-a-varazsvilag-tortenetet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Az HBO-n december 25-én mutatják be az első könyvből készült új sorozat első két epizódját, az alkotók pedig azt ígérik, hogy a könyveknek olyan részleteit is megismerhetjük, amikre a filmekben nem jutott idő. A legnagyobb kérdés az, hogy tud-e újat mutatni azoknak, akik az eredeti filmeken nőttek fel."
     },
     {
-      "title": "Popkult különkiadás, 1. rész: Az év filmjei",
-      "link": "https://444.hu/2026/12/23/popkult-kulonkiadas-1-resz-az-ev-filmjei?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Rendhagyó popkulturális évzáró podcast-minisorozattal jelentkezünk: az első részben az év minőségi szuperfilmjeiről és Hollywood két csúcsrendezőjéről is beszélgettünk. A stúdióban Jelinek Anna, Benics Márk, Herczeg Márk és Plankó Gergő, akik személyes ajánlásokkal is készültek idei kedvenceikből."
+      "title": "Orvosi kamara a Bajcsy-ban történt tragédiáról: A kimerültség és a figyelemhiány a rendszerbe kódolt jelenséggé vált",
+      "link": "https://444.hu/2026/12/24/orvosi-kamara-a-bajcsy-ban-tortent-tragediarol-a-kimerultseg-es-a-figyelemhiany-a-rendszerbe-kodolt-jelensegge-valt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "A MOK átlátható és teljes körű vizsgálatot sürget az ügyben, de arra is figyelmeztet, hogy a magyar egészségügy az évtizedes elhanyagolás miatt egy kivéreztetett, a dolgozóit felőrlő rendszerré vált."
     },
     {
-      "title": "Pálinkás Szilveszter ott fog szolgálni, ahova Szalay-Bobrovniczky is küldte volna a hallgatásáért cserébe",
-      "link": "https://444.hu/2026/12/23/palinkas-szilveszter-ott-fog-szolgalni-ahova-szalay-bobrovniczky-is-kuldte-volna-a-hallgatasaert-cserebe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Az ENSZ Állandó Magyar Képviseletén lett katonai képviselő-helyettes."
+      "title": "Magyar Péter: Különböző véleménnyel is lehetünk egymást szerető családtagok",
+      "link": "https://444.hu/2026/12/24/magyar-peter-kulonbozo-velemennyel-is-lehetunk-egymast-szereto-csaladtagok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Karácsonyi üzenetében a miniszterelnök az elmúlt évek megosztottsága után több türelmet és megértést kívánt a családoknak."
     },
     {
-      "title": "Náci szimpatizáns fiatal késelt meg három embert egy német iskolában",
-      "link": "https://444.hu/2026/12/23/naci-szimpatizans-fiatal-keselt-meg-harom-embert-egy-nemet-iskolaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Horogkereszt és SS-rúnák voltak a késére vésve."
+      "title": "„Készen a 2027-es terveink és céljaink elérésére” – karácsonyi politikai összegzéssel jelentkezett Orbán Viktor, aki szerint zárul az olló kormány és ellenzék között",
+      "link": "https://444.hu/2026/12/24/keszen-a-2027-es-terveink-es-celjaink-eleresere-karacsonyi-politikai-osszegzessel-jelentkezett-orban-viktor-aki-szerint-zarul-az-ollo-kormany-es-ellenzek-kozott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "„Ezt a rettenetes, egész Európánkat gyötrő elviselhetetlen feszültséget csak egy magasabb rendű ítélet oldhatja fel, egyetlen dolgunk van: álljunk készen a fogadására” – írta az újkommunistázó, ÁVH-zó, multi-kormányozó volt miniszterelnök."
     },
     {
-      "title": "Karácsony karácsonykor egy régi karácsonyon elmélkedik, amikor a Gyorskocsi utcában elmélkedett az arányos választási rendszerről",
-      "link": "https://444.hu/2026/12/23/karacsony-karacsonykor-egy-regi-karacsonyon-elmelkedik-amikor-a-gyorskocsi-utcaban-elmelkedett-az-aranyos-valasztasi-rendszerrol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "„Az országnak és a Tiszának is az az érdeke, hogy egy arányosabb választási rendszer hozzájáruljon a politikai sokszínűség helyreállításához” – vonja le végül a következtetést."
+      "title": "A SpaceX szerint engedély nélküli drónműveletek miatt korlátozták a Starlinket Ukrajnában",
+      "link": "https://444.hu/2026/12/24/a-spacex-szerint-engedely-nelkuli-dronmuveletek-miatt-korlatoztak-a-starlinket-ukrajnaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Elon Musk októberben még tagadta, hogy köze lenne az ukránok számára kulcsfontosságú szolgáltatás lassításához, és arra utalt, hogy a korlátozás mögött a Pentagon állhat."
     },
     {
-      "title": "Nyolc évet kapott a kokaincsempész holland focista",
-      "link": "https://444.hu/2026/12/23/nyolc-evet-kapott-a-kokaincsempesz-holland-focista?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Quincy Promes több mint 1300 kiló kábítószer behozatalában segédkezett."
+      "title": "Szar dolgok és Joulupukki",
+      "link": "https://444.hu/2026/12/24/szar-dolgok-es-joulupukki?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Az elnyűhetetlen cowboy nekrológja. A legrosszabb karácsonyi mozik. Borzalmas dekorációk. Itt a 444 napindító hírlevele."
     },
     {
-      "title": "Először lőj, aztán színészkedj!",
-      "link": "https://444.hu/2026/12/23/eloszor-loj-aztan-szineszkedj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Clint Eastwood, Hollywood elnyűhetetlen, bár lovakra allergiás cowboya több mint fél évszázadon keresztül ontotta magából a mesterműveket. Színészként és rendezőként külön-külön is olyan karriert futott be, amire bármelyik kortársa büszke lehetett volna. 96 évet élt, haláláig sem hagyta abba."
+      "title": "Las Vegasnak is lesz NBA-csapata",
+      "link": "https://444.hu/2026/12/24/las-vegasnak-is-lesz-nba-csapata?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Több mint húsz év után bővül az észak-amerikai profi kosárlabdaliga, az új klub mögött a Walmart-örökös Nancy Laurie és férje áll."
     },
     {
-      "title": "Az Anthropic AI-t fejlesztő AI-ágensei megpróbálják eltussolni a szabálytalanságokra utaló nyomokat",
-      "link": "https://444.hu/2026/12/23/az-anthropic-ai-t-fejleszto-ai-agensei-megprobaljak-eltussolni-a-szabalytalansagokra-utalo-nyomokat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A Claude-ot fejlesztő cég széleskörű hozzáférést biztosított kutatóknak, akik aggasztó dolgokat találtak."
+      "title": "Tyúkól #76 – Stresszmentes karácsony? Az mi?",
+      "link": "https://444.hu/2026/12/24/tyukol-76-stresszmentes-karacsony-az-mi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Ha még nem repedt fel a bejgli, akkor azért, ha már elégetted a főfogást, akkor meg azért hallgasd meg ezt az ünnepi stresszt oldani igyekvő Tyúkólt! Igen, van benne egy 10 perces hangtálfürdő!"
     },
     {
-      "title": "Orbán Krisztián: Elkezdődött a kijózanodás az illiberalizmusból [ingyenes verzió]",
-      "link": "https://444.hu/2026/12/23/orban-krisztian-elkezdodott-a-kijozanodas-az-illiberalizmusbol-ingyenes-verzio?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "Orbánnak végleg vége, a Tisza rendszerváltása jól halad nincsenek elvtelen kompromisszumok - mondta Orbán Krisztián a bigUP! évzáró adásában. Kínára még mindig nincs válasza a Nyugatnak, Putyinnak pedig érdeke második frontot nyitni a Baltikumban."
+      "title": "Hegedűs: Vizsgálat indult a Bajcsy-Zsilinszky Kórházban történt tragikus haláleset ügyében",
+      "link": "https://444.hu/2026/12/24/hegedus-vizsgalat-indult-a-bajcsy-zsilinszky-korhazban-tortent-tragikus-halaleset-ugyeben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "A miniszter szerint a vizsgálat a beteg teljes ellátási útját és a tragédiához vezető valamennyi körülményt feltárja."
     },
     {
-      "title": "Szökött férfit keres a rendőrség",
-      "link": "https://444.hu/2026/12/23/szokott-ferfit-keres-a-rendorseg?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "A Fejér Megyei Rendőr-főkapitányság az állampolgárok segítségét kéri Sándor Renátó Tibor megtalálásában."
+      "title": "Beszarsz, milyen fénydekorációkkal ünneplik a karácsonyt a magyarok!",
+      "link": "https://444.hu/2026/12/24/beszarsz-milyen-fenydekoraciokkal-unneplik-a-karacsonyt-a-magyarok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Fénysorba bugyolált világháborús emlékművek, fényladák, szarvasokkal telezsúfolt kertek és metafizikai giccs. Ízlésházmester olvasóink segítségével szedtük össze a leggiccsesebb, legborzalmasabb karácsonyi fénydekorációkat."
     },
     {
-      "title": "Katonai drónt lőtt le egy vadászgép a finn légtérben",
-      "link": "https://444.hu/2026/12/23/katonai-dront-lott-le-egy-vadaszgep-a-finn-legterben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "summary": "„A mai nap újabb bizonyítéka volt annak, hogy mindenkor éberek és felkészültek maradunk” – mondta a finn elnök."
+      "title": "Joulupukki ft. Korvatunturi, azaz hogy került a finnek Mikulása a finn-orosz határra?",
+      "link": "https://444.hu/2026/12/24/joulupukki-ft-korvatunturi-azaz-hogy-kerult-a-finnek-mikulasa-a-finn-orosz-hatarra?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "summary": "Miért él pont egy szinte megközelíthetetlen, a finn-orosz határnál fekvő dombon Joulupukki, a finnek Mikulása? A Lappföldön megszerzett tudásomat közszolgálat jelleggel közkinccsé teszem."
     }
   ],
   "HVG": [
     {
-      "title": "Kanadai diplomáciai épületet ért orosz dróncsapás Kijevben",
-      "link": "https://hvg.hu/vilag/20261223_orosz-ukran-haboru-kijev-droncsapas-kanada-diplomaciai-szallashely",
-      "summary": "A kanadai külügyminiszter bekérette az ottawai orosz nagykövetet."
+      "title": "Oroszország szerint ők tartják a karácsonyi tűzszünetet, de Ukrajna már több mint 300-szor megsértette",
+      "link": "https://hvg.hu/vilag/20261224_orosz-ukran-haboru-karacsonyi-tuzszunet-megsertese",
+      "summary": "A szerdai orosz csapások áldozatainak száma mindeközben 14-re nőtt Ukrajnában, és ezrek maradtak áramellátás nélkül szentestére."
     },
     {
-      "title": "Volt jegybankelnök alakíthat kormányt Szerbiában",
-      "link": "https://hvg.hu/vilag/20261223_szerbia-kormanyalakitas-sejan-soskic-volt-jegybankelnok",
-      "summary": "Dejan Soskic szerint a január 7-i ortodox karácsony után megalakulhat az új szerb kormány."
+      "title": "Dübörög a hangfalból egy üzenet: új hangzást ígérnek a Samsung 2027-es soundbarjai",
+      "link": "https://hvg.hu/tudomany/20261224_samsung-soundbar-2027-modellek-ces",
+      "summary": "A Samsung a januári CES 2027 kiállítás elé időzítette jövő évi hangprojektor-kínálatának bemutatását. A termékcsalád élén a HW-Q1000J modell áll, amely speciális alsó hangcsatornákat vezet be."
     },
     {
-      "title": "RTL: Nincs gyártási engedélye a szegedi BYD-gyárnak, de már autókat tesztelnek",
-      "link": "https://hvg.hu/gazdasag/20261223_byd-szeged-gyar-kormanyhivatal-nincs-gyartasi-engedely",
-      "summary": "A csatorna úgy tudja, 300-400 autót már legyártottak az üzemben."
+      "title": "Előbb a NER-média, majd az ikonikus NER-cég ment csődbe, de lett új köztársasági elnökünk – 2026 Krónikája, 3. rész",
+      "link": "https://hvg.hu/360/20261224_hvg-2026-kronikaja-magyarorszag-3-resz",
+      "summary": "Az idén nyáron egyáltalán nem volt leállás a magyar politikában: beinduló fejlesztések, sorcserék az oktatásban, rehabilitált Iványiék. Négy részben foglaljuk össze 2026-ot, ez a nyár hazai története."
     },
     {
-      "title": "Ezt a nemzetközi kulturális hálózatot több mint 20 év alatt nem törte meg sem gazdasági, sem migrációs válság, sem kormányváltás",
-      "link": "https://hvg.hu/360/20261223_a-mu-tranzit-org-autonom-halozat-avantgard-kortars-vizualis-muveszet",
-      "summary": "Az Ausztriában, Csehországban, Magyarországon, Romániában és Szlovákiában működő autonóm kezdeményezések hálózata, a tranzit.org 2022-ben lett húszéves, idén pedig deklaráltan ‘húsz+’. Ezt megünneplendő a szervezet főbb aktorai december elején találkoztak Bécsben. Mi is ott voltunk, és beszélgettünk néhányukkal arról, hogy mi az, ami leginkább jellemzi ezt a sajátos kulturális hálózatot."
+      "title": "Mindenkinek, aki már túl van néhány kínos céges bulin",
+      "link": "https://hvg.hu/360/20261224_premium-hirlevelek-a-jovo-vallalata-od-partner-karacsony-unnep-ritus",
+      "summary": "És az idei céges karácsony, milyen volt?"
     },
     {
-      "title": "Biztonsági kamera rögzítette a japán földrengést, olyat láttak rajta a kutatók, amit még szinte sosem",
-      "link": "https://hvg.hu/tudomany/20261223_japan-foldrenges-video-kutatas-fold-elmozdulas-megfigyeles",
-      "summary": "Rendkívül ritka felvételhez jutottak a kutatók egy 6,8-as erősségű japán földmozgásról."
+      "title": "Megszakítás nélküli, két hétig tartó tűzszünetet javasol Zelenszkij",
+      "link": "https://hvg.hu/vilag/20261224_megszakitas-nelkuli-ket-hetig-tarto-tuzszunetet-javasol-zelenszkij",
+      "summary": "Az ukrán elnök azt is üzeni, még jobb lenne, ha a tűzszünet után nem kéne visszatérni a háborúhoz. Oroszország szerint ugyanakkor Ukrajna már meg is sértette a tűzszünetet."
     },
     {
-      "title": "Baka András aláírta a GVH-elnököt elmozdító törvényt",
-      "link": "https://hvg.hu/gazdasag/20261223_a-koztarsasagi-elnok-kihirdette-a-versenyhivatal-atalakitasarol-szolo-torvenyt",
-      "summary": "A köztársasági elnök a jövő évi költségvetést is aláírta. Összesen 16 új törvény jelent meg a szerda esti Magyar Közlönyben."
+      "title": "Fél évvel meghosszabbította kereskedelmi tűzszünetét az USA és Kína",
+      "link": "https://hvg.hu/vilag/20261224_usa-kina-vamhaboru-tuzszunet-hosszabbitas",
+      "summary": "Ez a kölcsönös agyonvámolás további halasztását jelenti, az viszont nem tiszta, mi lesz az AI-chipek kereskedelmének friss, szigorú korlátozásával, mely nagyon komoly globális következményekkel járhat, ha Trump szentesíti."
     },
     {
-      "title": "Szexháború, vámonkérés, lakásmaffia: mit rejt a HVG archívuma?",
-      "link": "https://hvg.hu/itthon/20261223_hvg-archivum-karacsony-lapszam-hetilap",
-      "summary": "Közel 50 évvel ezelőtt, 1979-ben jelent meg az első HVG hetilap, amelyet azóta több mint 2400 új lapszám követett. Megbecsülni is nehéz, hogy a majdnem fél évszázad során hány hírt dolgoztak fel az újságírók, hány riport, interjú, tudosítás készült. Van azonban egy hely, ahol a lap történelme megelevenedik, ez a HVG archívuma. Videónkban ellátogatunk az archívumba, ahol régi híreket elevenítünk fel, és beszélgetünk Puszta Dórával, aki az egykor 16 főt számláló dokumentációs csapat utolsó tagja lapunknál."
+      "title": "A Google véletlenül bevallotta, hogy tönkreteszi az internetet, majd gyorsan törölte is a bejegyzést",
+      "link": "https://hvg.hu/tudomany/20261224_google-cloud-blogbejegyzes-ai-overview",
+      "summary": "Az internetezés egyik fontos állomása a Google keresője. Amióta viszont már itt is mesterséges intelligencia dolgozik, megváltozott a keresés módja, ami meglehetősen hátrányosan érinti a weboldalakat. A Google egyik csapata tulajdonképpen beismerte ezt, pár nap múlva mégis eltűnt a bejegyzésük."
     },
     {
-      "title": "Magyar Péter: Tudtuk, hogy rossz állapotban van az ország, de a tényleges helyzet sokkal tragikusabb volt",
-      "link": "https://hvg.hu/itthon/20261223_magyar-peter-evertekelo-interju-kontroll-keri-laszlo",
-      "summary": "A miniszterelnök Kéri Lászlónak adott évértékelő interjút, érintve kormányzása eddigi nyolc hónapjának több pontját."
+      "title": "Economist: Magyar Péter felnő a feladathoz",
+      "link": "https://hvg.hu/360/20261224_economist-magyar-peter-felno-a-feladathoz",
+      "summary": "Erősen kezdett az új magyar kormányfő. Donald Trump kész túllépni Benjamin Netanjahun. Szétesőben van az iráni ellenállás, mégsincs kiút Amerikának a háborúból. Alig kap már fegyvert Észak-Koreától Vlagyimir Putyin, Clint Eastwood sokkal jobb elnök lett volna, mint Donald Trump. Nemzetközi lapszemle."
     },
     {
-      "title": "Előbbre hozták a francia elnökválasztást",
-      "link": "https://hvg.hu/vilag/20261223_elobbre-hoztak-a-francia-elnokvalasztast",
-      "summary": "Még áprilisban lemegy mindkét forduló, hogy ne folyjon össze a választás a május 1-jei felvonulásokra várható zavargásokkal."
+      "title": "Kiemelt beruházás lett a Közlekedési Múzeum",
+      "link": "https://hvg.hu/gazdasag/20261224_kiemelt-beruhazas-lett-a-kozlekedesi-muzeum",
+      "summary": "Egyedi szabályokat határozott meg a kormány, ezek már a folyamatban lévő eljárásokra is érvényesek."
     },
     {
-      "title": "Pálinkás Szilveszter munkába állt az ENSZ Állandó Magyar Képviseleten",
-      "link": "https://hvg.hu/itthon/20261223_palinkas-szilveszter-munkaba-allt-az-ensz-allando-magyar-kepviseleten",
-      "summary": "Katonai képviselő-helyettes beosztásban dolgozik a választási kampányban kitálaló honvéd."
+      "title": "Havasi Bertalan tetőteraszos ellenállása meghozta eredményét, pénzéhez jut",
+      "link": "https://hvg.hu/itthon/20261224_havasi-bertalan-tetoteraszos-ellenallasa-meghozta-eredmenyet-penzehez-jut",
+      "summary": "A Fidesz kommunikációs igazgatója megkapja a végkielégítését, vagyis a helyettes államtitkári illetményének háromhavi összegét, valamint kamatjait. Míg a távozó Orbán-kormány miniszterei felszólításra lemondtak a végkielégítésükről, Havasi személyesen szállt szembe Magyar Péterrel."
     },
     {
-      "title": "Megvan az engedély: itt az eddigi legerősebb fogyókúrás gyógyszer",
-      "link": "https://hvg.hu/tudomany/20261223_novo-nordisk-glemway-uj-fogyokuras-injekcio",
-      "summary": "Két hatóanyagot alkalmaz egyszerre a Glemway, a Novo Nordisk új fogyást segítő készítménye."
+      "title": "Magyar Péter az elmúlt évek megosztottsága után mindenkinek békét, türelmet és megértést kíván karácsonyra",
+      "link": "https://hvg.hu/itthon/20261224_magyar-peter-karacsonyi-jokivansag-video",
+      "summary": "A miniszterelnök ünnepi üzenetében azt kívánja, váljon újra természetessé, hogy különböző véleményű emberek is lehetnek jóban egymással."
     },
     {
-      "title": "zCast: A palagáz itthon nem palából, hanem homokkőből jön, de vajon ugyanakkora a kockázat?",
-      "link": "https://hvg.hu/gazdasag/20261223_zcast-palagaz-tight-gas-tomottgaz-nem-hagyomanyos-szenhidrogen-retegrepesztes-bereczki-laszlo-geologus-foldtani-szolgalat",
-      "summary": "Már az elnevezése is félrevezető a palagáznak itthon a Földtani Szolgálat geológusa, Bereczki László szerint, akivel a zCast friss adásában beszélgettünk a nem hagyományos szénhidrogén-termelésről. Ha nem palagáz, akkor mi? Mi a jelentősége a zöld átállásban? Tényleg földrengéssel jár a rétegrepesztés?"
+      "title": "Megjött az LG új tévéje, és azt mondják róla, hogy minden korábbinál jobbak a színei",
+      "link": "https://hvg.hu/tudomany/20261224_lg-quad-color-micro-rgb-ai-mrgb99-televizio-ces-2027",
+      "summary": "Néhány nappal a január elején induló CES 2027 technológiai kiállítás bejelentéscunamija előtt leleplezte új tévéjét az LG. A Quad Color Micro RGB AI televíziót egy 116 colos készülék, amely a világon elsőként alkalmaz egy új színfeljavító technológiát."
     },
     {
-      "title": "Hasznos appok és böngészőbővítmények, amelyekkel felturbózhatja a mobilját, számítógépét",
-      "link": "https://hvg.hu/tudomany/20261223_hasznos-alkalmazasok-bongeszo-bovitmenyek-ajanlo",
-      "summary": "Fa, ami csak akkor nő, ha nem piszkálja a mobilját – vagy app, ami mindent besötétít. Íme öt hasznos kiegészítő mobilra és PC-re."
+      "title": "„Sokszor voltam vezető pozícióban, sosem éreztem a hátrányát annak, hogy nő vagyok”",
+      "link": "https://hvg.hu/360/20261224_hvg-mihalik-zsuzsa-uzletasszony-jogasz-portre-interju",
+      "summary": "Képzőművész, majd történész akart lenni, de nem lett, mert túl jól keresett idegenvezetőként. A szakmát a Turizmus Zrt. vezérhelyetteseként hagyta ott. Férjével közös céget gründolt, amely gyakorlatilag monopolhelyzetre tett szert a vállalati sportbérletek piacán. HVG-portré Mihalik Zsuzsával."
     },
     {
-      "title": "Súlyosbították a büntetését a volt holland válogatott focistának, aki másfél tonna kokaint csempészett Európába",
-      "link": "https://hvg.hu/elet/20261223_hollandia-kabitoszer-csempeszet-bortonbuntetes-hosszabbitas-quincy-promes",
-      "summary": "Quincy Promes és társai egy tengerisó-szállítmányba rejtették a drogot."
+      "title": "Amerikai szenátor: Nagyon megszívlelendő dolgokat tapasztaltam Budapesten",
+      "link": "https://hvg.hu/360/20261224_amerikai-szenator-nagyon-megszivlelendo-dolgokat-tapasztaltam-budapesten",
+      "summary": "Elissa Slotkin szerint az USA sokat tanulhatna Magyarországtól a kormányváltás utáni gyors cselekvésről és a korrupció visszaszorításáról."
     },
     {
-      "title": "Lenthár Balázs: Megint egy elszúrt történelmi igazságszolgáltatás",
-      "link": "https://hvg.hu/360/20261223_lenthar-balazs-szubjektiv-igazsagszolgaltatas-ugynokaktak",
-      "summary": "A múltban elkövetett bűnök jóvátétele valahogy nem megy nekünk, hiába rendszerváltások, hiába jóakarat, valahogy mindig a könnyebbik utat választjuk, a társadalom túl akar esni rajta, a politika meg a gyorsan gomblyukba tűzhető eredményeket kedveli, így a folyamat vége sosem a feloldás, hanem az elbaltázott lehetőségek fölötti merengés lesz."
+      "title": "A miniszter vizsgálatot rendelt el a Bajcsy-Zsilinszky Kórházban elhunyt 47 éves nő ügyében, a MOK a rendszerszintű hibát is kutatná",
+      "link": "https://hvg.hu/itthon/20261224_hegedus-zsolt-vizsgalat-47-eves-no-bajcsy-zsilinszky-korhaz-surgossegi-osztalyanak-varoja-meghalt",
+      "summary": "Az egészségügyi miniszter szerint minden részletre kitérnek, nemcsak az orvosi dokumentációt tekintik át, hanem meghallgatják mások mellett az elhunyt hozzátartozóit és a történtek szemtanúit is."
     }
   ],
   "BBC": [
     {
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
-      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
     },
     {
-      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten."
+      "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding."
     },
     {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months."
     },
     {
-      "title": "The complicated politics of Clint Eastwood",
-      "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics."
+      "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England."
     },
     {
-      "title": "US-China trade truce extended by six months, Bessent says",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+      "title": "Who died in 2026? Notable deaths of the year",
+      "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026."
     },
     {
-      "title": "Lord offers £50k for ex-minister's stolen medals",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-      "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken."
+      "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
+      "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser."
     },
     {
-      "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+    },
+    {
+      "title": "Why the King's Christmas message is coming from Highgrove this year",
       "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
       "summary": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear."
     },
     {
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
     },
     {
-      "title": "Man jailed after abuse victim signalled stranger",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told."
+      "title": "Medal thieves are scum of the earth, MP Carns says",
+      "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
+      "summary": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\"."
     },
     {
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
+      "title": "Warning for Christmas Day swims as large waves and high tides forecast",
+      "link": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
+      "summary": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. \nMany people take to the waters in mass organised swims."
     },
     {
-      "title": "Farage to receive state-funded armed security after increase in threats",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe."
+      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+      "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+      "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018."
     },
     {
-      "title": "BBC appeals to UN against Iran after being called 'military target'",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
-      "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats."
+      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years."
     },
     {
-      "title": "The Man With No Name who became a giant of American cinema",
-      "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
-    },
-    {
-      "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
-      "link": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003."
-    },
-    {
-      "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-      "link": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
-      "summary": "Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city."
+      "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
+      "link": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027."
     }
   ],
   "TechCrunch": [

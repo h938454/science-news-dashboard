@@ -1,111 +1,111 @@
 {
   "hungary": [
     {
-      "title": "A kormány rendezné a honvédek jogállását, a szakszervezet szerint az eljárás a korábbi kormány gyakorlatát idézi",
-      "summary": "A Honvédszakszervezet kritikával illette a Honvédség vezetésének eljárását a jogállás rendezése kapcsán. Szerintük az alkalmazott módszerek a korábbi kormányok gyakorlatát idézik.",
+      "title": "Pert vesztett a külügy a 900 milliós közpénzköltés miatt",
+      "summary": "A bírósági ítélet értelmében a Szijjártó-féle minisztériumnak ki kell adnia a közpénzből finanszírozott utazások részleteit és szerződéseit. Az ügy komoly átláthatósági vitákat generált.",
+      "importance": 5
+    },
+    {
+      "title": "Elhunyt Demeter György rockzenész",
+      "summary": "Tragikus hír rázta meg a hazai zenei életet, elhunyt az Omegával is együtt zenélő művész. Pályatársaik és rajongóik mély megrendüléssel búcsúznak tőle.",
       "importance": 4
     },
     {
-      "title": "Hegedűs Zsolt: Mulasztások történtek a Bajcsy-Zsilinszky Kórházban történt tragikus halálesetkor",
-      "summary": "Hegedűs Zsolt nyilatkozata szerint mind a mentési, mind a kórházi ellátás szintjén komoly hibák és mulasztások történtek a Bajcsy-Zsilinszky Kórházban történt tragikus eset során.",
-      "importance": 4
-    },
-    {
-      "title": "Beindult az elszámológép: ez történt idehaza 2026 őszén",
-      "summary": "Átfogó összegzés készült a 2026-os ősz hazai eseményeiről, politikai és gazdasági fejleményeiről. A fókuszban a legfontosabb hazai szereplők és ügyek állnak.",
+      "title": "Megrongálták éttermek és cukrászdák bejáratát Újlipótvárosban",
+      "summary": "Szenteste vandálok rongáltak meg több vendéglátóhelyet a fővárosban. A rendőrség azonnal megkezdte az elkövetők felkutatását.",
       "importance": 3
     },
     {
-      "title": "Magyar Péter karácsonyi élője és a hazai közélet",
-      "summary": "Magyar Péter karácsonyi élő adása és a hozzá kapcsolódó közéleti reakciók széles körű vitát váltottak ki. Az eseményt sokan politikatörténeti pillanatként értékelik.",
+      "title": "Hó érkezett Magyarország legmagasabb pontjaira",
+      "summary": "Bár az ország nagy részén elmaradt a fehér karácsony, a Bükk, a Mátra és a Börzsöny csúcsait hajtakaró borította be. A táj csodálatos téli hangulatot öltött.",
       "importance": 3
     }
   ],
   "world": [
     {
-      "title": "A finn elnök szerint orosz eszköz sérthette meg szerdán Finnország légterét",
-      "summary": "A finn államfő nyilatkozata szerint egy orosz eszköz sérthette meg az ország légterét szerdán. Az incidens kivizsgálása folyamatban van.",
+      "title": "Az EU és a NATO Moszkva provokációit tette szóvá a finnországi eset után",
+      "summary": "A finn légtérbe hatoló robotrepülőgép ügye komoly nemzetközi feszültséget keltett. Brüsszel és a nyugati szövetségesek Oroszország vakmerő akcióiról beszélt.",
       "importance": 5
     },
     {
-      "title": "A pápa a karácsonyi béke megteremtéséért imádkozott, miközben tart az ukrajnai tűzszünet",
-      "summary": "Ferenc pápa a karácsonyi béke fontosságát hangsúlyozta imájában. Ezzel párhuzamosan az ukrán-orosz fronton érvénybe lépett a tűzszünet.",
-      "importance": 5
-    },
-    {
-      "title": "Többen meghaltak egy szarajevói étteremben pusztító tűzben",
-      "summary": "Tragikus lakás- és étkezdehelyzeti tűz ütött ki Szarajevóban, amelynek következtében többen életüket vesztették. A hatóságok vizsgálják a tűz keletkezésének okait.",
+      "title": "Több mint 200 ezren maradtak áram nélkül az Egyesült Államokban",
+      "summary": "A karácsonyi időjárás súlyos zavarokat okozott az amerikai infrastruktúrában. Az áramkimaradások komolyan akasztották meg a közlekedést is.",
       "importance": 4
     },
     {
-      "title": "Viharok okoztak kaotikus helyzetet és áradási figyelmeztetéseket az Egyesült Államokban",
-      "summary": "Erős viharok bénították meg a közlekedést és okoztak repülőtéri káoszt az USA-ban. Több államban is áradási figyelmeztetéseket adtak ki a hatóságok.",
+      "title": "Orosz-ukrán front: egymást vádolják a karácsonyi tűzszünet megszegésével",
+      "summary": "A hirdetett ünnepi fegyvernyugatás ellenére mindkét fél folyamatos harcokról és provokációkról számol be. A Kreml egyelőre elzárkózik a tűzszünet meghosszabbításától.",
       "importance": 4
+    },
+    {
+      "title": "III. Károly király szokatlan melegben ünnepelt unokáival",
+      "summary": "A brit uralkodó idén szokatlanul enyhe időjárási körülmények között tartotta meg karácsonyi ünnepségét. Hagyományos beszédében az emberiség fényének megőrzésére intett.",
+      "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "summary": "A Roblox 75 millió dolláros egyezséget kötött Texas állam gyermekbiztonsági perében. A vállalat ezzel zárja le a platform biztonságát érintő vádakat.",
+      "title": "Történelmi mérföldkő: a SpaceX először kapta el egyszerre a Starshipet és a gyorsítófokozatot",
+      "summary": "A vállalat űrkutatási rekordot döntött a teljesen visszanyerhető rakétarendszer sikeres tesztjével. Ez a bravúr jelentősen olcsbbá teheti a jövőbeli űrutazásokat.",
       "importance": 5
     },
     {
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "summary": "Egy holland bíróság tiltólistára tette a Meta vitatott szemüvegeinek értékesítését. Az indoklás szerint a termék súlyos kockázatot jelent a nyilvánosság magánszférájára.",
-      "importance": 5
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "A Cloudflare jelentése szerint decemberben harmincszorosára nőtt a kibertámadások miatt érkező segélyhívások száma. A drasztikus emelkedés hátterében a mesterséges intelligenciával támogatott hackerkedés áll.",
+      "title": "Hatalmas ugrás a kiberbiztonságban: 3000%-os növekedés a Cloudflare-nél",
+      "summary": "Decemberben példátlan mértékben szaporodtak meg a mesterséges intelligenciával támogatott kibertámadások. A cégek rohamléptékben keresik a védelmi megoldásokat.",
       "importance": 4
     },
     {
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "summary": "A Tesla átadta az első önvezető Cybercab járművét egy magánvásárlónak. Ezzel újabb mérföldkőhöz érkezett a vállalat autonóm közlekedési programja.",
+      "title": "Bíróság tiltotta be a Meta „perverz szemüvegeit” a magánszféra védelmében",
+      "summary": "Egy holland bíróság határozata megakadályozta az eszköz értékesítését a lakosság adatainak védelme érdekében. A hatóságok szerint az eszköz súlyosan sérti a személyiségi jogokat.",
       "importance": 4
+    },
+    {
+      "title": "A Roblox 75 millió dollárt fizet egy texasi gyermekbiztonsági per lezárásaként",
+      "summary": "A platform egyezségre jutott a gyermekek védelmét követelő hatóságokkal. Az eset újabb vitákat indított el a kiskorúak online biztonságáról.",
+      "importance": 3
     }
   ],
   "science": [
     {
-      "title": "SpaceX recovered Starship and its booster together for the first time",
-      "summary": "A SpaceX történetében először sikerült egyszerre épségben visszahoznia a Starshipet és annak hordozórakétáját. Ez hatalmas áttörést jelent az újrafelhasználható űrutazásban.",
-      "importance": 5
+      "title": "A NASA űrbéli karácsonyfával köszöntötte az ünnepet",
+      "summary": "A űrügynökség egy lenyűgöző, csillaghalmazokat ábrázoló felvétellel lepte meg a tudomány kedvelőit. A ködösség formája kísértetiesen hasonlít egy karácsonyfára.",
+      "importance": 4
     },
     {
-      "title": "A Dűne teljesen értelmetlen kutatásokra is inspirált tudósokat",
-      "summary": "A kultikus sci-fi film, a Dűne olyan rendhagyó és szokatlan kutatásokra ösztönözte a tudományos élet képviselőit, amelyekre korábban nem volt példa.",
+      "title": "Mesterséges intelligencia és tudatosság: új etikai kérdések merülnek fel",
+      "summary": "A legújabb generációs AI ügynökök már saját létükről és tudatosságukról kezdenek kérdéseket feltenni. Ez a fejlemény alapjaiban rengeti meg a technológiai etikát.",
+      "importance": 4
+    },
+    {
+      "title": "Tündérrózsa ízű éhínség sújtja Dél-Sudánt",
+      "summary": "A klímaváltozás és a konfliktusok miatt drasztikus élelmiszerhiány alakult ki a térségben. A lakosság kénytelen a természet vad növényeivel túlélni.",
+      "importance": 4
+    },
+    {
+      "title": "Újraindult a természetes vízpótlás a cigándi tározóban",
+      "summary": "Másfél millió köbméter vizet engedtek vissza a térség tájába a zsilipek megnyitásával. A projekt célja a helyi ökoszisztéma helyreállítása és a vízhiány enyhítése.",
       "importance": 3
-    },
-    {
-      "title": "Hogyan fejlesztenek gyógyszereket a világűrben és győzik le a halált?",
-      "summary": "A jövő technológiái és orvostudományi kutatásai új szintre emelkednek a világűrben végzett kísérletekkel. A szakértők szerint ezek a módszerek forradalmasíthatják a gyógyítást.",
-      "importance": 4
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "A legújabb mesterséges intelligencia ügynökök olyan kérdéseket vetnek fel saját működésükkel kapcsolatban, amelyek a tudatosság határát súrolják. Ez új filozófiai és technológiai vitákat indított el.",
-      "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Egy év után visszatért a ringbe Jake Paul, de kiütéses vereség lett a vége",
-      "summary": "Jake Paul egy év kihagyás után lépett újra ringbe, azonban mérkőzése kiütéses vereséggel zárult számára. A találkozó nagy visszhangot váltott ki a sportvilágban.",
-      "importance": 4
+      "title": "A Liverpool edzője Szoboszlai Dominik sokoldalúságát dicsérte",
+      "summary": "A vezetőedző szerint a magyar játékos értékelhetőségét bizonyítja, hogy legutóbb váratlan pozícióban, jobbhátvédként is kiválóan helytállt. A szurkolók és a szakma is elismeréssel adózik a teljesítményéért.",
+      "importance": 5
     },
     {
-      "title": "Összeeresztettük a Mazda MX-5-öt és az MG Cyberstert",
-      "summary": "Nagyszabású autós teszt keretében mérkőzött meg egymással a hagyományos benzines Mazda MX-5 és a tisztán elektromos MG Cyberster. A két sportkocsi koncepciója teljesen eltér egymástól.",
+      "title": "Megvan a történelem 75. karácsonyi slágerlistás első helyezettje",
+      "summary": "A Wham! ikonikus dala, a Last Christmas ezúttal is történelmet írt a brit zenei listákon. A klasszikus évtizedek óta kihagyhatatlan része az ünnepeknek.",
       "importance": 3
     },
     {
-      "title": "A 2026-os év legjobb sporthotográfiai pillanatai",
-      "summary": "Bemutatták az év legemlékezetesebb sportfotóit és az azok mögött rejlő háttértörténeteket. A válogatás a tavalyi év legsikeresebb pillanatait örökíti meg.",
-      "importance": 3
+      "title": "Kihirdették a Strictly Come Dancing karácsonyi bajnokait",
+      "summary": "Látványos gálaműsor zárta az idei táncos vetélkes téli évadát a brit televízióban. A győztes páros megható produkcióval nyűgözte le a zsűrit.",
+      "importance": 2
     },
     {
-      "title": "Krasznahorkai László és Orbán Viktor a focimeccsekről",
-      "summary": "Krasznahorkai László és Orbán Viktor levelezésében a labdarúgás, a disznóölések és a hazai sportkulturális szokások metafizikai kérdései is terítékre kerültek.",
+      "title": "Tragikus horss: 28 évesen elhunyt a doppingolimpia résztvevője",
+      "summary": "Megrázó hír rázta meg a sportvilágot a fiatal sportoló váratlan halálával. A körülményeket a hatóságok még vizsgálják.",
       "importance": 3
     }
   ]

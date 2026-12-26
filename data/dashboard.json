@@ -1,112 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Megtalálta a gödi Samsung-gyár súlyosan megégett áldozata a keresett művezetőt",
-      "summary": "A baleset áldozata a közösségi oldalakon bukkant rá arra a dél-koreai művezetőre, akit a rendőrség évek óta keres az ügyben. Az eset miatt a hatóságok továbbra is nagy erőkkel nyomoznak.",
+      "title": "A gödi Samsung-gyár áldozata megtalálta a szökevény művezetőt",
+      "summary": "A súlyos üzemi balesetben megégett villanyszerelő a közösségi oldalon bukkant rá arra a dél-koreai művezetőre, akit a rendőrség eddig nem talált. Az eset nagy felháborodást keltett a nyilvánosságban.",
       "importance": 5
     },
     {
-      "title": "Ki kell adni a Szijjártó-féle külügy utazási szerződéseit",
-      "summary": "Bírósági döntés értelmében a minisztériumnak nyilvánosságra kell hoznia a külügyi utazásokra elköltött 900 millió forintos összeg szerződéseit. Az ügy hosszú ideje húzódott a közérdekű adatok kiadása körül.",
+      "title": "Kiadóak a külügy utazási szerződései",
+      "summary": "A minisztériumnak ki kell adnia a Szijjártó-féle külügy utazásaira elköltött 900 milliós összeg szerződéseit. Ezt egy bírósági ítélet irt elő.",
       "importance": 4
     },
     {
-      "title": "Fehér karácsony a hegyekben: megérkezett a hó a csúcsokra",
-      "summary": "Bár az ország nagy részén ennyd idő volt, a Bükk, a Mátra és a Börzsöny csúcsain leesett a hó. Ezzel legalább a legmagasabb pontokon igazi téli hangulat várta a kirándulókat.",
+      "title": "Pontosítottak a kórházban elhunyt nő ügyében",
+      "summary": "Hegedűs Zsolt nyilatkozata szerint súlyos szakmai hibákra utalnak a Bajcsy-Zsilinszky Kórházban elhunyt nő ügyének előzetes vizsgálatai. A család korábban a nővérek közömbösségét is kifogásolta.",
+      "importance": 4
+    },
+    {
+      "title": "Megérkezett a hó a magyar hegycsúcsokra",
+      "summary": "A Bükk, a Mátra és a Börzsöny csúcsain is esni kezdett a hó, így hazánk legmagasabb pontjain mégis fehér lett a karácsony. A táj rajongói örömmel fogadták a téli időjárást.",
       "importance": 3
-    },
-    {
-      "title": "Súlyos szakmai hibákra utalnak a vizsgálatok a kórházban meghalt nő ügyében",
-      "summary": "Hegedűs Zsolt tájékoztatása szerint az előzetes vizsgálatok súlyos mulasztásokat tártak fel a Bajcsy-Zsilinszky Kórházban elhunyt beteg esetében. A hozzátartozók korábban a személyzet közömbösségét sérelmezték.",
-      "importance": 4
     }
   ],
   "world": [
     {
-      "title": "Lejárt a tűzszünet, újra rakétatámadás érte Kijevet",
-      "summary": "Az Egyesült Államok európai parancsnoksága szerint a karácsonyi tűzszünet komolyabb incidensek nélkül lejárt, ám Oroszország rögtön utána rakétatámadást indított Kijev ellen. Az ukrán és az orosz fél egymást okolja a megállapodás megsértéséért.",
+      "title": "Víz nélkül maradt Kijev az orosz csapások után",
+      "summary": "Az orosz–ukrán tűzszünet lejárta utáni támadások következtében Kijev nagy része víz nélkül maradt. A helyzet súlyos humanitárius aggodalmakat vet fel a téli időszakban.",
       "importance": 5
     },
     {
-      "title": "Több százezer háztartás maradt áram nélkül az Egyesült Államokban",
-      "summary": "Karácsonykor brutális időjárás sújtotta az USA egyes részeit, aminek következtében több mint 200 ezren maradtak áram nélkül. A közlekedésben is jelentős akadozások alakultak ki az ünnepi időszakban.",
+      "title": "Áram nélkül maradtak százezren Amerikában",
+      "summary": "Karácsonykor több mint 200 ezer ember maradt áram nélkül az Egyesült Államokban a pusztító viharok miatt. A rossz időjárás a közlekedést is jelentősen akasztotta.",
       "importance": 4
     },
     {
-      "title": "Fokozott készültséget rendeltek el a belga hadiiparban",
-      "summary": "A hatóságok a szerbiainál is komolyabb szabotázsakcióktól tartanak Belgiumban. A katonai létesítmények védelmét azonnal megerősítették a fenyegetések miatt.",
+      "title": "Kína globális gazdasági káosszal fenyeget az amerikai chip-törvény miatt",
+      "summary": "Peking élesen bírálta az Egyesült Államok új félvezetőkre vonatkozó jogszabályait. Kína szerint az intézkedések súlyos zavarokat okozhatnak a nemzetközi gazdaságban.",
       "importance": 4
     },
     {
-      "title": "XIV. Leó pápa a mesterséges intelligencia veszélyeire figyelmeztetett",
-      "summary": "Karácsonyi üzenetében a pápa arra hívta fel a figyelmet, hogy az MI korának ellentmondásai közepette meg kell őrizni az emberi lelkiismeretet. Kifejtette, hogy a technológia nem nyomhatja el az emberi értékeket.",
+      "title": "Halálos földcsuszamlások Ecuadorban",
+      "summary": "Ecuadorban a pusztító esőzések és földcsuszamlások után túlélők után kutatnak a mentőcsapatok. A természeti csapás sokakat otthon nélkül hagyott.",
       "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Hatalmas ugrás a kibertámadásokban a mesterséges intelligencia terjedése miatt",
-      "summary": "A Cloudflare adatai szerint decemberben 3000 százalékkal nőtt a kibertámadások miatt segélyhívások száma. Az MI alapú hackelési módszerek elterjedése komoly kihívás elé állítja a cégeket.",
+      "title": "Hatalmas ugrás a kibertámadásokban a felhőszolgáltatónál",
+      "summary": "A Cloudflare 3000%-os növekedésről számolt be a kiberbiztonsági incidensek kapcsán decemberben. A megugrást a mesterséges intelligencia által vezérelt hackertámadások okozták.",
       "importance": 5
     },
     {
-      "title": "Betiltották a Meta adatgyűjtő „perverz szemüvegeit” Hollandiában",
-      "summary": "Egy holland bíróság a magánélet védelmére hivatkozva tiltotta meg a Meta vitatott okosszemüvegeinek értékesítését. A hatóságok szerint az eszköz komoly kockázatot jelent a nyilvános adatvédelemre nézve.",
+      "title": "Roblox-egyezmény gyermekbiztonsági perben",
+      "summary": "A Roblox 75 millió dollárt fizet egy texasi gyermekbiztonsági per lezárásaként. A platform ezzel igyekszik elsimítani a kiskorúak védelmével kapcsolatos vádakat.",
       "importance": 4
     },
     {
-      "title": "Roblox-per: 75 millió dolláros egyezség a gyermekbiztonsági perben",
-      "summary": "A Roblox megegyezésre jutott a texasi gyermekbiztonsági perben, és 75 millió dollárt fizet a vádak rendezésére. Az ügy rávilágított az online platformok kiskorúakat védő rendszereinek hiányosságaira.",
+      "title": "Holland bíróság tiltotta be a Meta „perverz szemüvegeit”",
+      "summary": "Adatvédelmi és közbiztonsági kockázatokra hivatkozva tiltották meg a Meta vitatott eszközének forgalmazását Hollandiában. Az eset újabb csapás a tech-óriás privát szférát érintő megítélésére.",
       "importance": 4
     },
     {
-      "title": "Kiszállította az első Cybercabeket a Tesla",
-      "summary": "A Tesla hivatalosan is átadta az első önvezető Cybercab járműveit egy magánügyfélnek. Ezzel újabb mérföldkőhöz érkezett a vállalat autonóm taxiszolgáltatásának fejlesztése.",
+      "title": "Megérkezett az első Tesla Cybercab",
+      "summary": "A Tesla átadta az első önvezető Cybercab járművét egy magánvásárlónak. Ezzel újabb mérföldkőhöz érkezett a robotaxi-piac.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "A NASA űrbéli karácsonyfával köszöntötte az ünnepet",
-      "summary": "A űrkutatási hivatal egy látványos csillagászati felvétellel kívánt kellemes ünnepeket, amely egy kozmikus karácsonyfára emlékeztet. A ködösségről készült kép hamar népszerűvé vált a közösségi hálón.",
-      "importance": 3
+      "title": "A pápa a mesterséges intelligencia veszélyeire figyelmeztetett",
+      "summary": "XIV. Leó pápa karácsonyi üzenetében arra mutatott rá, hogy a mesterséges intelligencia korának ellentmondásai a lelkiismeret ébredését követelik. Kiemelte, hogy a technológia nem árnyékolhatja be az emberi értéket.",
+      "importance": 5
     },
     {
-      "title": "Ritka törpevíziló született egy virginiai állatkertben",
-      "summary": "Közvetlenül karácsony előtt jött világra egy rendkívül ritka törpevíziló-bébi az egyik amerikai állatkertben. Az újszülött állat egészséges, és hamar a látogatók kedvencévé vált.",
-      "importance": 3
-    },
-    {
-      "title": "Brutális esőzések és árvizek sújtják Dél-Amerikát az El Niño miatt",
-      "summary": "Az éghajlati jelenség következtében hatalmas esőzések bénítják meg a térséget. Az előrejelzések szerint a következő napokban újabb pusztító árvizekre kell számítani.",
+      "title": "Olasz település adhat önálló jogokat a méheknek",
+      "summary": "Egy kis olasz falucska az első lehet Európában, amely hivatalos jogi státuszt biztosít a méheknek érző lényekként. A kezdeményezés célja a beporzók és a biodiverzitás fokozott védelme.",
       "importance": 4
     },
     {
-      "title": "Egy olasz település önálló jogokat adhat a méheknek",
-      "summary": "Olaszországban egy kis község úttörő kezdeményezésbe kezdett, hogy törvényileg elismerje a méheket érző lényekként. Ez az első ilyen jellegű európai jogi lépés lehet a beporzók védelmében.",
+      "title": "Bruce Willis felesége demencia-nyilvántartást szorgalmaz",
+      "summary": "A súlyos betegséggel küzdő színész felesége az Egyesült Államokban egy országos demencia-nyilvántartás létrehozását szorgalmazza. A kezdeményezés a betegek jobb támogatását célozza.",
       "importance": 4
+    },
+    {
+      "title": "Brutális esőzések Dél-Amerikában az El Niño miatt",
+      "summary": "Az El Niño jelenség okozta szélsőséges időjárás komoly áradásokkal sújtja Dél-Amerikát. Az előrejelzések szerint további nehézségekre kell számítani a régióban.",
+      "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "A Liverpool edzője elárulta, miért kulcsfontosságú számára Szoboszlai",
-      "summary": "A vezetőedző nyilatkozatában méltatta a magyar válogatott csapatkapitányának teljesítményét és munkabírását. Kifejtette, hogy Szoboszlai Dominik játéka rendkívül értékes elem a csapat taktikai rendszerében.",
+      "title": "A Liverpool edzője elégedett Szoboszlai Dominik teljesítményével",
+      "summary": "A Liverpool vezetőedzője nyilatkozatában árulta el, miért tartja különösen értékes játékosnak a magyar középpályást. Szoboszlai kulcsszerepet játszik a csapat taktikájában.",
       "importance": 5
     },
     {
-      "title": "Történelmi rekordot döntött a Wham! karácsonyi dala",
-      "summary": "A 'Last Christmas' hivatalosan is elérte a brit slágerlisták első helyét, amivel történelmet írt a zenekar. A klasszikus sláger évtizedek után érkezett meg a csúcsra.",
-      "importance": 4
+      "title": "Új üzleti modell a futballban",
+      "summary": "Egy európai klub a Disney üzleti modelljét követve próbálja meghódítani a futball világát. Az újszerű megközelítés a szórakoztatóiparból merít inspirációt.",
+      "importance": 3
     },
     {
-      "title": "Kiderült, miért vesztette el a haját egy bokszoló a meccs közepén",
-      "summary": "Az év legbizarrabb sportpillanatai közé került az az eset, amikor egy hivatásos ökölvívó a szorítóban veszítette el a haját. A BBC év végi kvíze rávilágított a vicces incidens hátterére.",
+      "title": "Megvannak a Strictly Come Dancing karácsonyi bajnokai",
+      "summary": "Lezajlott a népszerű táncműsor ünnepi különkiadása, ahol kihirdették az idei évad győzteseit. A versenyzők látványos produkciókkal szórakoztatták a nézőket.",
       "importance": 2
     },
     {
-      "title": "Megvannak a 2026-os év leglátványosabb sportfotói",
-      "summary": "Bemutatták az év 26 legjobb sportfotóját, amelyek möglett drámai és inspiráló történetek bújnak meg. A válogatás a legemlékezetesebb pillanatokat örökíti meg a futballtól az extrém sportokig.",
-      "importance": 3
+      "title": "A hidegvizes úszó bravúrja",
+      "summary": "Egy különleges sportoló története kapott nyilvánosságot, aki elveszítette hidegtűrését, majd hosszas küzdelem után visszanyerte azt. A teljesítmény az extrém sportok kedvelőinek figyelmét is felkeltette.",
+      "importance": 2
     }
   ]
 }

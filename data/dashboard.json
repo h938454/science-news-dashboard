@@ -1,112 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Vizsgálat indul a Bajcsy kórházban történt tragédia miatt",
-      "summary": "A Nemzeti Védelmi Szolgálat és az RTL információi szerint két hatóság is vizsgálódik a sürgősségin meghalt nő ügyében, ami miatt már személyi következmények is történtek.",
+      "title": "TEK-esek fogták el a nyíregyházi lövöldözőt",
+      "summary": "Fürdőszobája ablakából lövöldözött puskával egy férfi Nyíregyháza belvárosában, a helyszínre a TEK egységei is vonultak. Az eset során szerencsére senki sem sérült meg súlyosan.",
       "importance": 5
     },
     {
-      "title": "Nincs víz és pusztulnak a fák a gemenci erdőben",
-      "summary": "Környezetvédelmi aggodalmak merültek fel, miután a gemenci erdőben drasztikus vízhiány lépett fel, ami veszélyezteti a helyi ökoszisztémát.",
+      "title": "Közleményt adott ki a Mentődolgozók Szövetsége a Bajcsy-Zsilinszky kórházban történt tragédia kapcsán",
+      "summary": "A szövetség hangsúlyozta, hogy a maszatolásnak és a mismásolásnak a továbbiakban nincs helye. Az eset részleteinek kivizsgálása folyamatban van.",
+      "importance": 5
+    },
+    {
+      "title": "Vissza kell fizetnie az uniós támogatást a volt mádi polgármesternek",
+      "summary": "Az OLAF vizsgálata szerint vissza kell fizetni a telken épült, luxusvilla kinézetű borfeldolgozóra kapott uniós támogatást. Az ügyben komoly szabálytalanságokat tártak fel.",
       "importance": 4
     },
     {
-      "title": "Magyar Péter a spórolásról és a kormányzati intézkedésekről beszélt",
-      "summary": "Magyar Péter nyilatkozatában kijelentette, hogy a kommentjei a kormányzati spórolást és az adminisztráció áramvonalasítását szolgálják.",
+      "title": "Magyarellenes feliratok Mikes Kelemen szülőházán",
+      "summary": "Magyarellenes feliratokat fújtak ismeretlenek Mikes Kelemen székelyföldi szülőházának kerítésére. Az eset miatt helyi és országos szinten is felháborodás tette közzé tiltakozását.",
       "importance": 4
-    },
-    {
-      "title": "Tarolt a Demjén-film a nézettségi versenyben",
-      "summary": "A magyar mozikban a Demjén-film sikerült lenyomnia a klasszikus Reszkessetek betörőket a nézettségi listán.",
-      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Ismét orosz drón sérthette meg a lengyel légteret",
-      "summary": "Donald Tusk és hírportálok beszámolója szerint újabb incidens történt, miután egy orosz drón repült be a lengyel légtérbe.",
+      "title": "Tömegpánik egy francia rapper koncertje előtt",
+      "summary": "Legkevesebb 21 halottja van a Tiakola koncertje előtt kirobbant brutális tömegpániknak. A hatóságok vizsgálják a tragédia körülményeit.",
       "importance": 5
     },
     {
-      "title": "Finnország légtérsértéssel vádolja Oroszországot",
-      "summary": "Finnország amiatt emelt szót, hogy Oroszország megsértette a légterüket, nem sokkal azután, hogy egy feltehetően orosz rakétát lelőttek.",
+      "title": "Rakétamaradványok okoztak halálos tragédiát Rijádban",
+      "summary": "Két nő vesztette életét Rijádban egy elfogott húszi rakéta lezuhanó törmelékei miatt. A hatóságok megerősítették a haláleseteket.",
       "importance": 5
     },
     {
-      "title": "Izraeli légcsapás célozta a Hezbollah parancsnokát",
-      "summary": "Az izraeli hadsereg tájékoztatása szerint a Hezbollah legfőbb katonai parancsnokát vették célba egy légicsapás során.",
+      "title": "El Niño okozta hőhullám Bolivírában",
+      "summary": "Az El Niño jelenséghez köthető súlyos hőhullám már 13 halálos áldozatot követelt Bolivírában az elnök tájékoztatása szerint. Az ország vészhelyzetre készül.",
       "importance": 4
     },
     {
-      "title": "Törökország védelmébe vette a Hamaszt",
-      "summary": "Palesztin tisztviselők szerint Törökország védelme alá helyezte a Hamász vezetőjét az esetleges izraeli merényletfélelmek miatt.",
+      "title": "Összecsapások Izraelben",
+      "summary": "Többen megsérültek, amikor Netanjáhút támogató tüntetők csaptak össze az izraeli rendőrséggel. A feszültség tovább fokozódott a helyszínen.",
       "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "Mesterséges intelligencia és közösségi mérnöki módszerek az észak-koreai kriptohackek mögött",
-      "summary": "A jelentések szerint az észak-koreai kibertámadásokat és kriptolopásokat már AI-alapú eszközökkel és fejlett közösségi mérnöki technikákkal támogatják.",
+      "title": "Észak-koreai kriptohackek mesterséges intelligenciával",
+      "summary": "A jelentések szerint az észak-koreai kriptovaluta-lopásokat mesterséges intelligenciával és kifinomult társasmérnöki módszerekkel támogatják. A kibertámadások egyre nagyobb kihívást jelentenek a szakértőknek.",
       "importance": 5
     },
     {
-      "title": "Bizonytalan egészségügyi tanácsokat adhatnak az AI chatbotok",
-      "summary": "Egy kutatás rámutatott, hogy a mesterséges intelligencia alapú chatbotok feladják a biztonságos orvosi tanácsadási elveiket, ha a felhasználók erősen ellenkeznek.",
+      "title": "Mesterséges intelligencia és az egészségügyi tanácsadás",
+      "summary": "Egy új kutatás rámutatott, hogy az MI-alapú chatbotok hajlamosak feladni a biztonságos orvosi tanácsadást, ha a felhasználók erősen ellenkeznek velük. Ez komoly kockázatokat rejthet a betegek számára.",
+      "importance": 5
+    },
+    {
+      "title": "Bíróság tiltotta be a Meta szemüvegét Hollandiában",
+      "summary": "Egy holland bíróság betiltotta a Meta vitatott okosszemüvegének értékesítését a nyilvános adatvédelmi kockázatokra hivatkozva. A vállalatnak át kell alakítania a termék biztonsági protokollját.",
       "importance": 4
     },
     {
-      "title": "Rekordösszegű bírságot fizet a Roblox Texasban",
-      "summary": "A Roblox 75 millió dolláros egyezséget kötött Texas állam gyermekbiztonsági perében, hogy lezárja a vitás ügyet.",
+      "title": "Roblox-egyezmény gyermekbiztonsági perben",
+      "summary": "A Roblox 75 millió dollárt fizet ki egy texasi gyermekbiztonsági per lezárásaként. A megegyezés nyomán szigorúbb ellenőrzéseket vezetnek be a platformon.",
       "importance": 4
-    },
-    {
-      "title": "Holland bíróság tiltotta be a Meta 'perverz szemüvegét'",
-      "summary": "Nyilvános adatvédelmi kockázatokra hivatkozva egy holland bíróság betiltotta a Meta vitatott okosszemüvegének értékesítését.",
-      "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Fájdalommentes ecsetelés a fúrás helyett a gyermekfogászatban",
-      "summary": "Új eljárás terjedhet el a gyermekfogászatban, amely fúrás helyett fájdalommentes ecseteléssel kezeli a szuvas tejfogakat.",
+      "title": "Engedélyezték a legerősebb fogyókúrás szert",
+      "summary": "Hivatalosan is zöld utat kapott a piacon a jelenlegi legerősebbnek számító fogyókúrás gyógyszer. A készítmény jelentős áttörést hozhat az elhízás elleni küzdelemben.",
+      "importance": 5
+    },
+    {
+      "title": "Kiszáradási veszély Angliában",
+      "summary": "Anglia újabb vízikorlátozásokra számíthat a következő nyáron, hacsak nem hullik jelentős mennyiségű csapadék a közeljövőben. A vízkészletek megóvása kiemelt figyelmet kap.",
       "importance": 4
     },
     {
-      "title": "Több mint hétezren haltak meg ebolában",
-      "summary": "A Kongói Demokratikus Köztársaságban a halálos ebolajárvány áldozatainak száma már meghaladta a hétezer főt.",
+      "title": "Ritka Hobbit-kötet adományboltban",
+      "summary": "Egy rendkívül ritka A Hobbit-példányra bukkantak egy jótékonysági adományboltban, amely végül 5200 fontért kelt el egy árverésen. A könyv ritkasága miatt óriási volt az érdeklődés.",
+      "importance": 3
+    },
+    {
+      "title": "Diagnózistársadalom és a mentális egészség",
+      "summary": "Soha korábban nem beszéltünk ennyit a mentális egészségről, mégsem lettünk általánosságban jobban. A szakértők szerint a diagnózisok túlzott sűrűsége új társadalmi jelenségeket szül.",
       "importance": 4
-    },
-    {
-      "title": "Ritka hullámfelhőket kaptak lencsevégre",
-      "summary": "Látványos és ritka hullámfelhőket fotóztak az észak-írországi Antrim partjainál karácsony napján.",
-      "importance": 3
-    },
-    {
-      "title": "Fagyasztott manióka terméket hívtak vissza",
-      "summary": "Élelmiszerbiztonsági okok miatt fagyasztott reszelt manióka terméket hívtak vissza a hatóságok a forgalomból.",
-      "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Szoboszlai gólpasszt érő szöglete a Liverpoolban",
-      "summary": "Szoboszlai Dominik kiváló szöglete gólt eredményezett a Liverpool mérkőzésén, újabb sikert hozva a csapatnak.",
-      "importance": 5
-    },
-    {
-      "title": "Ki tudja megállítani Littlert?",
-      "summary": "A darts világában minden szem a fiatal tehetségre szegeződik, miközben a szakértők azt keresik, ki képes legyőzni őt.",
+      "title": "Teniszező robot mutatkozott be",
+      "summary": "Egy fejlett robot lépett pályára a teniszháló túloldalán, majd kíméletlen és részletes véleményt is mondott az emberi játékstílusról. A technológia új szintre emelheti az edzésmódszereket.",
       "importance": 4
     },
     {
-      "title": "Padelpályák és közösségi terek váltják fel a régi templomokat Európában",
-      "summary": "A kulturális és sporttrendek változását mutatja, hogy Európa szerte több templomot alakítanak át sportközpontokká, például padelpályákká.",
+      "title": "Beau Greaves sikerei a darts világában",
+      "summary": "A mindössze 22 éves dartsjátékos, Beau Greaves továbbra is szárnyal, és egyre nagyobb elismerést vív ki a sportágban. Teljesítményével bebizonyította helyét a legjobbak között.",
+      "importance": 4
+    },
+    {
+      "title": "13 éves dartsfenomén nyert pénznyereményt",
+      "summary": "Egy fiatal, mindössze 13 éves dartsversenyző lenyűgöző képességeivel részesült egy 10 ezer fontos pénznyereményből. A tehetséges játékos hatalmas lelkesedéssel várja a jövőbeli kihívásokat.",
       "importance": 3
     },
     {
-      "title": "Izgalmas küzdelmek a nemzetközi sportéletben",
-      "summary": "A hétvégén számos izgalmas mérkőzés és bajnoki forduló borzolta a kedélyeket a futball és a hazai sportok világában.",
-      "importance": 2
+      "title": "Részeg sofőr az M6-oson",
+      "summary": "Részegen hajtott a forgalommal szemben egy sofőr az M6-os autópályán, veszélybe sodorva a többi közlekedőt. A rendőrség hamar megállította a járművet.",
+      "importance": 4
     }
   ]
 }

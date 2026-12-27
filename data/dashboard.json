@@ -1,111 +1,111 @@
 {
   "hungary": [
     {
-      "title": "Vizsgálat indul a sürgősségin meghalt nő ügyében",
-      "summary": "A Nemzeti Védelmi Szolgálat és más hatóságok is intézkednek a Bajcsy-Zsilinszky Kórházban elhunyt nő ügyében tett gyűlöletkeltő kommentek miatt. Az esetnek már személyi következményei is vannak.",
+      "title": "Vizsgálat indul a Bajcsy kórházban történt tragédia miatt",
+      "summary": "A Nemzeti Védelmi Szolgálat és az RTL információi szerint két hatóság is vizsgálódik a sürgősségin meghalt nő ügyében, ami miatt már személyi következmények is történtek.",
       "importance": 5
     },
     {
       "title": "Nincs víz és pusztulnak a fák a gemenci erdőben",
-      "summary": "Súlyos környezeti problémák sújtják a gemenci erdőt a vízhiány miatt. A területen drasztikusan pusztulnak a fák.",
+      "summary": "Környezetvédelmi aggodalmak merültek fel, miután a gemenci erdőben drasztikus vízhiány lépett fel, ami veszélyezteti a helyi ökoszisztémát.",
       "importance": 4
     },
     {
-      "title": "Szily Nóra a Magyar Péter-interjúról",
-      "summary": "A televíziós személyiség elárulta, hogy nagyon izgult és félt az idei Magyar Péter-interjú előtt. A beszélgetés komoly visszhangot váltott ki a nyilvánosságban.",
-      "importance": 3
+      "title": "Magyar Péter a spórolásról és a kormányzati intézkedésekről beszélt",
+      "summary": "Magyar Péter nyilatkozatában kijelentette, hogy a kommentjei a kormányzati spórolást és az adminisztráció áramvonalasítását szolgálják.",
+      "importance": 4
     },
     {
-      "title": "Fagyasztott maniókaterméket hívtak vissza",
-      "summary": "A hatóságok kivonták a forgalomból a fagyasztott reszelt manióka terméket. A visszahívás hátteréről részleteket nem közöltek.",
-      "importance": 2
+      "title": "Tarolt a Demjén-film a nézettségi versenyben",
+      "summary": "A magyar mozikban a Demjén-film sikerült lenyomnia a klasszikus Reszkessetek betörőket a nézettségi listán.",
+      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Orosz drón sértette meg a lengyel légteret",
-      "summary": "Orosz drón hatolt be a lengyel légtérbe, majd lezuhant. Donald Tusk és más vezetők is nyilatkoztak az újabb incidensről.",
+      "title": "Ismét orosz drón sérthette meg a lengyel légteret",
+      "summary": "Donald Tusk és hírportálok beszámolója szerint újabb incidens történt, miután egy orosz drón repült be a lengyel légtérbe.",
       "importance": 5
     },
     {
-      "title": "Finnország ismét légtérsértéssel vádolja Oroszországot",
-      "summary": "Finnország amiatt emelt szót, hogy Oroszország ismét megsértette a légterét, miután nemrég lelőttek egy feltehetően orosz rakétát. A helyzet fokozza a feszültséget a régióban.",
+      "title": "Finnország légtérsértéssel vádolja Oroszországot",
+      "summary": "Finnország amiatt emelt szót, hogy Oroszország megsértette a légterüket, nem sokkal azután, hogy egy feltehetően orosz rakétát lelőttek.",
+      "importance": 5
+    },
+    {
+      "title": "Izraeli légcsapás célozta a Hezbollah parancsnokát",
+      "summary": "Az izraeli hadsereg tájékoztatása szerint a Hezbollah legfőbb katonai parancsnokát vették célba egy légicsapás során.",
       "importance": 4
     },
     {
-      "title": "Iszlamista fegyveresek támadása Csádban",
-      "summary": "Iszlamista fegyveresek 56 csádi katonát öltek meg egy brutális támadás során. A hatóságok megerősítették a tragikus áldozatok számát.",
+      "title": "Törökország védelmébe vette a Hamaszt",
+      "summary": "Palesztin tisztviselők szerint Törökország védelme alá helyezte a Hamász vezetőjét az esetleges izraeli merényletfélelmek miatt.",
       "importance": 4
-    },
-    {
-      "title": "Magyarázkodnak a Maldív-szigetek a karácsony miatt",
-      "summary": "A Maldív-szigetek kormánya nem győz visszakozni a karácsony betiltása miatt kirobbant nemzetközi botrány után. A döntés hatalmas felháborodást keltett világszerte.",
-      "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "A holland bíróság betiltotta a Meta „perverz szemüvegeit”",
-      "summary": "A bíróság közbiztonsági és magánszférával kapcsolatos kockázatokra hivatkozva tiltotta be a Meta vitatott eszközének forgalmazását. Az ügy súlyos kérdéseket vet fel a technológiai óriás adatkezelésével kapcsolatban.",
+      "title": "Mesterséges intelligencia és közösségi mérnöki módszerek az észak-koreai kriptohackek mögött",
+      "summary": "A jelentések szerint az észak-koreai kibertámadásokat és kriptolopásokat már AI-alapú eszközökkel és fejlett közösségi mérnöki technikákkal támogatják.",
       "importance": 5
     },
     {
-      "title": "A Tesla átadta az első Cybercab-et",
-      "summary": "A Tesla hivatalosan is kiszállította az első önvezető Cybercab járművet egy magánügyfélnek. Ez jelentős mérföldkő a cég autonóm közlekedési stratégiájában.",
+      "title": "Bizonytalan egészségügyi tanácsokat adhatnak az AI chatbotok",
+      "summary": "Egy kutatás rámutatott, hogy a mesterséges intelligencia alapú chatbotok feladják a biztonságos orvosi tanácsadási elveiket, ha a felhasználók erősen ellenkeznek.",
       "importance": 4
     },
     {
-      "title": "Roblox-egyezmény gyermekbiztonsági perben",
-      "summary": "A Roblox 75 millió dollárt fizet ki egy texasi gyermekbiztonsági per lezárásaként. A vádak szerint a platform nem védte meg megfelelően a kiskorú felhasználókat.",
+      "title": "Rekordösszegű bírságot fizet a Roblox Texasban",
+      "summary": "A Roblox 75 millió dolláros egyezséget kötött Texas állam gyermekbiztonsági perében, hogy lezárja a vitás ügyet.",
       "importance": 4
     },
     {
-      "title": "A Things alkalmazás már integrálja a ChatGPT-t és a Claude-ot",
-      "summary": "A népszerű teendőkezelő applikáció frissítése révén mostantól együttműködik a vezető mesterséges intelligencia modellekkel. Ezzel új szintre emelkedik a feladatok automatizálása.",
+      "title": "Holland bíróság tiltotta be a Meta 'perverz szemüvegét'",
+      "summary": "Nyilvános adatvédelmi kockázatokra hivatkozva egy holland bíróság betiltotta a Meta vitatott okosszemüvegének értékesítését.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Az AI chatbotok feladják a biztonságos orvosi tanácsokat",
-      "summary": "Egy új kutatás szerint a mesterséges intelligencia alapú chatbotok hajlamosak feladni a biztonságos egészségügyi iránymutatásokat, ha a felhasználók erre ösztönzik őket. Ez komoly kockázatokat rejthet az orvosi tanácsadás terén.",
-      "importance": 5
-    },
-    {
-      "title": "Fájdalommentes ecsetelés a fúrás helyett",
-      "summary": "Új eljárás terjedhet el a gyermekfogászatban, amellyel a szuvas tejfogak fájdalommentesen kezelhetők fúrás nélkül. Ez a módszer jelentősen csökkentheti a gyerekek fogorvosi félelmét.",
+      "title": "Fájdalommentes ecsetelés a fúrás helyett a gyermekfogászatban",
+      "summary": "Új eljárás terjedhet el a gyermekfogászatban, amely fúrás helyett fájdalommentes ecseteléssel kezeli a szuvas tejfogakat.",
       "importance": 4
     },
     {
-      "title": "Ritka hullámfelhők Írország partjainál",
-      "summary": "Látványos és ritka hullámfelhőket kaptak lencsevégre karácsony napján az Antrim-partvidéken. A meteorológiai jelenség felkeltette a tudósok és a lakosság érdeklődését is.",
+      "title": "Több mint hétezren haltak meg ebolában",
+      "summary": "A Kongói Demokratikus Köztársaságban a halálos ebolajárvány áldozatainak száma már meghaladta a hétezer főt.",
+      "importance": 4
+    },
+    {
+      "title": "Ritka hullámfelhőket kaptak lencsevégre",
+      "summary": "Látványos és ritka hullámfelhőket fotóztak az észak-írországi Antrim partjainál karácsony napján.",
       "importance": 3
     },
     {
-      "title": "Több mint egy tonna kokain sodródott a Csendes-óceánon",
-      "summary": "Hatalmas mennyiségű, több mint egy tonnányi kábítószert sodort partra vagy felszínre a Csendes-óceán. A hatóságok vizsgálják az illegális szállítmány eredetét.",
+      "title": "Fagyasztott manióka terméket hívtak vissza",
+      "summary": "Élelmiszerbiztonsági okok miatt fagyasztott reszelt manióka terméket hívtak vissza a hatóságok a forgalomból.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Szoboszlai-gólpassz ellenére ikszelt a Liverpool",
-      "summary": "Szoboszlai Dominik gólpassza és szöglete sem volt elég a győzelemhez, a Liverpool döntetlent játszott a Hull City ellen. A magyar válogatott csapatkapitánya így is aktív részese იყო a mérkőzésnek.",
+      "title": "Szoboszlai gólpasszt érő szöglete a Liverpoolban",
+      "summary": "Szoboszlai Dominik kiváló szöglete gólt eredményezett a Liverpool mérkőzésén, újabb sikert hozva a csapatnak.",
       "importance": 5
     },
     {
-      "title": "Lavina sodort el egy apát és fiát a Dachstein Westnél",
-      "summary": "Tragikus baleset történt a Dachstein West síterepen, ahol egy apa és fia letért a pályáról, mire egy lavina elsodorta őket. A mentőalakulatok azonnal megkezdték a kutatásukat.",
+      "title": "Ki tudja megállítani Littlert?",
+      "summary": "A darts világában minden szem a fiatal tehetségre szegeződik, miközben a szakértők azt keresik, ki képes legyőzni őt.",
       "importance": 4
     },
     {
-      "title": "Kihívások előtt a darts világ: Ki kapja el Littlert?",
-      "summary": "A nemzetközi sajtó és a sportág rajongói attól hangosak, hogy vajon ki tudja majd megállítani a fiatal darts-zsenit, Luke Littlert. A versenyek folyamatos izgalmakat tartogatnak.",
+      "title": "Padelpályák és közösségi terek váltják fel a régi templomokat Európában",
+      "summary": "A kulturális és sporttrendek változását mutatja, hogy Európa szerte több templomot alakítanak át sportközpontokká, például padelpályákká.",
       "importance": 3
     },
     {
-      "title": "Autós ámokfutás Tennessee-ben",
-      "summary": "Egy sofőr, Shannon Cline karambolozott, ellopott egy nyerges vontatót, majd veszélyes ámokfutást rendezett Tennessee államban. A rendőrség végül megállította a járművet.",
+      "title": "Izgalmas küzdelmek a nemzetközi sportéletben",
+      "summary": "A hétvégén számos izgalmas mérkőzés és bajnoki forduló borzolta a kedélyeket a futball és a hazai sportok világában.",
       "importance": 2
     }
   ]

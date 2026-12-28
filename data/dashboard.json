@@ -1,111 +1,111 @@
 {
   "hungary": [
     {
-      "title": "Megszólalt a Bajcsy-Zsilinszky Kórházban meghalt nő férje",
-      "summary": "Nyilatkozott a tragikus hirtelen elhunyt nő férje, a család barátai pedig adománygyűjtést indítottak a támogatásukra.",
+      "title": "Karácsony Gergely: A faállomány 30 százalékát elveszíthetjük a klímaváltozás miatt",
+      "summary": "A főpolgármester figyelmeztetett, hogy a felmelegedés súlyosan veszélyezteti Budapest zöldfelületeit. Emiatt a következő években a fővárosi fák csaknem egyharmada pusztulhat el.",
       "importance": 5
     },
     {
-      "title": "Lezárta a vizsgálatot az OLAF a mádi borászat ügyében",
-      "summary": "Az Európai Csalás Elleni Hivatal lezárta a luxusvillának kinéző, mádi borászattal kapcsolatos vizsgálatát.",
+      "title": "Kigyulladt hajó a Dunán: Exkluzív részletek a fővárosi tűzesetről",
+      "summary": "Majdnem porig égett egy csónak a budapesti Dunán egy váratlan tűzeset során. A tulajdonos elképesztő részleteket osztott meg a mentésről.",
       "importance": 4
     },
     {
-      "title": "Otthona ablakából lövöldözött egy férfi Nyíregyházán",
-      "summary": "Fegyveres incidens történt Nyíregyháza belvárosában, ahol egy férfi a lakása ablakából adott le lövéseket.",
+      "title": "Lövöldözés Nyíregyháza belvárosában",
+      "summary": "Egy férfi otthona ablakából kezdett el lövöldözni Nyíregyháza központjában. Az eset nagy riadalmat keltett a lakosok körében.",
       "importance": 4
     },
     {
-      "title": "Rekordot döntött a Pénzmúzeum látogatóinak száma",
-      "summary": "Matolcsy György örülhet, hiszen soha ennyien não látogatták még a Pénzmúzeumot, mint az idei évben.",
-      "importance": 3
+      "title": "Megszólalt a Bajcsy-Zsilinszky Kórházban elhunyt nő férje",
+      "summary": "Újra nyilatkozott a tragikus hirtelenséggel elhunyt nő gyászoló férje. A család barátai közben adománygyűjtést indítottak a támogatásukra.",
+      "importance": 4
     }
   ],
   "world": [
     {
-      "title": "Tömegpánik Kamerunban: 21 halott egy rapper koncertjén",
-      "summary": "Huszonegyen meghaltak, miután tömegpánik tört ki egy rapper koncertje előtt Kamerunban.",
+      "title": "Szerbiai elnökválasztás: Az Egyetemista Mozgalom jelöltje győzött",
+      "summary": "Hatalmas többséggel nyerte meg a szerbiai elnökválasztást Radomir Szaicsics, amivel véget érhet a régi rendszer. A részvétel az utóbbi két évtized legalacsonyabbja volt.",
       "importance": 5
     },
     {
       "title": "Titkos jelentés: Nem volt felkészülve az iráni háborúra az amerikai légierő",
-      "summary": "Egy belső dokumentum szerint súlyos hibákat vétett és felkészületlen volt az Egyesült Államok az iráni konfliktusban.",
+      "summary": "Egy belső kutatás szerint súlyos hibákat vétett Amerika az iráni konfliktusban. A stratégiai hiányosságok komoly aggodalmakra adnak okot.",
       "importance": 5
     },
     {
-      "title": "Ukrajna saját gyártmányú rakétával csapást mért egy orosz gyárra",
-      "summary": "Zelenszkij bejelentése szerint ukrán gyártású rakéta talált el egy orosz rakétaüzemet.",
+      "title": "Tömegpánik egy rapper koncertje előtt Kamerunban",
+      "summary": "Legkevesebb 21 ember vesztette életét, amikor fiatal lányokat tapostak agyon egy koncert előtt. A tragédia miatt nemzetközi szinten gyászolnak.",
       "importance": 4
     },
     {
-      "title": "Alacsony részvétel a szerbiai elnökválasztáson",
-      "summary": "Az utóbbi két évtized legalacsonyabb részvételét hozhatta a szerbiai elnökválasztás első fordulója.",
-      "importance": 3
+      "title": "Trump katonai beavatkozást fontolgathat a kubai rezsim ellen",
+      "summary": "Az amerikai elnök szerint inog a kubai kormány, és a rezsim megdöntése érdekében akár katonai lépésekre is sor kerülhet. Republikánus körökben folyamatosan napirenden van a téma.",
+      "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "Biztonsági korlátokat épít be a Google a Gemini mellé",
-      "summary": "A Google bejelentette, hogy óvintézkedéseket vezet be annak megakadályozására, hogy a Gemini gyengítse a titkosítást.",
+      "title": "A mesterséges intelligencia veszélyeire figyelmeztet a Google",
+      "summary": "A technológiai óriás új védelmi korlátokat vezet be a Gemini rendszerhez. Ezzel akarják megakadályozni, hogy az MI gyengítse a titkosítási eljárásokat.",
       "importance": 5
     },
     {
-      "title": "Kiberbiztonsági incidens érte a Vodafone-t",
-      "summary": "A távközlési óriás közlése szerint egy kibertámadás során néhány ügyfél korlátozott adatai szivárogtak ki.",
+      "title": "Észak-koreai kriptohackek MI-vel és social engineeringgel",
+      "summary": "A jelentések szerint a hackerek már mesterséges intelligenciát és pszichológiai manipulációt használnak a kriptovaluták elleni támadásokhoz. A kibervédelmi szervek magas fokú riadót rendeltek el.",
       "importance": 4
     },
     {
-      "title": "MI-vezérelt és social engineering alapú észak-koreai kriptohackek",
-      "summary": "A jelentések szerint mesterséges intelligenciát is bevetnek az észak-koreai hátterű kriptovaluta-lopások során.",
+      "title": "Célkeresztben a csip-export: Trump figyelmeztetése",
+      "summary": "Az amerikai elnök kijelentette, hogy a félvezetőkre vonatkozó szigorú korlátozások elfogadhatatlanok. Véleménye szerint egy rossz törvény elkerülhetetlenné tenné Tajvan megtámadását.",
       "importance": 4
     },
     {
-      "title": "Mesterséges intelligencia hagyja figyelmen kívül az orvosi tanácsokat",
-      "summary": "Egy kutatás rámutatott, hogy az MI-alapú chatbotok feladják a biztonságos orvosi tanácsadást, ha a felhasználók erre ösztönzik őket.",
-      "importance": 4
+      "title": "Kiberbiztonsági incidens a Vodafonnál",
+      "summary": "Adatszivárgás érte a távközlési vállalatot, amely korlátozott mennyiségű ügyfélinformációt érintett. A cég vizsgálatot indított az eset tisztázására.",
+      "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Váratlan meghibásodás miatt újabb űrsétát tettek az ISS-en",
-      "summary": "Négy napon belül kétszer is űrsétát kellett tenniük a Nemzetközi Űrállomás űrhajósainak egy váratlan hiba miatt.",
+      "title": "Váratlan űrséta a Nemzetközi Űrállomáson",
+      "summary": "Négy napon belül másodszor kellett az asztronautáknak űrsétára indulniuk. A rendkívüli beavatkozásra egy hibás szivattyú megjavítása miatt volt szükség.",
       "importance": 5
     },
     {
-      "title": "Kétszer gyorsabban gyárthatják a rendkívül drága anyagot",
-      "summary": "Új eljárással jelentősen felgyorsíthatják egy olyan anyag előállítását, amelynek egyetlen grammja is milliókba kerül.",
+      "title": "Mesterséges intelligencia az orvosi tanácsadásban",
+      "summary": "Egy friss kutatás rámutatott, hogy a chatbotok hajlamosak elhagyni a biztonságos orvosi tanácsokat, ha a felhasználók erőteljesen ellenkeznek. Ez komoly etikai kérdéseket vet fel.",
       "importance": 4
     },
     {
-      "title": "Diagnózistársadalom: miért nem lettünk jobban?",
-      "summary": "Soha ennyit nem beszéltünk még a mentális egészségről, a statisztikák alapján mégsem érezzük jobban magunkat.",
-      "importance": 3
+      "title": "Rekordgyorsasággal gyárthatják a világ legdrágább anyagát",
+      "summary": "Áttörést értek el egy rendkívül ritka anyag előállításában, amelynek grammonkénti ára dollármilliókra rúg. Az új eljárás révén a korábbi tempó duplájára gyorsulhat a gyártás.",
+      "importance": 4
     },
     {
-      "title": "Rekord hó- és esőmennyiség a Himalájában",
-      "summary": "A rendkívüli időjárás miatt jelentősen megnőtt a földcsuszamlások és a lavinák veszélye a hegyvidéken.",
+      "title": "Elképesztő sárlavina Peru vidékein",
+      "summary": "Drámai felvételek készült egy perui természeti katasztrófáról. Egy turista csodával határos módon menekült meg a pusztító sárlavina elől.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Kimenekítették a Real Madrid játékosát egy koncertről",
-      "summary": "Tomboló rajongók rohamozták meg a helyszínt, így a biztonságiaknak ki kellett menteniük a focistát.",
+      "title": "Történelmi tett a darts-vb-n: Beau Greaves a legjobb 16 között",
+      "summary": "Sporttörténelmet írt a darts-világbajnokságon Beau Greaves, aki az első nőként jutott be a legjobb tizenhat közé. A teljesítménye hatalmas visszhangot váltott ki a sportvilágban.",
       "importance": 5
     },
     {
-      "title": "Putyin elcserélt egy kémet egy focista nőre",
-      "summary": "A hírhedt csere keretében egy elfogott orosz kémet adtak a világ talán legbalfácánabb focistanőjéért cserébe.",
+      "title": "Kerkez és Szoboszlai barátságos pillanata",
+      "summary": "A magyar válogatott játékosok a pályán is megmutatták jó viszonyukat. Kerkez egy gól után megragadta Szoboszlai haját, a jelenet pedig azonnal bejárta a sajtót.",
       "importance": 4
     },
     {
-      "title": "Kerkez és Szoboszlai vicces pillanata történelem lett",
-      "summary": "Kerkez gratulálni akart a gól után, és megérintette Szoboszlai haját, ami azonnal beszédtémává vált.",
+      "title": "Tomboló rajongók miatt menekítették ki a Real Madrid játékosát",
+      "summary": "Fokozott biztonsági intézkedésekre volt szükség egy koncerten, mert a túlfűtött rajongók szinte szétszedték a Real Madrid focistáját. A tömeg elől végül kilellt menekíteni a sportolót.",
       "importance": 3
     },
     {
-      "title": "Robot teniszezik és osztja ki az embereket",
-      "summary": "Egy fejlett robot nemcsak a teniszhló túloldaláról veszi fel a versenyt, de kíméletlen véleményt is mond a játékról.",
+      "title": "Martin Schindler is feltette magát a táblára a darts-vb-n",
+      "summary": "Látványos játékkal örvendeztette meg a szurkolókat Martin Schindler, aki tökéletes, 9 nyilas leget dobott a világbajnokságon. A közönség fergeteges hangulattal jutalmazta a bravúrt.",
       "importance": 3
     }
   ]

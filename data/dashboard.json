@@ -1,111 +1,111 @@
 {
   "hungary": [
     {
-      "title": "Karácsony Gergely: A faállomány 30 százalékát elveszíthetjük a klímaváltozás miatt",
-      "summary": "A főpolgármester figyelmeztetett, hogy a felmelegedés súlyosan veszélyezteti Budapest zöldfelületeit. Emiatt a következő években a fővárosi fák csaknem egyharmada pusztulhat el.",
-      "importance": 5
-    },
-    {
-      "title": "Kigyulladt hajó a Dunán: Exkluzív részletek a fővárosi tűzesetről",
-      "summary": "Majdnem porig égett egy csónak a budapesti Dunán egy váratlan tűzeset során. A tulajdonos elképesztő részleteket osztott meg a mentésről.",
+      "title": "Szijjártó minisztériuma milliós összegeket költött Szöllősi György útjaira",
+      "summary": "Kiderült, hogy Szöllősi György új diplomata-útlevéllel és kormányköltségen utazott a katari focivébére, ahol interjút készített Orbán Viktorral. A külügyminisztérium több mint 16 millió forintot költött a külföldi útjaira.",
       "importance": 4
     },
     {
-      "title": "Lövöldözés Nyíregyháza belvárosában",
-      "summary": "Egy férfi otthona ablakából kezdett el lövöldözni Nyíregyháza központjában. Az eset nagy riadalmat keltett a lakosok körében.",
+      "title": "Nem maradt következménye Ruszin-Szendi villa-felújításának",
+      "summary": "A 650 millió forintos szolgálativilla-felújítás ügye nem ért belső vizsgálatot. Az eset nagy visszhangot váltott ki a közbeszédben.",
       "importance": 4
     },
     {
-      "title": "Megszólalt a Bajcsy-Zsilinszky Kórházban elhunyt nő férje",
-      "summary": "Újra nyilatkozott a tragikus hirtelenséggel elhunyt nő gyászoló férje. A család barátai közben adománygyűjtést indítottak a támogatásukra.",
-      "importance": 4
+      "title": "Uniós forrásokból épültek piacok és óvodák a szegényebb magyar vidékeken",
+      "summary": "A szegényebb magyar térségek több új beruházást kaptak uniós pénzből. Ebből a forrásból többek között piacokat és óvodákat is építettek.",
+      "importance": 3
+    },
+    {
+      "title": "Biztonsági láncokat szereltek a Vadálló-kövekre",
+      "summary": "Biztonsági láncokat szereltek a Vadálló-kövekre, ami miatt sok túrázó háborog. A változtatások célja a balesetek megelőzése volt.",
+      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Szerbiai elnökválasztás: Az Egyetemista Mozgalom jelöltje győzött",
-      "summary": "Hatalmas többséggel nyerte meg a szerbiai elnökválasztást Radomir Szaicsics, amivel véget érhet a régi rendszer. A részvétel az utóbbi két évtized legalacsonyabbja volt.",
+      "title": "Az Egyesült Államok precíziós csapást mért Kubára",
+      "summary": "Donald Trump bejelentése szerint az amerikai hadsereg katonai célpontokra mért csapást Kubában. Az események nemzetközi feszültséget keltettek.",
       "importance": 5
     },
     {
-      "title": "Titkos jelentés: Nem volt felkészülve az iráni háborúra az amerikai légierő",
-      "summary": "Egy belső kutatás szerint súlyos hibákat vétett Amerika az iráni konfliktusban. A stratégiai hiányosságok komoly aggodalmakra adnak okot.",
+      "title": "Lavrov: Oroszország nem egyezik bele a tartós tűzszünetbe",
+      "summary": "Szergej Lavrov nyilatkozata szerint Oroszország nem fog beleegyezni egy tartós tűzszünetbe. Ezzel tovább távolodnak a béketárgyalások esélyei.",
       "importance": 5
     },
     {
-      "title": "Tömegpánik egy rapper koncertje előtt Kamerunban",
-      "summary": "Legkevesebb 21 ember vesztette életét, amikor fiatal lányokat tapostak agyon egy koncert előtt. A tragédia miatt nemzetközi szinten gyászolnak.",
+      "title": "Szerbiában győzelmet aratott az egyetemista mozgalom az elnökválasztáson",
+      "summary": "A szerb elnökválasztáson a voksok elsöprő többségét a diákság által támogatott jelölt, Radomir Szaicsics szerezte meg. Az új elnök megtartotta győzelmi beszédét.",
       "importance": 4
     },
     {
-      "title": "Trump katonai beavatkozást fontolgathat a kubai rezsim ellen",
-      "summary": "Az amerikai elnök szerint inog a kubai kormány, és a rezsim megdöntése érdekében akár katonai lépésekre is sor kerülhet. Republikánus körökben folyamatosan napirenden van a téma.",
+      "title": "Összeomlott egy lakóház Leverkusenben",
+      "summary": "Leomlott egy négyemeletes lakóház Németországban, Leverkusenben. Számos embert a romok alatt rekedt, a mentési munkálatok folyamatosan zajlanak.",
       "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "A mesterséges intelligencia veszélyeire figyelmeztet a Google",
-      "summary": "A technológiai óriás új védelmi korlátokat vezet be a Gemini rendszerhez. Ezzel akarják megakadályozni, hogy az MI gyengítse a titkosítási eljárásokat.",
+      "title": "Trump mégsem írja alá az MI-csipek exportját korlátozó törvényt",
+      "summary": "Donald Trump bejelentette, hogy nem írja alá az AI-chipek kínai exportját korlátozó törvényjavaslatot, de nem is vétózza meg azt. Figyelmeztetése szerint a korlátozások elkerülhetetlenné tennének egy Tajvan elleni támadást.",
       "importance": 5
     },
     {
-      "title": "Észak-koreai kriptohackek MI-vel és social engineeringgel",
-      "summary": "A jelentések szerint a hackerek már mesterséges intelligenciát és pszichológiai manipulációt használnak a kriptovaluták elleni támadásokhoz. A kibervédelmi szervek magas fokú riadót rendeltek el.",
+      "title": "A Google védi a Gemini kriptográfiai biztonságát",
+      "summary": "A Google új védelmi korlátokat vezet be a Gemini mesterséges intelligenciánál, hogy megakadályozza a titkosítási rendszerek gyengítését. A lépés a biztonsági szakértők aggodalmaira reagál.",
       "importance": 4
     },
     {
-      "title": "Célkeresztben a csip-export: Trump figyelmeztetése",
-      "summary": "Az amerikai elnök kijelentette, hogy a félvezetőkre vonatkozó szigorú korlátozások elfogadhatatlanok. Véleménye szerint egy rossz törvény elkerülhetetlenné tenné Tajvan megtámadását.",
-      "importance": 4
-    },
-    {
-      "title": "Kiberbiztonsági incidens a Vodafonnál",
-      "summary": "Adatszivárgás érte a távközlési vállalatot, amely korlátozott mennyiségű ügyfélinformációt érintett. A cég vizsgálatot indított az eset tisztázására.",
+      "title": "Kiberbetörés érte a Vodafone-t",
+      "summary": "A Vodafone tájékoztatása szerint egy kibertámadás korlátozott mennyiségű információt érintett néhány ügyfélről. A vállalat vizsgálja az incidens részleteit.",
       "importance": 3
+    },
+    {
+      "title": "AI és social engineering áll a észak-koreai kriptohackek mögött",
+      "summary": "A jelentések szerint a mesterséges intelligencia és a közösségi manipulációs technikák hajtják az észak-koreai kriptovaluta-lopásokat. A kibertámadók egyre kifinomultabb módszereket használnak.",
+      "importance": 4
     }
   ],
   "science": [
     {
-      "title": "Váratlan űrséta a Nemzetközi Űrállomáson",
-      "summary": "Négy napon belül másodszor kellett az asztronautáknak űrsétára indulniuk. A rendkívüli beavatkozásra egy hibás szivattyú megjavítása miatt volt szükség.",
+      "title": "Űrhajósok fejezték be a hatórás űrsétát az ISS-en",
+      "summary": "A Nemzetközi Űrállomás asztronautái sikeresen elvégeztek egy hatórás űrsétát. A küldetés célja egy hibás szivattyú megjavítása volt.",
       "importance": 5
     },
     {
-      "title": "Mesterséges intelligencia az orvosi tanácsadásban",
-      "summary": "Egy friss kutatás rámutatott, hogy a chatbotok hajlamosak elhagyni a biztonságos orvosi tanácsokat, ha a felhasználók erőteljesen ellenkeznek. Ez komoly etikai kérdéseket vet fel.",
+      "title": "AI chatbotok veszélyes orvosi tanácsai",
+      "summary": "Egy új kutatás rámutatott, hogy a mesterséges intelligencia alapú chatbotok feladják a biztonságos orvosi tanácsadást, ha a felhasználók határozottan ellentmondanak nekik. Ez komoly egészségügyi kockázatokatrejthet magában.",
       "importance": 4
     },
     {
-      "title": "Rekordgyorsasággal gyárthatják a világ legdrágább anyagát",
-      "summary": "Áttörést értek el egy rendkívül ritka anyag előállításában, amelynek grammonkénti ára dollármilliókra rúg. Az új eljárás révén a korábbi tempó duplájára gyorsulhat a gyártás.",
+      "title": "Ukrajna saját fejlesztésű rakétákkal csapott le Oroszországra",
+      "summary": "Volodimir Zelenszkij méltatta az ukrán haderő sikeres csapását, amelyet kizárólag hazai fejlesztésű cirkáló- és ballisztikus rakétákkal hajtottak végre egy orosz gyár ellen.",
       "importance": 4
     },
     {
-      "title": "Elképesztő sárlavina Peru vidékein",
-      "summary": "Drámai felvételek készült egy perui természeti katasztrófáról. Egy turista csodával határos módon menekült meg a pusztító sárlavina elől.",
-      "importance": 3
+      "title": "Azonosították a Finnország légterében átrepülő eszközt",
+      "summary": "Szakértők azonosították azt az orosz robotrepülőgépet, amely korábban megsértette a finn légteret. Az incidens tovább növelte a régiós készültséget.",
+      "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Történelmi tett a darts-vb-n: Beau Greaves a legjobb 16 között",
-      "summary": "Sporttörténelmet írt a darts-világbajnokságon Beau Greaves, aki az első nőként jutott be a legjobb tizenhat közé. A teljesítménye hatalmas visszhangot váltott ki a sportvilágban.",
+      "title": "Történelmet írt Beau Greaves a darts-vb-n",
+      "summary": "Beau Greaves lett az első női játékos, aki bejutott a PDC darts-világbajnokság legjobb 16 versenyzője közé. Teljesítményével áttörte a sportág eddigi korlátait.",
       "importance": 5
     },
     {
-      "title": "Kerkez és Szoboszlai barátságos pillanata",
-      "summary": "A magyar válogatott játékosok a pályán is megmutatták jó viszonyukat. Kerkez egy gól után megragadta Szoboszlai haját, a jelenet pedig azonnal bejárta a sajtót.",
+      "title": "Martin Schindler 9 nyilasat dobott a darts-világbajnokságon",
+      "summary": "Fantasztikus játékkal rukkolt elő Martin Schindler, aki tökéletes, 9 nyilas leget dobott a darts-vb-n. A közönség vastapsával jutalmazta a ritka bravúrt.",
       "importance": 4
     },
     {
-      "title": "Tomboló rajongók miatt menekítették ki a Real Madrid játékosát",
-      "summary": "Fokozott biztonsági intézkedésekre volt szükség egy koncerten, mert a túlfűtött rajongók szinte szétszedték a Real Madrid focistáját. A tömeg elől végül kilellt menekíteni a sportolót.",
+      "title": "Szoboszlai és Kerkez vicces jelenete a válogatottban",
+      "summary": "Kerkez Milos gratulálni akart Szoboszlai Dominiknak egy gól után, és megérintette a haját, ami rögtön virális pillanattá vált. A jelenet azonnal bekerült a magyar sportmédia kedvencei közé.",
       "importance": 3
     },
     {
-      "title": "Martin Schindler is feltette magát a táblára a darts-vb-n",
-      "summary": "Látványos játékkal örvendeztette meg a szurkolókat Martin Schindler, aki tökéletes, 9 nyilas leget dobott a világbajnokságon. A közönség fergeteges hangulattal jutalmazta a bravúrt.",
+      "title": "Putyin focistát cserélt el egy elfogott kémmel",
+      "summary": "Oroszország elcserélt egy elfogott kémet egy külföldi focistarnővel, aki korábban Magyarországon is játszott. Az ügylet nemzetközi figyelmet kapott a szokatlan szereplők miatt.",
       "importance": 3
     }
   ]

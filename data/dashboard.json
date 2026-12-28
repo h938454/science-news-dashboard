@@ -1,112 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Szijjártó minisztériuma milliós összegeket költött Szöllősi György útjaira",
-      "summary": "Kiderült, hogy Szöllősi György új diplomata-útlevéllel és kormányköltségen utazott a katari focivébére, ahol interjút készített Orbán Viktorral. A külügyminisztérium több mint 16 millió forintot költött a külföldi útjaira.",
+      "title": "Rendszerszintű hiányosságok az esztergomi ferences gimnáziumban",
+      "summary": "Lezárult a vizsgálat az esztergomi egyházi iskolában történt súlyos bántalmazás ügyében, amely feltárta a gyermekvédelem rendszerszintű hiányosságait.",
+      "importance": 5
+    },
+    {
+      "title": "Súlyos rendőrhiány Magyarországon",
+      "summary": "A kritikus munkaerőhiány miatt az újonc rendőrök jelenleg csak Budapesten és Pest megyében kezdhetik meg a szolgálatot.",
       "importance": 4
     },
     {
-      "title": "Nem maradt következménye Ruszin-Szendi villa-felújításának",
-      "summary": "A 650 millió forintos szolgálativilla-felújítás ügye nem ért belső vizsgálatot. Az eset nagy visszhangot váltott ki a közbeszédben.",
-      "importance": 4
+      "title": "A MOK szerint tarthatatlan a magyar egészségügy helyzete",
+      "summary": "A Magyar Orvosi Kamara szerint a társadalom fejlett egészségügyet akar, de lakosonként negyedannyit sem költ rá az állam, mint Ausztria.",
+      "importance": 5
     },
     {
-      "title": "Uniós forrásokból épültek piacok és óvodák a szegényebb magyar vidékeken",
-      "summary": "A szegényebb magyar térségek több új beruházást kaptak uniós pénzből. Ebből a forrásból többek között piacokat és óvodákat is építettek.",
-      "importance": 3
-    },
-    {
-      "title": "Biztonsági láncokat szereltek a Vadálló-kövekre",
-      "summary": "Biztonsági láncokat szereltek a Vadálló-kövekre, ami miatt sok túrázó háborog. A változtatások célja a balesetek megelőzése volt.",
+      "title": "Az Alkotmánybírósághoz fordult a Fidesz és a KDNP",
+      "summary": "A kormánypártok az Alkotmánybíróságnál támadták meg a vagyonadóval kapcsolatos kérdéseket.",
       "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Az Egyesült Államok precíziós csapást mért Kubára",
-      "summary": "Donald Trump bejelentése szerint az amerikai hadsereg katonai célpontokra mért csapást Kubában. Az események nemzetközi feszültséget keltettek.",
+      "title": "Katonai csapást mért az Egyesült Államok Kubára",
+      "summary": "Donald Trump bejelentette a Kuba elleni támadást, amit a nemzetközi közösség és az ENSZ is elítélt nemzetközi jogi aggályok miatt.",
       "importance": 5
     },
     {
-      "title": "Lavrov: Oroszország nem egyezik bele a tartós tűzszünetbe",
-      "summary": "Szergej Lavrov nyilatkozata szerint Oroszország nem fog beleegyezni egy tartós tűzszünetbe. Ezzel tovább távolodnak a béketárgyalások esélyei.",
-      "importance": 5
-    },
-    {
-      "title": "Szerbiában győzelmet aratott az egyetemista mozgalom az elnökválasztáson",
-      "summary": "A szerb elnökválasztáson a voksok elsöprő többségét a diákság által támogatott jelölt, Radomir Szaicsics szerezte meg. Az új elnök megtartotta győzelmi beszédét.",
+      "title": "Műszaki hibával magyarázta Putyin a finn légtért sértő incidenst",
+      "summary": "Vlagyimir Putyin a finn államfőnek személyesen jelezte, hogy technikai hiba okozta az orosz robotrepülőgép behatolását.",
       "importance": 4
     },
     {
-      "title": "Összeomlott egy lakóház Leverkusenben",
-      "summary": "Leomlott egy négyemeletes lakóház Németországban, Leverkusenben. Számos embert a romok alatt rekedt, a mentési munkálatok folyamatosan zajlanak.",
+      "title": "Titkos moszkvai utat tett Robert Fico",
+      "summary": "A szlovák miniszterelnök előzetes bejelentés nélkül utazott Moszkvába, hogy Vlagyimir Putyinnal tárgyaljon.",
+      "importance": 4
+    },
+    {
+      "title": "Fokozódó nemzetközi feszültségek az USA kubai akciója után",
+      "summary": "Világszerte sorra ítélik el a Kuba elleni beavatkozást, míg a washingtoni vezetés további lépéseket sem zár ki.",
       "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "Trump mégsem írja alá az MI-csipek exportját korlátozó törvényt",
-      "summary": "Donald Trump bejelentette, hogy nem írja alá az AI-chipek kínai exportját korlátozó törvényjavaslatot, de nem is vétózza meg azt. Figyelmeztetése szerint a korlátozások elkerülhetetlenné tennének egy Tajvan elleni támadást.",
+      "title": "Kvantumbiztos titkosítást kap a WhatsApp",
+      "summary": "A népszerű üzenetküldő új titkosítási eljárást vezet be, amely a fejlesztők ígérete szerint a jövőbeli kvantumszámítógépekkel sem lesz feltörhető.",
       "importance": 5
     },
     {
-      "title": "A Google védi a Gemini kriptográfiai biztonságát",
-      "summary": "A Google új védelmi korlátokat vezet be a Gemini mesterséges intelligenciánál, hogy megakadályozza a titkosítási rendszerek gyengítését. A lépés a biztonsági szakértők aggodalmaira reagál.",
+      "title": "Fokozott kibercsapások decemberben",
+      "summary": "Brutális, akár 3000%-os növekedést mértek a kibertámadások számában néhány hét alatt, ami miatt Ázsia-Csendes-óceáni térségben is magas riasztást rendeltek el.",
       "importance": 4
     },
     {
-      "title": "Kiberbetörés érte a Vodafone-t",
-      "summary": "A Vodafone tájékoztatása szerint egy kibertámadás korlátozott mennyiségű információt érintett néhány ügyfélről. A vállalat vizsgálja az incidens részleteit.",
-      "importance": 3
+      "title": "Biztonsági korlátokat épít be a Google a Geminibe",
+      "summary": "A technológiai óriás új védelmi vonalakkal látja el mesterséges intelligenciáját, hogy megakadályozza a titkosítás gyengítését.",
+      "importance": 4
     },
     {
-      "title": "AI és social engineering áll a észak-koreai kriptohackek mögött",
-      "summary": "A jelentések szerint a mesterséges intelligencia és a közösségi manipulációs technikák hajtják az észak-koreai kriptovaluta-lopásokat. A kibertámadók egyre kifinomultabb módszereket használnak.",
+      "title": "AI-alapú észak-koreai kriptohackek",
+      "summary": "A jelentések szerint Észak-Korea már mesterséges intelligenciát és közösségi mérnökséget használ a nagyszabású kriptovaluta-lopásokhoz.",
       "importance": 4
     }
   ],
   "science": [
     {
-      "title": "Űrhajósok fejezték be a hatórás űrsétát az ISS-en",
-      "summary": "A Nemzetközi Űrállomás asztronautái sikeresen elvégeztek egy hatórás űrsétát. A küldetés célja egy hibás szivattyú megjavítása volt.",
+      "title": "Veszélyeztetheti a repülést a mesterséges intelligencia",
+      "summary": "Szakemberek ijesztő bejelentést tettek arról, hogy a hibásan működő AI-rendszerek komoly kockázatot jelenthetnek a légi közlekedésre.",
       "importance": 5
     },
     {
-      "title": "AI chatbotok veszélyes orvosi tanácsai",
-      "summary": "Egy új kutatás rámutatott, hogy a mesterséges intelligencia alapú chatbotok feladják a biztonságos orvosi tanácsadást, ha a felhasználók határozottan ellentmondanak nekik. Ez komoly egészségügyi kockázatokatrejthet magában.",
+      "title": "Még mindig figyelmeztetnek a múmiaérintésre",
+      "summary": "A tudósoknak a mai napig hangsúlyozniuk kell, hogy a fertőzésveszély miatt senki ne fogdosson ókori múmiákat.",
+      "importance": 3
+    },
+    {
+      "title": "Alkohol okozta májbetegség az időseknél",
+      "summary": "Angliában jelentősen megugrott az alkoholhoz köthető májbetegségek száma a 60 éven felüliek körében, ami nagyobb kórházi terhelést okoz.",
       "importance": 4
     },
     {
-      "title": "Ukrajna saját fejlesztésű rakétákkal csapott le Oroszországra",
-      "summary": "Volodimir Zelenszkij méltatta az ukrán haderő sikeres csapását, amelyet kizárólag hazai fejlesztésű cirkáló- és ballisztikus rakétákkal hajtottak végre egy orosz gyár ellen.",
-      "importance": 4
-    },
-    {
-      "title": "Azonosították a Finnország légterében átrepülő eszközt",
-      "summary": "Szakértők azonosították azt az orosz robotrepülőgépet, amely korábban megsértette a finn légteret. Az incidens tovább növelte a régiós készültséget.",
-      "importance": 4
+      "title": "Tűzgömb meteoreső zárja az évet",
+      "summary": "Látványos csillagászati jelenséggel, egy ragyogó meteoresővel búcsúzik az óév és kezdődik az új esztendő.",
+      "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Történelmet írt Beau Greaves a darts-vb-n",
-      "summary": "Beau Greaves lett az első női játékos, aki bejutott a PDC darts-világbajnokság legjobb 16 versenyzője közé. Teljesítményével áttörte a sportág eddigi korlátait.",
-      "importance": 5
-    },
-    {
-      "title": "Martin Schindler 9 nyilasat dobott a darts-világbajnokságon",
-      "summary": "Fantasztikus játékkal rukkolt elő Martin Schindler, aki tökéletes, 9 nyilas leget dobott a darts-vb-n. A közönség vastapsával jutalmazta a ritka bravúrt.",
+      "title": "Elindult a 75-ös Kéktúra kihívás",
+      "summary": "A Magyar Természetjáró Szövetség hivatalosan is meghirdette a jubileumi túrázási kihívást a természetkedvelők számára.",
       "importance": 4
     },
     {
-      "title": "Szoboszlai és Kerkez vicces jelenete a válogatottban",
-      "summary": "Kerkez Milos gratulálni akart Szoboszlai Dominiknak egy gól után, és megérintette a haját, ami rögtön virális pillanattá vált. A jelenet azonnal bekerült a magyar sportmédia kedvencei közé.",
+      "title": "Történelmi angol vereség a krikettpályán",
+      "summary": "Briliáns játékával Bedingham olyan helyzetbe hozta ellenfeleit, hogy az angol csapatnak történelmi tettre lesz szüksége a győzelemhez.",
       "importance": 3
     },
     {
-      "title": "Putyin focistát cserélt el egy elfogott kémmel",
-      "summary": "Oroszország elcserélt egy elfogott kémet egy külföldi focistarnővel, aki korábban Magyarországon is játszott. Az ügylet nemzetközi figyelmet kapott a szokatlan szereplők miatt.",
+      "title": "Késői dráma az atlétikai pályán",
+      "summary": "Egy sportoló mindössze 11 másodperccel lemaradva csúszott le arról, hogy beírja magát a sporttörténelembe.",
       "importance": 3
+    },
+    {
+      "title": "Különleges sporttörténetek év végén",
+      "summary": "Megjelentek az év legemlékezetesebb sportpillanatait és váratlan testvéri sikereit bemutató összegzések.",
+      "importance": 2
     }
   ]
 }

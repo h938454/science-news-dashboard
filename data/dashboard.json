@@ -1,112 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Rendszerszintű hiányosságok az esztergomi ferences gimnáziumban",
-      "summary": "Lezárult a vizsgálat az esztergomi egyházi iskolában történt súlyos bántalmazás ügyében, amely feltárta a gyermekvédelem rendszerszintű hiányosságait.",
+      "title": "Krekó Péter vezetésével tényellenőrző szerkesztőséget szervez a közmédia",
+      "summary": "Krekó Péter veszi át a közmédia új tényellenőrző szerkesztőségének vezetését. A bejelentés nagy visszhangot váltott ki a hazai sajtóban.",
       "importance": 5
     },
     {
-      "title": "Súlyos rendőrhiány Magyarországon",
-      "summary": "A kritikus munkaerőhiány miatt az újonc rendőrök jelenleg csak Budapesten és Pest megyében kezdhetik meg a szolgálatot.",
+      "title": "Az Európai Bizottsághoz fordul a Fidesz az Euronews híre miatt",
+      "summary": "A Fidesz írásban fordul az Európai Bizottsághoz, miután az Euronews arról írt, hogy Magyar Péterék már a választások előtt egyeztettek von der Leyennel. A kormánypárt tisztázást követel az ügyben.",
       "importance": 4
     },
     {
-      "title": "A MOK szerint tarthatatlan a magyar egészségügy helyzete",
-      "summary": "A Magyar Orvosi Kamara szerint a társadalom fejlett egészségügyet akar, de lakosonként negyedannyit sem költ rá az állam, mint Ausztria.",
-      "importance": 5
+      "title": "Januártól Juhász Hajnalka a KDNP új frakcióvezetője",
+      "summary": "Változás történik a KDNP parlamenti frakciójának élén, Rétvári Bencét Juhász Hajnalka váltja januárban. A döntést a párt hivatalosan is megerősítette.",
+      "importance": 4
     },
     {
-      "title": "Az Alkotmánybírósághoz fordult a Fidesz és a KDNP",
-      "summary": "A kormánypártok az Alkotmánybíróságnál támadták meg a vagyonadóval kapcsolatos kérdéseket.",
-      "importance": 3
+      "title": "Az Alkotmánybírósághoz fordult a Fidesz és a KDNP a vagyonadó miatt",
+      "summary": "A kormánypártok az Alkotmánybírósághoz nyújtottak be indítványt a vagyonadóval kapcsolatban. Ezzel kívánják megakadályozni a vitatott intézkedések bevezetését.",
+      "importance": 4
     }
   ],
   "world": [
     {
-      "title": "Katonai csapást mért az Egyesült Államok Kubára",
-      "summary": "Donald Trump bejelentette a Kuba elleni támadást, amit a nemzetközi közösség és az ENSZ is elítélt nemzetközi jogi aggályok miatt.",
+      "title": "Putyin elismerte, hogy orosz robotrepülőgép hatolt be a finn légtérbe",
+      "summary": "Vlagyimir Putyin közölte a finn elnökkel, hogy egy műszaki hiba következtében tévedett finn területre az orosz robotrepülőgép. Az eset miatt mindkét országban magas szintű diplomáciai egyeztetések indultak.",
       "importance": 5
     },
     {
-      "title": "Műszaki hibával magyarázta Putyin a finn légtért sértő incidenst",
-      "summary": "Vlagyimir Putyin a finn államfőnek személyesen jelezte, hogy technikai hiba okozta az orosz robotrepülőgép behatolását.",
+      "title": "Macron és az ENSZ szerint a Kuba elleni amerikai csapások sértik a nemzetközi jogot",
+      "summary": "Franciaország és az ENSZ is elítélte az Egyesült Államok Kuba elleni katonai akcióit, amelyek elmondásuk szerint ellentétesek a nemzetközi joggal. A helyzet tovább élezi a feszültséget a karibi térségben.",
+      "importance": 5
+    },
+    {
+      "title": "Hat embert még keresnek a leverkuseni házomlás romjai között",
+      "summary": "Intenzív kutató-mentő munkálatok zajlanak Leverkusenben egy épületomlást követően. A hatóságok attól tartanak, hogy további áldozatok is lehetnek a törmelék alatt.",
       "importance": 4
     },
     {
-      "title": "Titkos moszkvai utat tett Robert Fico",
-      "summary": "A szlovák miniszterelnök előzetes bejelentés nélkül utazott Moszkvába, hogy Vlagyimir Putyinnal tárgyaljon.",
-      "importance": 4
-    },
-    {
-      "title": "Fokozódó nemzetközi feszültségek az USA kubai akciója után",
-      "summary": "Világszerte sorra ítélik el a Kuba elleni beavatkozást, míg a washingtoni vezetés további lépéseket sem zár ki.",
+      "title": "Fokozott erejű orosz támadásokra számít Ukrajna az év utolsó napjaiban",
+      "summary": "Az ukrán vezetés figyelmeztetést adott ki az év végére várható fokozott orosz légitámadások veszélye miatt. Az országszerte érvényben lévő légiriadókra és fokozott készültségre szólítják fel a lakosságot.",
       "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "Kvantumbiztos titkosítást kap a WhatsApp",
-      "summary": "A népszerű üzenetküldő új titkosítási eljárást vezet be, amely a fejlesztők ígérete szerint a jövőbeli kvantumszámítógépekkel sem lesz feltörhető.",
+      "title": "Kibertámadás miatt napok óta elérhetetlen a világ egyik legrangosabb tudományos folyóirata",
+      "summary": "Karácsony óta technikai problémák és kibertámadások bénítják a világ egyik vezető tudományos folyóiratának online felületét. A szakemberek folyamatosan dolgoznak a rendszer helyreállításán.",
       "importance": 5
     },
     {
-      "title": "Fokozott kibercsapások decemberben",
-      "summary": "Brutális, akár 3000%-os növekedést mértek a kibertámadások számában néhány hét alatt, ami miatt Ázsia-Csendes-óceáni térségben is magas riasztást rendeltek el.",
+      "title": "Google: új védelmi korlátokat építenek be a Gemini mesterséges intelligenciába",
+      "summary": "A Google bejelentése szerint olyan új biztonsági korlátokkal látják el a Gemini modellt, amelyek megakadályozzák a titkosítások gyengítését. Ezzel a lépéssel a kiberbiztonsági kockázatokat kívánják csökkenteni.",
       "importance": 4
     },
     {
-      "title": "Biztonsági korlátokat épít be a Google a Geminibe",
-      "summary": "A technológiai óriás új védelmi vonalakkal látja el mesterséges intelligenciáját, hogy megakadályozza a titkosítás gyengítését.",
+      "title": "Vodafone: kibertámadás érte az ügyfelek korlátozott adatait",
+      "summary": "A Vodafone tájékoztatása szerint egy nemrégi kibertámadás során néhány ügyfél korlátozott adataihoz férhettek hozzá illetéktelenek. A cég vizsgálatot indított és értesítette az érintetteket.",
       "importance": 4
     },
     {
-      "title": "AI-alapú észak-koreai kriptohackek",
-      "summary": "A jelentések szerint Észak-Korea már mesterséges intelligenciát és közösségi mérnökséget használ a nagyszabású kriptovaluta-lopásokhoz.",
-      "importance": 4
+      "title": "A mesterséges intelligencia új biztonsági réseket hozhat a munkavállalók számára",
+      "summary": "Elemzők szerint 2027-ben a mesterséges intelligencia széleskörű elterjedése újabb biztonsági kihívásokat és javítandó réseket szül a munkahelyeken. A cégeknek fokozott figyelmet kell fordítaniuk az adatvédelemre.",
+      "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Veszélyeztetheti a repülést a mesterséges intelligencia",
-      "summary": "Szakemberek ijesztő bejelentést tettek arról, hogy a hibásan működő AI-rendszerek komoly kockázatot jelenthetnek a légi közlekedésre.",
+      "title": "Életre kel a gyógyító tapasz, ha fellángol az ekcéma",
+      "summary": "Új fejlesztésű, intelligens gyógyító tapaszt hoztak létre kutatók, amely az ekcéma tüneteinek fellángolásakor aktiválódik. Ez a technológia célzottabb és gyorsabb kezelést biztosíthat a betegek számára.",
       "importance": 5
     },
     {
-      "title": "Még mindig figyelmeztetnek a múmiaérintésre",
-      "summary": "A tudósoknak a mai napig hangsúlyozniuk kell, hogy a fertőzésveszély miatt senki ne fogdosson ókori múmiákat.",
-      "importance": 3
+      "title": "Kutatások szerint a szemaglutid lelassíthatja az öregedést is",
+      "summary": "Több friss kutatás is arra utal, hogy a népszerű fogyasztószerekben található szemaglutid hatóanyag nemcsak a súlyvesztést segíti, hanem az öregedési folyamatokat is lelassíthatja. A tudósok most a pontos biológiai mechanizmusokat vizsgálják.",
+      "importance": 5
     },
     {
-      "title": "Alkohol okozta májbetegség az időseknél",
-      "summary": "Angliában jelentősen megugrott az alkoholhoz köthető májbetegségek száma a 60 éven felüliek körében, ami nagyobb kórházi terhelést okoz.",
+      "title": "Helyreállította az artPortal elveszett szövegeit a Godot Intézet",
+      "summary": "A Godot Intézet sikeresen megmentette és helyreállította az internetről váratlanul eltűnt fontos magyar képzőművészeti archívum, az artPortal szövegeit. Ezzel sikerült megőrizni a hazai művészeti élet jelentős dokumentumait.",
       "importance": 4
     },
     {
-      "title": "Tűzgömb meteoreső zárja az évet",
-      "summary": "Látványos csillagászati jelenséggel, egy ragyogó meteoresővel búcsúzik az óév és kezdődik az új esztendő.",
+      "title": "Jelentősen bővült az energia-tárolási kapacitás az elmúlt évben",
+      "summary": "A friss adatok szerint a globális energiatárolás hatalmas növekedésen ment keresztül, ami stabilabbá teszi a megújuló energiaforrások integrálását. A jövőbeli kilátások még biztatóbbak a technológiai fejlődés miatt.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Elindult a 75-ös Kéktúra kihívás",
-      "summary": "A Magyar Természetjáró Szövetség hivatalosan is meghirdette a jubileumi túrázási kihívást a természetkedvelők számára.",
+      "title": "Meglepetés a darts-vb-n: elképesztő fordítással ejtették ki a tavalyi döntőst",
+      "summary": "Drámai küzdelemben búcsúzott a darts-világbajnokság tavalyi döntőse, miután ellenfele bravúros fordítást hajtott végre a mérkőzés hajrájában. A találkozó az idei torna egyik legnagyobb szenzációját hozta.",
+      "importance": 5
+    },
+    {
+      "title": "Kizárták a 100 kilométeres terepfutóverseny győztesét egy töltőkábel miatt",
+      "summary": "Váratlan fordítással fosztották meg a győzelemtől a 100 kilométeres terepfutóverseny első helyezettjét egy szabálytalanul használt töltőkábel miatt. A versenybíróság szigorúan büntette a sportszabályzat megszegését.",
       "importance": 4
     },
     {
-      "title": "Történelmi angol vereség a krikettpályán",
-      "summary": "Briliáns játékával Bedingham olyan helyzetbe hozta ellenfeleit, hogy az angol csapatnak történelmi tettre lesz szüksége a győzelemhez.",
-      "importance": 3
+      "title": "Kubatov Gábor Izraelben kereshet befektetőket a Fradinak",
+      "summary": "Sajtóhírek szerint Kubatov Gábor Izraelbe látogatott, hogy új befektetőket találjon a Ferencváros számára. A klub nemzetközi szintű fejlődéséhez kulcsfontosságúak lehetnek az új partnerségek.",
+      "importance": 4
     },
     {
-      "title": "Késői dráma az atlétikai pályán",
-      "summary": "Egy sportoló mindössze 11 másodperccel lemaradva csúszott le arról, hogy beírja magát a sporttörténelembe.",
+      "title": "Világ legjobb fiatal vonósnégyesei találkoznak 2027-ben Budapesten",
+      "summary": "Budapest ad otthont 2027-ben a világ legkiemelkedőbb fiatal vonósnégyeseinek találkozójának. A rangos zenei eseményre a klasszikus zene legígéretesebb tehetségei érkeznek a magyar fővárosba.",
       "importance": 3
-    },
-    {
-      "title": "Különleges sporttörténetek év végén",
-      "summary": "Megjelentek az év legemlékezetesebb sportpillanatait és váratlan testvéri sikereit bemutató összegzések.",
-      "importance": 2
     }
   ]
 }

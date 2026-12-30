@@ -1,112 +1,112 @@
 {
   "hungary": [
     {
+      "title": "A kormány átalakítja a cégautóadót, a céges Lamborghinik mellett az olcsóbb autókat is érintheti",
+      "summary": "A kormány a céges luxusautók mellett az olcsóbb gépjárműveket is célba veszi, így egy szerényebb Opel után is jelentősen megnőhet az adóterh.",
+      "importance": 4
+    },
+    {
       "title": "Csődvédelmet kért az Akvárium Klub",
-      "summary": "Csődvédelmet kért az Akvárium Klub, miután elfajult a pénzügyi vitájuk a tulajdonos MNV-vel.",
+      "summary": "Pénzügyi viták miatt csődvédelmet kért a főváros egyik legnépszerűbb szórakozóhelye, az Akvárium Klub az állami tulajdonossal.",
       "importance": 5
     },
     {
-      "title": "Átszervezi birodalmát Mészáros Lőrinc",
-      "summary": "Átszervezi a választás óta bezuhant tőzsdei birodalmát Mészáros Lőrinc.",
+      "title": "Kiemelt beruházás lett a Kőbánya-Kispest–Lajosmizse–Kecskemét vasútvonal",
+      "summary": "Hivatalosan is kiemelt beruházássá nyilvánították a Kőbánya-Kispest és Kecskemét közötti vasútvonal fejlesztését.",
       "importance": 4
     },
     {
-      "title": "Kiemelt beruházás lett a lajosmizsei vasútvonal fejlesztése",
-      "summary": "Kiemelt beruházássá vált a Kőbánya-Kispest–Lajosmizse–Kecskemét vasútvonal fejlesztése.",
+      "title": "Megszüntetik a vagyonos külföldieknek kedvező kormányzati programot",
+      "summary": "A kabinet úgy döntött, hogy megszünteti a gazdag külföldi befektetőknek szóló kedvezményes programot.",
       "importance": 4
-    },
-    {
-      "title": "Kirúgták Kiss-B. Atillát az Operettszínház éléről",
-      "summary": "Visszaélések miatt menesztették Kiss-B. Atillát az Operettszínház éléről.",
-      "importance": 5
     }
   ],
   "world": [
     {
-      "title": "Amerika megvédését magyarázta az ENSZ-ben a nagykövet",
-      "summary": "Amerikát kellett megvédeni Kubától a washingtoni nagykövet szerint egy rendkívüli ENSZ-ülésen, amelyet Kína és Oroszország is bírált.",
+      "title": "Izraeli hírszerzési adatok alapján figyelmeztették Trumpot a kubai iráni drónokra",
+      "summary": "Az izraeli titkosszolgálat tájékoztatása szerint Irán drónokat szállíthatott Kubának, amelyek akár amerikai területeket is elérhetnek.",
       "importance": 5
     },
     {
-      "title": "Tusk bizonyítékokat küld Putyinnak",
-      "summary": "Donald Tusk bizonyítékokat küld Vlagyimir Putyinnak arról, hogy orosz drón zuhant le Lengyelországban.",
+      "title": "Az Egyesült Államok naponta egyeztet Kubával a katonai csapások után",
+      "summary": "Washington és Havanna folyamatos kapcsolatban áll egymással a közelmúltbeli amerikai katonai akciókat követően.",
       "importance": 4
     },
     {
-      "title": "Fidel Castro lánya üzent Miamiból",
-      "summary": "Fidel Castro lánya Miamiból üzent a családjának, kijelentve, hogy néha fel kell adni.",
-      "importance": 3
+      "title": "ENSZ-vita bontakozott ki a Kuba elleni amerikai fellépés miatt",
+      "summary": "A Biztonsági Tanács ülésén megosztották a véleményeket az Egyesült Államok kubai katonai akciói, amelyek feszültséget keltettek a szövetségesek között is.",
+      "importance": 4
     },
     {
-      "title": "Tizenegy éves lett Mongólia legfőbb buddhista vezetője",
-      "summary": "Beiktatták tizenegy éves korában Mongólia legfőbb buddhista vezetőjét.",
+      "title": "Elhunyt Philomena Lee, akinek története Oscar-jelölésű filmet inspirált",
+      "summary": "93 éves korában elhunyt Philomena Lee, aki évtizedekig kereste örökbe adott fiát; küzdelméről híres film is készült.",
       "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "A Meta mesterséges intelligenciájáról árultak el részleteket",
-      "summary": "Miközben a Meta a mesterséges intelligenciáról szóló sikertörténeteket hirdetett, a cég vezető AI-szakembere magánbeszélgetésekben más képet festett.",
+      "title": "Hekkerek ellopták a Google legfejlettebb MI-modelljének forráskódját",
+      "summary": "Karácsonyi hackertámadás során illetéktelenek szerezték meg a Google csúcskategóriás mesterségesintelligencia-modelljének kódját.",
       "importance": 5
     },
     {
-      "title": "A humanoid robotok jövedelmezőbbek lehetnek az autóknál",
-      "summary": "Az XPeng vezérigazgatója szerint a humanoid robotok idővel jövedelmezőbbek lehetnek, mint a gyártott autók.",
+      "title": "Bocsánatot kért a Meta mesterséges intelligenciáért felelős vezetője",
+      "summary": "A cég vezető AI-mérnöke elnézést kért, miután egy belső értékelésben sértő kifejezésekkel illette az emberiséget.",
       "importance": 4
     },
     {
-      "title": "Olcsóbbá válik a használata, de drágábbá az építése az AI-nak",
-      "summary": "A prognózisok szerint 2027-ben olcsóbb lesz használni a mesterséges intelligenciát, de drágábbá válik a felépítése.",
+      "title": "Óriási katasztrófát jósol 2027-re a Microsoft AI-főnöke",
+      "summary": "A technológiai óriás mesterséges intelligenciáért felelős vezetője komoly kockázatokra és kihívásokra hívta fel a figyelmet a közeljövőben.",
       "importance": 4
     },
     {
-      "title": "Okosgyűrűk és diktáló eszközök az új évre",
-      "summary": "Hat új diktáló eszközt és okosgyűrűt mutattak be a technológiai piacon az új évre hangolódva.",
+      "title": "Emberi alakú robotok jövedelmezőbbek lehetnek, mint az autók az XPeng szerint",
+      "summary": "Az autógyártó cég vezetője szerint a jövőben a humanoid robotok értékesítése nagyobb profitot hozhat, mint a hagyományos járművek.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "A klímaváltozás miatt több felhő képződik éjszaka",
-      "summary": "A klímaváltozás következtében egyre több felhő képződik az éjszakai órákban, ami tovább erősíti a globális felmelegedést.",
+      "title": "Az éjszakai felhők képződése fokozza a globális felmelegedést",
+      "summary": "Kutatások szerint a klímaváltozás miatt egyre több felhő képződik éjszaka, ami tovább erősíti a felmelegedési folyamatokat.",
+      "importance": 4
+    },
+    {
+      "title": "Okosóra jeleiből is ki lehet mutatni a magas vérnyomást",
+      "summary": "Új tudományos eredmények bizonyítják, hogy a mesterséges intelligencia képes a viselhető eszközök adatai alapján felismerni a magas vérnyomást.",
+      "importance": 4
+    },
+    {
+      "title": "Robotikus távműtét hidal át kontinenseket a sebészetben",
+      "summary": "A fejlett technológiának köszönhetően az orvosok már kontinentális távolságokból is képesek sikeres sebészeti beavatkozásokat végezni.",
       "importance": 5
     },
     {
-      "title": "Okosóra jeleiből is kiolvasható a magas vérnyomás",
-      "summary": "A kutatások szerint a mesterséges intelligencia képes az okosórák jelei alapján kimutatni a magas vérnyomást.",
-      "importance": 4
-    },
-    {
-      "title": "Robotikus távműtét határokon át",
-      "summary": "A robotikus telesurgetika lehetővé teszi, hogy a sebészeti szakértelmet kontinenseken átívelően alkalmazzák.",
-      "importance": 4
-    },
-    {
-      "title": "Ősi fogak Dél-Kínában",
-      "summary": "Dél-Kínában talált ősi fogak egy eddig fel nem ismert hominin vonalhoz tartoznak.",
+      "title": "Dél-kínai ősi fogak egy eddig ismeretlen hominin vonalat jelölnek",
+      "summary": "A régészek által talált ősi fogak leletei arra utalnak, hogy egy addig ismeretlen emberelőd-csoport élt egykor Dél-Kínában.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Véget ért Beau Greaves rekordokat döntő sorozata",
-      "summary": "Megszakadt Beau Greaves lenyűgöző sorozata a PDC-világbajnokságon, miután vereséget szenvedett egy korábbi bajnoktól.",
-      "importance": 5
-    },
-    {
-      "title": "Elhunyt Russ Winstanley DJ",
-      "summary": "Elhunyt Russ Winstanley DJ, aki a Northern Soul zenei irányzat egyik legendás alakja volt.",
+      "title": "Véget ért Beau Greaves rekordokat döntő sorneozozása a darts-világbajnokságon",
+      "summary": "Történelmi szereplés után kiesett a korábbi bajnokkal szemben a darts-vb-n a kiemelkedően teljesítő sportoló.",
       "importance": 4
     },
     {
-      "title": "Dollármilliókban fogadnak Neymar elrablására",
-      "summary": "Az internet új hobbijává vált dollármilliókkal fogadni arra, hogy elrabolják-e az ufók Neymart.",
+      "title": "Elhunyt Russ Winstanley, a northern soul zenei mozgalom legendás DJ-je",
+      "summary": "A műfaj egyik legismertebb és legnagyobb hatású alakja távozott az élők sorából.",
       "importance": 3
     },
     {
-      "title": "Kifejezték részvétüket egy karácsonyi tragédia miatt",
-      "summary": "Tiszteletadás és megemlékezés övezte a családfőt, akit karácsony napján késeltek meg otthona előtt.",
+      "title": "Megjelentek a friss brit kormányzati iratok George Best temetésének finanszírozásáról",
+      "summary": "Nyilvánosságra hozott dokumentumokból derültek ki a részletek a legendás labdarúgó temetési költségeinek állami vonatkozásairól.",
       "importance": 3
+    },
+    {
+      "title": "Fogadási hullám az interneten: milliók tétjei az ufó-rablásokra",
+      "summary": "Bizarr új trend hódít az online fogadási oldalakon, ahol komoly összegekkel tippelnek különféle sci-fi forgatókönyvekre.",
+      "importance": 2
     }
   ]
 }

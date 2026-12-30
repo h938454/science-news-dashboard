@@ -1,111 +1,111 @@
 {
   "hungary": [
     {
-      "title": "A kormány átalakítja a cégautóadót, a céges Lamborghinik mellett az olcsóbb autókat is érintheti",
-      "summary": "A kormány a céges luxusautók mellett az olcsóbb gépjárműveket is célba veszi, így egy szerényebb Opel után is jelentősen megnőhet az adóterh.",
-      "importance": 4
-    },
-    {
       "title": "Csődvédelmet kért az Akvárium Klub",
-      "summary": "Pénzügyi viták miatt csődvédelmet kért a főváros egyik legnépszerűbb szórakozóhelye, az Akvárium Klub az állami tulajdonossal.",
+      "summary": "Már december közepén csődvédelmet kért az Akvárium Klub, hogy megvédjék magukat a teljes pénzügyi összeomlástól. A vezetőség szerint a lépésre azért volt szükség, hogy elkerüljék a végleges bezárást.",
       "importance": 5
     },
     {
-      "title": "Kiemelt beruházás lett a Kőbánya-Kispest–Lajosmizse–Kecskemét vasútvonal",
-      "summary": "Hivatalosan is kiemelt beruházássá nyilvánították a Kőbánya-Kispest és Kecskemét közötti vasútvonal fejlesztését.",
+      "title": "Története során először lehet veszteséges a Paksi Atomerőmű",
+      "summary": "Sosem volt még ennyire gyenge éve Paksnak, pénzügyi nehézségek miatt pedig története során először zárhatja veszteséggel az évet. A helyzet a hazai energiagazdálkodás stabilitását is kihívások elé állítja.",
       "importance": 4
     },
     {
-      "title": "Megszüntetik a vagyonos külföldieknek kedvező kormányzati programot",
-      "summary": "A kabinet úgy döntött, hogy megszünteti a gazdag külföldi befektetőknek szóló kedvezményes programot.",
+      "title": "Elfogták a nemzetközileg körözött szlovák bűnözőt Budapesten",
+      "summary": "A magyar fejvadászok elfogták azt a szlovák szökevényt, aki halottnak akarta tettetni magát, miután HIV-fertőzés veszélyének tette ki áldozatait. A férfi ellen nemzetközi elfogatóparancs იყო érvényben.",
       "importance": 4
+    },
+    {
+      "title": "Távozik Pelsőczy Réka a Katona József Színházból",
+      "summary": "Közel harminc év után hagyja ott a Katona József Színház társulatát Pelsőczy Réka. A színésznő váratlan döntése mélyen érinti a fővárosi színházi életet.",
+      "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Izraeli hírszerzési adatok alapján figyelmeztették Trumpot a kubai iráni drónokra",
-      "summary": "Az izraeli titkosszolgálat tájékoztatása szerint Irán drónokat szállíthatott Kubának, amelyek akár amerikai területeket is elérhetnek.",
+      "title": "Halálos rakéta- és dróntámadások érték Ukrajnát az újév előtt",
+      "summary": "Néhány órával a tervezett újévi tűzszünet előtt újabb pusztító orosz csapások érték Ukrajnát. A támadásokban több ember életét vesztette, és a kritikus infrastruktúra is súlyos károkat szenvedett.",
       "importance": 5
     },
     {
-      "title": "Az Egyesült Államok naponta egyeztet Kubával a katonai csapások után",
-      "summary": "Washington és Havanna folyamatos kapcsolatban áll egymással a közelmúltbeli amerikai katonai akciókat követően.",
+      "title": "Botrány a Gucci élén a sértő kijelentések miatt",
+      "summary": "A Gucci és a Balenciaga anyavállalatának vezérigazgatója bocsánatot kért, miután a legfőbb vásárlóikat „megfejhető tehenekhez” és őrültekhez hasonlította. A kijelentés komoly felháborodást keltett a divat világában.",
       "importance": 4
     },
     {
-      "title": "ENSZ-vita bontakozott ki a Kuba elleni amerikai fellépés miatt",
-      "summary": "A Biztonsági Tanács ülésén megosztották a véleményeket az Egyesült Államok kubai katonai akciói, amelyek feszültséget keltettek a szövetségesek között is.",
+      "title": "Törökország lemondott az orosz légvédelemről az amerikai gépekért cserébe",
+      "summary": "Ankara megszabadult az orosz gyártású légvédelmi rendszerétől annak érdekében, hogy hozzáférhessen az amerikai F-35-ös harci repülőgépekhez. Ez a lépés jelentős geopolitikai elmozdulást jelöl.",
       "importance": 4
     },
     {
-      "title": "Elhunyt Philomena Lee, akinek története Oscar-jelölésű filmet inspirált",
-      "summary": "93 éves korában elhunyt Philomena Lee, aki évtizedekig kereste örökbe adott fiát; küzdelméről híres film is készült.",
+      "title": "Nyolc halottja van a leverkuseni robbanásnak",
+      "summary": "Már nyolc áldozatát találták meg annak a leverkuseni háznak, amely egy szándékosnak vélt gázrobbanás miatt omlott össze. A rendőrség gyilkosság gyanújával nyomoz az ügyben.",
       "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Hekkerek ellopták a Google legfejlettebb MI-modelljének forráskódját",
-      "summary": "Karácsonyi hackertámadás során illetéktelenek szerezték meg a Google csúcskategóriás mesterségesintelligencia-modelljének kódját.",
+      "title": "A Meta mesterséges intelligenciáért felelős vezetője bocsánatot kért",
+      "summary": "Nyilvánosan bocsánatot kért a Meta vezető AI-mérnöke, miután kiderült, hogy korábban sértő kifejezéseket használt és „hülyének” nevezte az embereket. Az eset újra fellángoldította a tech-óriások etikájáról szóló vitákat.",
       "importance": 5
     },
     {
-      "title": "Bocsánatot kért a Meta mesterséges intelligenciáért felelős vezetője",
-      "summary": "A cég vezető AI-mérnöke elnézést kért, miután egy belső értékelésben sértő kifejezésekkel illette az emberiséget.",
+      "title": "Humanoid robotok jövedelmezőbbek lehetnek az autóknál az XPeng szerint",
+      "summary": "Az XPeng vezérigazgatója szerint a jövőben a humanoid robotok gyártása sokkal nagyobb profitot hozhat a cégnek, mint magák az autók. A vállalat ezért jelentős erőforrásokat csoportosít át ezen technológiák fejlesztésére.",
       "importance": 4
     },
     {
-      "title": "Óriási katasztrófát jósol 2027-re a Microsoft AI-főnöke",
-      "summary": "A technológiai óriás mesterséges intelligenciáért felelős vezetője komoly kockázatokra és kihívásokra hívta fel a figyelmet a közeljövőben.",
+      "title": "Miniatűr neurális háló fut egy Super Mario Bros. játékban",
+      "summary": "Fejlesztőknek sikerült egy rendkívül kicsi neurális hálót beépíteniük a klasszikus Super Mario Bros. játékba, amely képes önállóan végigvinni az első pályát. Ez a projekt új utakat nyithat a kompakt mesterséges intelligenciák terén.",
       "importance": 4
     },
     {
-      "title": "Emberi alakú robotok jövedelmezőbbek lehetnek, mint az autók az XPeng szerint",
-      "summary": "Az autógyártó cég vezetője szerint a jövőben a humanoid robotok értékesítése nagyobb profitot hozhat, mint a hagyományos járművek.",
+      "title": "Olcsóbbá válik a használat, de drágábbá az építés az AI-ban",
+      "summary": "Iparági előrejelzések szerint 2027-ben tovább csökken a mesterséges intelligencia alkalmazásának ára, míg maguknak a modelleknek a kifejlesztése és betanítása még költségesebbé válik. Ez átrajzolhatja a piac szereplőinek erőviszonyait.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Az éjszakai felhők képződése fokozza a globális felmelegedést",
-      "summary": "Kutatások szerint a klímaváltozás miatt egyre több felhő képződik éjszaka, ami tovább erősíti a felmelegedési folyamatokat.",
-      "importance": 4
-    },
-    {
-      "title": "Okosóra jeleiből is ki lehet mutatni a magas vérnyomást",
-      "summary": "Új tudományos eredmények bizonyítják, hogy a mesterséges intelligencia képes a viselhető eszközök adatai alapján felismerni a magas vérnyomást.",
-      "importance": 4
-    },
-    {
-      "title": "Robotikus távműtét hidal át kontinenseket a sebészetben",
-      "summary": "A fejlett technológiának köszönhetően az orvosok már kontinentális távolságokból is képesek sikeres sebészeti beavatkozásokat végezni.",
+      "title": "Robotikus távműtét határokon átívelő áttöréssel",
+      "summary": "A robotikus távműtétek fejlődése lehetővé teszi, hogy a sebészek kontinenseken átívelve végezzenek életmentő beavatkozásokat. Ez a módszer forradalmasíthatja a nehezen hozzáférhető területek orvosi ellátását.",
       "importance": 5
     },
     {
-      "title": "Dél-kínai ősi fogak egy eddig ismeretlen hominin vonalat jelölnek",
-      "summary": "A régészek által talált ősi fogak leletei arra utalnak, hogy egy addig ismeretlen emberelőd-csoport élt egykor Dél-Kínában.",
+      "title": "Okosóra jeleiből mutatja ki a magas vérnyomást a mesterséges intelligencia",
+      "summary": "Kutatók olyan új AI-alapú módszert fejlesztettek ki, amely az okosórák szenzoradatai alapján képes megbízhatóan detektálni a magas vérnyomást. Ez a non-invazív technológia jelentősen megkönnyítheti a szív- és érrendszeri betegségek szűrését.",
+      "importance": 4
+    },
+    {
+      "title": "Éjszakai felhőképződés gyorsíthatja a globális felmelegedést",
+      "summary": "Egy friss kutatás szerint a klímaváltozás következtében egyre több felhő képződik éjszaka, ami tovább erősíti a globális felmelegedési folyamatokat. A jelenség megértése kulcsfontosságú a pontosabb klímamodellek elkészítéséhez.",
+      "importance": 4
+    },
+    {
+      "title": "Nem létező cikkekre hivatkoznak a tudományos tanulmányok",
+      "summary": "Aggasztó tendenciára hívták fel a figyelmet: egyre több tudományos cikk hivatkozik olyan tanulmányokra, amelyek a valóságban nem is léteznek, és a probléma hátterében gyakran az AI áll. Ez komoly kihívást jelent a kutatási hitelesség megőrzésében.",
       "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Véget ért Beau Greaves rekordokat döntő sorneozozása a darts-világbajnokságon",
-      "summary": "Történelmi szereplés után kiesett a korábbi bajnokkal szemben a darts-vb-n a kiemelkedően teljesítő sportoló.",
+      "title": "Tragikus motorcsónak-balesetben meghalt a brazil kapus és kisfia",
+      "summary": "Gyászol a futballvilág: egy tragikus motorcsónak-baleset következtében életét vesztette a Santos kapusa és kisgyermek fia. A hírek sokkolták a szurkolókat és a sporttársadalmat.",
+      "importance": 5
+    },
+    {
+      "title": "Ukrán tiltakozás ellenére is orosz karmester vezényli a Bécsi Filharmonikusokat",
+      "summary": "A Bécsi Filharmonikusok határozottan védelmükbe vették az újévi koncertjükre felkért orosz karmestert az ellene irányuló ukrán tiltakozások közepette. Az intézmény hangsúlyozta, hogy a művészetet szeretnék a politikai feszültségek felett tartani.",
       "importance": 4
     },
     {
-      "title": "Elhunyt Russ Winstanley, a northern soul zenei mozgalom legendás DJ-je",
-      "summary": "A műfaj egyik legismertebb és legnagyobb hatású alakja távozott az élők sorából.",
+      "title": "Ejtőernyős ugrás a pisai ferde toronyról",
+      "summary": "Illegális ejtőernyős ugrást hajtott végre egy férfi a pisai ferde torony tetejéről, amivel nagy feltűnést keltett. A hatóságok a landolás után azonnal letartóztatták a vakmerő ugrót.",
       "importance": 3
     },
     {
-      "title": "Megjelentek a friss brit kormányzati iratok George Best temetésének finanszírozásáról",
-      "summary": "Nyilvánosságra hozott dokumentumokból derültek ki a részletek a legendás labdarúgó temetési költségeinek állami vonatkozásairól.",
-      "importance": 3
-    },
-    {
-      "title": "Fogadási hullám az interneten: milliók tétjei az ufó-rablásokra",
-      "summary": "Bizarr új trend hódít az online fogadási oldalakon, ahol komoly összegekkel tippelnek különféle sci-fi forgatókönyvekre.",
+      "title": "Fáklyás felvonulással indították az év végét a vikingek",
+      "summary": "Több ezer résztvevő vonult fáklyákkal Edinburgh utcáin a hagyományos újévi ünnepség részeként. A látványos esemény idén is hatalmas turisztikai vonzerővel bírt.",
       "importance": 2
     }
   ]

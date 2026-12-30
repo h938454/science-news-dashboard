@@ -2,100 +2,110 @@
   "hungary": [
     {
       "title": "Csődvédelmet kért az Akvárium Klub",
-      "summary": "A fővárosi szórakozóhely azért indít csődvédelmi eljárást, hogy elkerülje a bezárást a tulajdonos MNV-vel kialakult pénzügyi vitája miatt.",
+      "summary": "Csődvédelmet kért az Akvárium Klub, miután elfajult a pénzügyi vitájuk a tulajdonos MNV-vel.",
       "importance": 5
     },
     {
-      "title": "Átszervezi tőzsdei birodalmát Mészáros Lőrinc",
-      "summary": "A választás óta bezuhant cégbirodalom leányvállalatainak egyesítéséről és átszervezéséről döntött a nagyvállalkozó.",
+      "title": "Átszervezi birodalmát Mészáros Lőrinc",
+      "summary": "Átszervezi a választás óta bezuhant tőzsdei birodalmát Mészáros Lőrinc.",
+      "importance": 4
+    },
+    {
+      "title": "Kiemelt beruházás lett a lajosmizsei vasútvonal fejlesztése",
+      "summary": "Kiemelt beruházássá vált a Kőbánya-Kispest–Lajosmizse–Kecskemét vasútvonal fejlesztése.",
       "importance": 4
     },
     {
       "title": "Kirúgták Kiss-B. Atillát az Operettszínház éléről",
-      "summary": "Visszaélések miatt menesztették a színház éléről az eddigi igazgatót.",
-      "importance": 4
-    },
-    {
-      "title": "Élőben közvetítették ittas debreceni száguldásukat a tinik",
-      "summary": "A fiatalok autójukkal 300 méter után fának csapódtak Debrecenben, az esetről készült videót a rendőrség is közzétette.",
-      "importance": 3
+      "summary": "Visszaélések miatt menesztették Kiss-B. Atillát az Operettszínház éléről.",
+      "importance": 5
     }
   ],
   "world": [
     {
-      "title": "Putyin telefonon tárgyalt Kuba elnökével",
-      "summary": "Az orosz elnök felhívta a kubai államfőt, hogy szolidaritását fejezze ki a baráti néppel az amerikai csapások után.",
+      "title": "Amerika megvédését magyarázta az ENSZ-ben a nagykövet",
+      "summary": "Amerikát kellett megvédeni Kubától a washingtoni nagykövet szerint egy rendkívüli ENSZ-ülésen, amelyet Kína és Oroszország is bírált.",
       "importance": 5
     },
     {
-      "title": "Tusk bizonyítékokat küldött Putyinnak",
-      "summary": "A lengyel miniszterelnök bizonyítékokkal szolgál arról, hogy orosz drón zuhant le Lengyelország területén.",
+      "title": "Tusk bizonyítékokat küld Putyinnak",
+      "summary": "Donald Tusk bizonyítékokat küld Vlagyimir Putyinnak arról, hogy orosz drón zuhant le Lengyelországban.",
       "importance": 4
     },
     {
-      "title": "Nagy-Britannia nem támogatja az amerikai csapásokat Kubában",
-      "summary": "A brit vezetők nyilatkozatukban jelezték, hogy nem tudnak osztozni az Egyesült Államok Kuba elleni katonai akcióiban.",
-      "importance": 4
+      "title": "Fidel Castro lánya üzent Miamiból",
+      "summary": "Fidel Castro lánya Miamiból üzent a családjának, kijelentve, hogy néha fel kell adni.",
+      "importance": 3
     },
     {
-      "title": "Tizenegy éves fiú lett Mongólia spirituális vezetője",
-      "summary": "Fontos vallási tisztséget töltött be egy fiatal fiú, akit a tibeti buddhizmus legmagasabb rangú vezetőjévé választottak az országban.",
+      "title": "Tizenegy éves lett Mongólia legfőbb buddhista vezetője",
+      "summary": "Beiktatták tizenegy éves korában Mongólia legfőbb buddhista vezetőjét.",
       "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Karácsonykor kibertámadás érte a Google Geminit",
-      "summary": "Biztonsági incidens zavarta meg az ünnepnapokon a Google mesterséges intelligencia tesztkörnyezetét.",
+      "title": "A Meta mesterséges intelligenciájáról árultak el részleteket",
+      "summary": "Miközben a Meta a mesterséges intelligenciáról szóló sikertörténeteket hirdetett, a cég vezető AI-szakembere magánbeszélgetésekben más képet festett.",
       "importance": 5
     },
     {
-      "title": "Megszaporodhatnak a biztonsági rések az AI-dolgozók számára",
-      "summary": "Szakértők előrejelzése szerint a mesterséges intelligencia terjedése újabb sebezhetőségeket hozhat magával a munkavállalók számára 2027-ben.",
+      "title": "A humanoid robotok jövedelmezőbbek lehetnek az autóknál",
+      "summary": "Az XPeng vezérigazgatója szerint a humanoid robotok idővel jövedelmezőbbek lehetnek, mint a gyártott autók.",
       "importance": 4
     },
     {
-      "title": "Feltörték az IBUSZ informatikai rendszerét",
-      "summary": "Karácsony idején cibertámadás célozta az ismert utazási iroda informatikai hálózatát is.",
+      "title": "Olcsóbbá válik a használata, de drágábbá az építése az AI-nak",
+      "summary": "A prognózisok szerint 2027-ben olcsóbb lesz használni a mesterséges intelligenciát, de drágábbá válik a felépítése.",
       "importance": 4
     },
     {
-      "title": "Megnövekedett az energialemezek és tárolók piaca",
-      "summary": "Az energiatárolási technológiák hatalmas növekedést mutattak be az elmúlt időszakban, és jövőjük még ígéretesebbnek tűnik.",
+      "title": "Okosgyűrűk és diktáló eszközök az új évre",
+      "summary": "Hat új diktáló eszközt és okosgyűrűt mutattak be a technológiai piacon az új évre hangolódva.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Ígéretes a gyomorrák elleni kísérleti vakcina",
-      "summary": "Újabb preklinikai eredmények mutatják, hogy hatékonyan veheti fel a küzdelmet a daganatos betegséggel egy fejlesztés alatt álló oltóanyag.",
+      "title": "A klímaváltozás miatt több felhő képződik éjszaka",
+      "summary": "A klímaváltozás következtében egyre több felhő képződik az éjszakai órákban, ami tovább erősíti a globális felmelegedést.",
       "importance": 5
     },
     {
-      "title": "AI segíthet kimutatni a magas vérnyomást",
-      "summary": "A mesterséges intelligencia képes a okosórák jeleiből megbízhatóan detektálni a magas vérnyomásra utaló anomáliákat.",
+      "title": "Okosóra jeleiből is kiolvasható a magas vérnyomás",
+      "summary": "A kutatások szerint a mesterséges intelligencia képes az okosórák jelei alapján kimutatni a magas vérnyomást.",
       "importance": 4
     },
     {
-      "title": "Klímaváltozás és éjszakai felhőképződés",
-      "summary": "Kutatások szerint a globális felmelegedés miatt egyre több felhő képződik éjszaka, ami tovább erősíti a felmelegedési folyamatokat.",
+      "title": "Robotikus távműtét határokon át",
+      "summary": "A robotikus telesurgetika lehetővé teszi, hogy a sebészeti szakértelmet kontinenseken átívelően alkalmazzák.",
       "importance": 4
     },
     {
-      "title": "Mérgező fehérje írja át az Alzheimer-kór lefolyását",
-      "summary": "A TDP-43 nevű toxikus fehérje szerepének feltárása új megvilágításba helyezi az Alzheimer-kór kialakulásának mechanizmusát.",
-      "importance": 4
+      "title": "Ősi fogak Dél-Kínában",
+      "summary": "Dél-Kínában talált ősi fogak egy eddig fel nem ismert hominin vonalhoz tartoznak.",
+      "importance": 3
     }
   ],
   "sports": [
     {
-      "title": "Megfosztották címétől a terepfutót Kínában",
-      "summary": "A 100 kilométeres ultrafutó verseny győztesét kizárták, mert nem volt nála kötelező töltőkábel.",
+      "title": "Véget ért Beau Greaves rekordokat döntő sorozata",
+      "summary": "Megszakadt Beau Greaves lenyűgöző sorozata a PDC-világbajnokságon, miután vereséget szenvedett egy korábbi bajnoktól.",
+      "importance": 5
+    },
+    {
+      "title": "Elhunyt Russ Winstanley DJ",
+      "summary": "Elhunyt Russ Winstanley DJ, aki a Northern Soul zenei irányzat egyik legendás alakja volt.",
       "importance": 4
     },
     {
-      "title": "Angol krikettsztár neve merült fel botrányban",
-      "summary": "Ismert angol krikettjátékost hoztak összefüggésbe kábítószeres befolyásolási és szexuális zaklatási vádakkal.",
+      "title": "Dollármilliókban fogadnak Neymar elrablására",
+      "summary": "Az internet új hobbijává vált dollármilliókkal fogadni arra, hogy elrabolják-e az ufók Neymart.",
+      "importance": 3
+    },
+    {
+      "title": "Kifejezték részvétüket egy karácsonyi tragédia miatt",
+      "summary": "Tiszteletadás és megemlékezés övezte a családfőt, akit karácsony napján késeltek meg otthona előtt.",
       "importance": 3
     }
   ]

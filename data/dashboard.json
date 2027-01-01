@@ -1,91 +1,113 @@
 {
   "hungary": [
     {
-      "title": "Miskolcon született 2027 első babája",
-      "summary": "Éjfél után egy perccel jött világra az újév első magyarországi újszülöttje Miskolcon, míg egy másik hír szerint az első budapesti babát Zoénak hívják.",
+      "title": "Külön nyomozócsoportot hozott létre az NNI a zalaszentbalázsi gyerekgyilkosság ügyében",
+      "summary": "Országszerte gyertyákkal és mécsesekkel emlékeznek a zalaszentbalázsi gyilkosság áldozatára. A Nemzeti Nyomozó Iroda külön nyomozócsoportot alakított a tragédia felderítésére.",
+      "importance": 5
+    },
+    {
+      "title": "Magyar Péter újévi beszéde a gyermekek védelméről",
+      "summary": "Magyar Péter újévi beszédében hangsúlyozta, hogy minden gyermek megismételhetetlen csoda, és közös felelősségünk a védelmük. Kiemelte, hogy 2026 a rendszerváltás éve volt, míg 2027 a magyarok éve legyen.",
       "importance": 4
     },
     {
-      "title": "Tűzijátékok és szilveszteri tűzesetek Magyarországon",
-      "summary": "A pirotechnikai eszközök szilveszterkor országszerte több tucat helyen okoztak tüzet, a tűzoltókat összesen 262 helyszínre riasztották éjszaka.",
+      "title": "Újév reggelén riasztották a kecskeméti Gripeneket",
+      "summary": "Az év első reggelén a levegőbe emelték a Gripen vadászgépeket, miután elfogásra riasztották őket. Kiderült azonban, hogy a radaron észlelt célpontok valójában csak újévi ünnepségről származó felfújható lufik voltak.",
       "importance": 3
     },
     {
-      "title": "Merkely Béla megszegte a rektori kötelezettségeit",
-      "summary": "A lefolytatott vizsgálat megállapította, hogy Merkely Béla rektori kötelezettségeit megszegte, amiről a nyilvánosság is beszámolt.",
-      "importance": 4
-    },
-    {
-      "title": "Népességfogyás Magyarországon 2026-ban",
-      "summary": "Dunakeszi lakosságszámával lettünk kevesebben Magyarországon az elmúlt évben, ami tovább mélyíti a demográfiai kihívásokat.",
+      "title": "Szigorúbb szabályozás jöhet: eltörlik a régi személyiket és tilos az orosz LNG",
+      "summary": "Mától érvénytelenek a régi típusú személyi igazolványok, amelyekkel már a nyugdíjat sem lehet felvenni. Ezzel párhuzamosan hivatalosan is megszűnt az orosz LNG-szállítás az Európai Unióba.",
       "importance": 4
     }
   ],
   "world": [
     {
-      "title": "Trump megemelte a kanadai termékekre kivetett vámokat",
-      "summary": "Donald Trump elnök az év utolsó napján harmincöt százalékos vámot vetett ki a Kanadából az Egyesült Államokba exportált autókra és főbb alkatrészeikre.",
+      "title": "Raúl Castro szerint Kuba legyőzi az akadályokat, míg Trump távozást szorgalmaz",
+      "summary": "Raúl Castro volt kubai elnök kijelentette, hogy az ország leküzdi a nehézségeket. Ezzel szemben Donald Trump amerikai elnök szerint a Castro család elhagyhatja Kubát, és szárazföldi csapatok küldését sem zárta ki.",
       "importance": 5
     },
     {
-      "title": "Megtiltották az orosz LNG behozatalát az EU-ba",
-      "summary": "Az Európai Unió hivatalosan is letiltotta az orosz cseppfolyósított földgáz (LNG) importját a közösség területére.",
-      "importance": 5
-    },
-    {
-      "title": "Több mint harminc halott egy kasmíri lavinában",
-      "summary": "Egy hatalmas kasmíri lavina maga alá temetett egy egész falut, a tragédiában legalább harmincan meghaltak és tucatnyian eltűntek.",
+      "title": "Több mint harminc halálos áldozata van a kasmíri lavinának",
+      "summary": "Egy egész falut maga alá temetett egy hatalmas lavina Kasmírban. A helyiek beszámolói szerint a katasztrófa híre napokig el sem jutott a külvilágba.",
       "importance": 4
     },
     {
-      "title": "Életfogytiglani dohányzási tilalom indul a brit fiataloknak",
-      "summary": "Az Egyesült Királyságban új törvény lépett életbe, amely élethosszig tartó dohányzási tilalmat vezet be a 18 éven aluliak számára.",
+      "title": "Jelentősen emelkednek az energiaszámlák Nagy-Britanniában",
+      "summary": "Több millió brit háztartás számára nőnek drasztikusan az energiaköltségek, miután a hatósági árplafont 26 százalékkal megemelték. A lakosságnak spórolási tippekkel és támogatásokkal igyekeznek segíteni.",
       "importance": 4
+    },
+    {
+      "title": "Éves megemlékezést tartottak a halálos svájci síparadicsomi tűzvész áldozatairól",
+      "summary": "Pontosan egy év telt el a crans-montanai tragikus tűzvész óta, amely 41 ember életét követelte. A nyomozás jelenleg is folyik, de eddig még nem emeltek vádat az ügyben.",
+      "importance": 3
     }
   ],
   "technology": [
     {
-      "title": "Emberi alakú robotok a járműgyártásnál is jövedelmezőbbek lehetnek",
-      "summary": "Az XPeng vezérigazgatója szerint a humanoid robotok a jövőben nagyobb profitot termelhetnek majd, mint maguk az autók.",
-      "importance": 4
-    },
-    {
-      "title": "A mesterséges intelligencia furcsa matematikai tételeket alkot",
-      "summary": "A legújabb AI-rendszerek olyan matematikai összefüggéseket és megoldásokat generálnak, amelyek még a neves szakértőket is meglepik.",
-      "importance": 4
-    },
-    {
-      "title": "Okosórák adatai alapján szűri ki a magas vérnyomást az AI",
-      "summary": "Új tudományos áttörésként a mesterséges intelligencia képes az okosórák által gyűjtött jelekből pontosan kimutatni a magas vérnyomást.",
+      "title": "Olyan matematikai tételeket hoz létre a mesterséges intelligencia, amit a szakértők is furcsállnak",
+      "summary": "A legújabb AI-rendszerek olyan komplex matematikai felfedezéseket tesznek, amelyek még a hús-vér szakértők számára is meghökkentőek. Ez a technológia teljesen átalakíthatja a tudományos kutatás jövőjét.",
       "importance": 5
     },
     {
-      "title": "A Meta AI-stratégiája a kulisszák mögött",
-      "summary": "Miközben a Meta hivatalosan fényes jövőt fest a mesterséges intelligenciáról, a cég vezető AI-szakembere belső körökben ennél jóval borúsabban nyilatkozott.",
+      "title": "Az emberszabású robotok jövedelmezőbbek lehetnek, mint az autók",
+      "summary": "Az XPeng vezérigazgatója szerint a humanoid robotok piaci bevezetése hamarosan akkora üzletté válhat, hogy nagyobb profitot termelhet, mint a hagyományos autógyártás. A technológia áttörést hozhat az ipari automatizációban.",
+      "importance": 4
+    },
+    {
+      "title": "Meta kulcsemberének belső nyilatkozata árnyalja a cég mesterséges intelligenciáról szóló kommunikációját",
+      "summary": "Míg a Meta a nyilvánosság előtt rendkívül optimista és napos képet fest az AI-fejlesztésekről, a cég mesterséges intelligenciáért felelős vezetője zárt ajtók mögött egészen más, óvatosabb forgatókönyvet vázolt fel.",
+      "importance": 4
+    },
+    {
+      "title": "A futurisztikus fúziós energiát ígérő startupok új hulláma",
+      "summary": "A következő generációs fúziós energia startupok azzal kecsegtetnek, hogy a korábbiaknál sokkal olcsóbban és gyorsabban tudják majd megvalósítani a tiszta energia szent grálját. A befektetők óriási összegeket pumpálnak a szektorba.",
       "importance": 3
     }
   ],
   "science": [
     {
-      "title": "Robotikus távműtét határok nélkül",
-      "summary": "A robottechnológia fejlődésének köszönhetően a sebészeti szakértelem már kontinenseken átívelve, távolról is alkalmazható a műtéteknél.",
+      "title": "A klímaváltozás hatására éjszaka több felhő képződik, ami felerősíti a globális felmelegedést",
+      "summary": "Kutatások szerint a globális felmelegedés közvetlen következményeként jelentősen megnőtt az éjszakai felhőképződés a Földön. Ez a jelenség visszatartja a hőt, és tovább gyorsítja a bolygó melegedését.",
       "importance": 5
     },
     {
-      "title": "Éjszakai felhőképződést okoz a klímaváltozás",
-      "summary": "Kutatások szerint a globális felmelegedés miatt egyre több felhő képződik éjszakai órákban, ami tovább erősíti a felmelegedési folyamatokat.",
+      "title": "A mesterséges intelligencia okosórák jelei alapján képes kimutatni a magas vérnyomást",
+      "summary": "A Nature-ben publikált adatok szerint az AI-algoritmusok sikeresen felismerik a magas vérnyomásra utaló jeleket a viselhető okoseszközök szenzoradataiból. Ez a módszer forradalmasíthatja a szív- és érrendszeri betegségek korai szűrését.",
+      "puzzle": "...",
+      "importance": 5
+    },
+    {
+      "title": "Kínában talált ősi fogak egy eddig ismeretlen hominid vonalhoz tartozhatnak",
+      "summary": "Dél-Kínában feltárt ősi emberi fogak elemzése arra utal, hogy egy eddig teljesen ismeretlen és tisztázatlan emberelőd-populáció maradványairól lehet szó. A lelet újabb darabbal egészíti ki az emberi evolúció bonyolult kirakósát.",
       "importance": 4
     },
     {
-      "title": "Nem létező hivatkozások terjednek a tudományos cikkekben",
-      "summary": "Egyre több publikáció hivatkozik nem létező cikkekre, aminek hátterében a mesterséges intelligencia által generált hibák állnak.",
-      "importance": 4
-    },
-    {
-      "title": "Ősi emberi vonal tompa fogai Dél-Kínában",
-      "summary": "Dél-kínai leletek, köztük ókori fogak elemzése arra utal, hogy egy eddig ismeretlen, besorolatlan hominin vonal tagjai is éltek a térségben.",
+      "title": "A mérgező TDP-43 fehérje átírja az Alzheimer-kór eddig ismert mechanizmusát",
+      "summary": "A tudósok új összefüggést találtak a TDP-43 nevű toxikus fehérje és az Alzheimer-kór kialakulása között. Ez a felismerés teljesen új utakat nyithat a neurodegeneratív betegségek elleni gyógyszerkutatásban.",
       "importance": 4
     }
   ],
-  "sports": []
+  "sports": [
+    {
+      "title": "Bírói hibával kapott ki a sakkvilág brit csodagyereke",
+      "summary": "Fájdalmas vereséget szenvedett a brit sakkozás fiatal tehetsége, miután egyértelmű bírói hiba befolyásolta a játszma kimenetelét. Az eset nagy felháborodást keltett a nemzetközi szaksajtóban.",
+      "importance": 4
+    },
+    {
+      "title": "Antiszemita sztereotípiák miatt kitiltotta a Fradi a Kubatovval kritikus bloggert",
+      "summary": "A Ferencváros kitiltotta a klub elnökével szemben kritikus bloggert, akit korábban maszkos alakok is bántalmaztak. A döntést a közlemény szerint antiszemita sztereotípiák közvetítésével indokolták.",
+      "importance": 5
+    },
+    {
+      "title": "Pokerjátékos, pilóta és részmunkaidős birkózó is szerepel az új Traitors műsorban",
+      "summary": "Nagyon színes szereplőgárdával indul az új évadban a népszerű reality, a Traitors. A versenyzők között profi pókerjátékost, pilótát és még amatőr birkózót is találni.",
+      "importance": 3
+    },
+    {
+      "title": "Különleges karakterekkel bővül a sportvilág és a popkultúra metszete",
+      "summary": "Az év eleji összefoglalók szerint a sportolók és a különböző médiaszemélyiségek gyakran keverednek váratlan helyzetekbe a téli szünetben. A szórakoztatóipar és a sport összefonódása idén is izgalmas történeteket hozott.",
+      "importance": 2
+    }
+  ]
 }

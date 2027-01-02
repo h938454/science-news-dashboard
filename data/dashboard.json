@@ -1,97 +1,112 @@
 {
   "hungary": [
     {
-      "title": "Külön nyomozócsoportot hoztak létre a zalaszentbalázsi gyerekgyilkosság kivizsgálására",
-      "summary": "Országszerte megemlékezéseket tartottak a tragédia áldozatának emlékére, miközben a hatóságok kiemelt figyelmet fordítanak az ügyre. A család támogatását és a jóvátételt civil szervezetek és koordinátorok is segítik.",
-      "importance": 5
-    },
-    {
-      "title": "Elfogásra riasztották a kecskeméti Gripeneket",
-      "summary": "Újév napján riasztották a Magyar Honvédség vadászgépeit légtérsértés gyanúja miatt. A vizsgálat kiderítette, hogy a célpontok valószínűleg egy újévi ünnepségről származtak.",
+      "title": "Habonyék erőművébe Natura 2000-es területekről is érkezett fa",
+      "summary": "Az állami erdőgazdaságoktól nagyrészt védett vagy Natura 2000-es területekről szállítottak fát a Habony Árpádhoz köthető erőműbe. Az eset miatt felmerültek a természetvédelemmel kapcsolatos aggályok.",
       "importance": 4
     },
     {
-      "title": "26 repülőteret ellenőriztek a kalocsai repülőgéplopás után",
-      "summary": "A hatóságok fokozott biztonsági intézkedéseket vezettek be országszerte a közelmúltbeli repülőgéplopás nyomán. Az ellenőrzések célja a hasonló biztonsági rések felszámolása.",
-      "importance": 3
+      "title": "Matolcsy György szerint a 270 milliárd forint csak könyvelési leírás",
+      "summary": "A Magyar Nemzeti Bank elnöke nyilatkozott a sokszor emlegetett 270 milliárd forintról, amelyet szerinte nem veszítettek el. Kifejtette, hogy az összeg hátterében csupán könyvelési leírás áll.",
+      "importance": 4
     },
     {
-      "title": "Hivatalba lépett az akár ötmilliárdos bírságokat is kiszabó új főhatóság elnöke",
-      "summary": "Megkezdte munkáját az új hazai felügyelet, amely komoly pénzügyi szankciókkal sújthatja a szabályszegőket. Az intézmény a gazdasági piac szigorúbb ellenőrzését tűzte ki célul.",
+      "title": "Megemlékezéseket tartottak a zalaszentbalázsi gyerekgyilkosság áldozatáért",
+      "summary": "Országszerte gyertyákkal és megemlékezésekkel adóztak a zalaszentbalázsi tragédia áldozatának emlékére. A bűnügy mélyen megrázta a magyar társadalmat.",
+      "importance": 5
+    },
+    {
+      "title": "Karácsony Gergely: hetven beruházás elindításán dolgozik a főváros",
+      "summary": "Budapest főpolgármestere bejelentette, hogy a főváros hetven különböző beruházás előkészítésén és elindításán dolgozik. A fejlesztések célja a város működésének javítása.",
       "importance": 3
     }
   ],
   "world": [
     {
-      "title": "Egymást vádolják a tűzszünet megsértésével Oroszország és Ukrajna",
-      "summary": "A felek kölcsönösen egymásra mutogatnak a harcok újrakezdődése miatt az újonnan bejelentett tűzszünet alatt. Kijev jelentése szerint több áldozatot is követeltek az orosz támadások.",
+      "title": "Újabb amerikai és izraeli támadások érték Iránt",
+      "summary": "Az Egyesült Államok és Izrael ismét katonai csapásokat mért Iránra, Donald Trump pedig a támadás célpontjait ábrázoló térképet is közzétett. A térségben tovább fokozódott a feszültség, Izraelben pedig szükségállapotot rendeltek el.",
       "importance": 5
     },
     {
-      "title": "Trump nem zárta ki a szárazföldi csapatok küldését Kubába",
-      "summary": "Az Egyesült Államok elnöke nyilatkozatában lehetséges opcióként említette a katonai beavatkozást, miközben Kuba vezetője párbeszédet sürget. A washingtoni fenyegetésekre reagálva a kubai elnök kijelentette, hogy leküzdik az akadályokat.",
-      "importance": 5
-    },
-    {
-      "title": "Kamionrobbanás rázta meg New Yorkot",
-      "summary": "Egy teherautó felrobbanásának következtében nyolc ember megsérült a városban. A hatóságok azonnal megkezdték a helyszíni vizsgálatokat a robbanás okainak felderítésére.",
+      "title": "Montenegróban 13 év alatt tilos lesz a közösségi média használata",
+      "summary": "Új törvény értelmében Montenegróban a 13 éven aluli gyermekek a jövőben nem használhatják a közösségi oldalaikat. A szigorú intézkedést a kiskorúak védelmében hozták meg.",
       "importance": 4
     },
     {
-      "title": "Jelentősen emelkednek az energiadíjak az Egyesült Királyságban",
-      "summary": "A hatósági árplafon huszonhat százalékos ugrása miattmilliók szembesülnek magasabb rezsiszámlákkal. A brit háztartások számára komoly terhet jelent a téli időszakban bekövetkező drágulás.",
+      "title": "Az Egyesült Királyságban örökre tiltólistára kerülnek a dohánytermékek a fiatalok számára",
+      "summary": "Történelmi szigorítást vezetnek be a szigetországban: a 2008 után születettek soha az életükben nem vásárolhatnak legálisan dohányterméket. Ezzel a lépéssel egy teljesen füstmentes generáció kialakítását célozzák.",
+      "importance": 4
+    },
+    {
+      "title": "Oroszország és Ukrajna egymást vádolja a tűzszünet megsértésével",
+      "summary": "A kijevi jelentések szerint orosz támadások következtében vesztették életüket angyalok és civilek a tűzszünet ellenére. Moszkva és Kijev egymásra mutogat a fegyvernyugvás folyamatos megsértése miatt.",
       "importance": 4
     }
   ],
   "technology": [
     {
-      "title": "Az AI olyan matematikai tételeket alkot, amelyeket a szakértők is furcsának találnak",
-      "summary": "A mesterséges intelligencia fejlődése újabb mérföldkőhöz érkezett, miután eddig ismeretlen matematikai összefüggéseket fedezett fel. A kutatók még vizsgálják a gépi úton előállított elméletek érvényességét.",
+      "title": "Új matematikai tételeket és képleteket talál az MI",
+      "summary": "A mesterséges intelligencia olyan komplex matematikai összefüggéseket generál, amelyeket még a neves szakértők is furcsának és újszerűnek találnak. Ez áttörést hozhat a tudományos kutatások terén.",
       "importance": 5
     },
     {
-      "title": "A következő generációs fúziós energiás startupok olcsóbb és gyorsabb megoldásokat ígérnek",
-      "summary": "Az iparági szereplők új technológiákkal próbálják áttörni a tiszta energia előállításának korlátait. A befektetők egyre nagyobb összegeket áldoznak a fenntartható fúziós projektekre.",
-      "importance": 4
-    },
-    {
-      "title": "A legrosszabb hackelések és kibertámadások 2026-ban",
-      "summary": "Összegzést készítettek az elmúlt év legjelentősebb digitális adatlopásairól és rendszerszintű sebezhetőségeiről. A szakértők szerint a kibercsapások egyre kifinomultabbá váltak.",
-      "importance": 4
-    },
-    {
-      "title": "Meta árnyaltabb képet festett a mesterséges intelligenciáról zárt ajtók mögött",
-      "summary": "Miközben a nyilvánosság felé sikertörténetként kommunikálják az AI-fejlesztéseket, a cég vezető kutatói belső fórumokon komoly kihívásokról beszéltek. A kiszivárgott információk rávilágítanak a technológiai korlátokra.",
+      "title": "Robotgyártók rohama a visszatérő SPAC-piacon",
+      "summary": "Újraéledtek a tőzsdei SPAC-tranzakciók, és a robotikai cégek sorra élnek a lehetőséggel a tőkebevonás érdekében. A technológiai szektor ezen szegmense komoly növekedés előtt áll.",
       "importance": 3
+    },
+    {
+      "title": "Megjelentek a piacon a legújabb okosgyűrűk",
+      "summary": "Az ünnepek lecsengése után a felhasználók az egészségük monitorozására szolgáló eszközöket keresik. Ezzel párhuzamosan összehasonlítások láttak napvilágot az Oura Ring 5 és a RingConn Gen 3 képességeiről.",
+      "importance": 3
+    },
+    {
+      "title": "Meta: ellentmondásos belső dokumentumok szivárogtak ki az MI-ről",
+      "summary": "Míg a Meta a nyilvánosság előtt fényes jövőt festett a mesterséges intelligenciáról, addig a belső megbeszéléseken a cég vezető AI-szakembere sokkal borúsabban nyilatkozott. A belső feszültségek rávilágítanak a technológiai kihívásokra.",
+      "importance": 4
     }
   ],
   "science": [
     {
-      "title": "A klímaváltozás miatt éjszaka is több felhő képződik, ami fokozza a globális felmelegedést",
-      "summary": "Kutatók rámutattak, hogy az éjszakai felhőzet növekedése visszatartja a hőt a Föld légkörében. Ez a folyamat jelentősen felgyorsíthatja a klímaváltozás ütemét.",
+      "title": "Klíímaváltozás: az éjszakai felhők növekedése erősíti a globális felmelegedést",
+      "summary": "Kutatások szerint a klímaváltozás következtében egyre több felhő képződik az éjszakai órákban. Ez a jelenség tovább fokozza és gyorsítja a bolygó felmelegedési ütemét.",
       "importance": 5
     },
     {
-      "title": "Az AI okosórák jelei alapján képes felismerni a magas vérnyomást",
-      "summary": "Új tudományos vizsgálatok bizonyítják, hogy a viselhető eszközök szenzorai által gyűjtött adatok alkalmasak a szív- és érrendszeri problémák előrejelzésére. Ez a technológia forradalmasíthatja a megelőző egészségügyi szűréseket.",
+      "title": "Mesterséges intelligencia jelzi ki az okosórákból a magas vérnyomást",
+      "summary": "Új tudományos eredmények mutatják, hogy a mesterséges intelligencia képes hatékonyan felismerni a magas vérnyomást a szokásos okosóra-jelek alapján. Ez a módszer forradalmasíthatja a megelőző egészségügyi szűréseket.",
       "importance": 5
     },
     {
-      "title": "A robotikus távsebészet átlépi a kontinensek határait",
-      "summary": "A fejlett robotsebészeti technológiák révén a szakemberek már távolról is képesek bonyolult operációkat végrehajtani. Ez a módszer jelentősen javíthatja a leginkább rászoruló régiók orvosi ellátását.",
+      "title": "Robotikus távműtéttel hidalják át a kontinenseket",
+      "summary": "A modern orvostudományban a robotikus telesurgetia révén a sebészek immár kontinenseken átívelően is képesek szaktudásukat alkalmazni. Ezzel a távoli vagy elmaradottabb régiókban élők is hozzáférhetnek a legmagasabb szintű ellátáshoz.",
       "importance": 4
     },
     {
-      "title": "Dél-kínai ősi fogak egy eddig ismeretlen hominid vonalhoz tartoznak",
-      "summary": "A régészeti leletek elemzése újabb darabbal egészíti ki az emberi evolúció eddig ismert családfáját. A kutatók szerint a felfedezés átírhatja az ázsiai emberelődök történetét.",
+      "title": "Kínában talált ősi fogak írhatják át az emberi evolúció történetét",
+      "summary": "Dél-Kínában olyan ősi fogakat fedeztek fel, amelyek egy eddig ismeretlen, besorolatlan hominin vonalhoz tartoznak. A lelet újabb részletekkel szolgál az emberi fejlődés bonyolult családfájáról.",
       "importance": 4
     }
   ],
   "sports": [
     {
-      "title": "Hatalmas elődöntőre készül Luke Littler és Michael Humphries",
-      "summary": "A darts kiemelt rangadóján találkozik egymással a sportág két kiemelkedő alakja. A rajongók rendkívül izgalmas és szoros összecsapásra számítanak.",
+      "title": "Meghalt Arthur Sales, miután edzés közben súlyos fejsérülést szenvedett",
+      "summary": "Tragikus hirtelenséggel elhunyt a 24 éves brazil labdarúgó, miután az edzés során súlyos fejtraumat szenvedett. A sportvilágot mélyen sokkolta a fiatal csatár halála.",
+      "importance": 5
+    },
+    {
+      "title": "Orosz karmester vezényelte a Bécsi Filharmonikusok újévi koncertjét",
+      "summary": "Több európai tévé- és rádióadó bojkottja ellenére orosz karmester állt a Bécsi Filharmonikusok élén az újévi hangversenyen. Az esemény komoly vitákat váltott ki a kulturális életben.",
       "importance": 4
+    },
+    {
+      "title": "Horvátországban akár nyolcéves börtönbüntetés is járhat az állatkínzásért",
+      "summary": "Szigorúbb törvényeket fogadtak el Horvátországban, amelyek értelmében az állatkínzásért akár nyolc évig terjedő szabadságvesztés is kiszabható. Ezzel a szigorral kívánják visszaszorítani az állatok elleni erőszakot.",
+      "importance": 3
+    },
+    {
+      "title": "Nigel Farage összeházasodott élettársával",
+      "summary": "Hosszú távú partnerével, Laure Ferraival kelt egybe a brit politikus, Nigel Farage. A hírt szűk körben és nagy médiafigyelem mellett osztották meg a nyilvánossággal.",
+      "importance": 2
     }
   ]
 }
